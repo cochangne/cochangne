@@ -551,6 +551,36 @@ const VOCAB_GUOJIA = [
     { char: "人", pinyin: "rén", hanViet: "Nhân", meaning: "Người", pos: "Danh từ" }
 ];
 
+// ==========================================================================
+// DỮ LIỆU TỪ VỰNG LỚP GIAO TIẾP 3 (BÀI 13 - 18)
+// Chờ cập nhật từ vựng từ người dùng
+// ==========================================================================
+// Bài 13: 你是在哪儿长大的？
+const GIAO_TIEP_3_B13_VOCAB = [];
+
+// Bài 14: 你比以前更漂亮了。
+const GIAO_TIEP_3_B14_VOCAB = [];
+
+// Bài 15: 你是新搬来的吧？
+const GIAO_TIEP_3_B15_VOCAB = [];
+
+// Bài 16: 我想换一件
+const GIAO_TIEP_3_B16_VOCAB = [];
+
+// Bài 17: 你对什么运动感兴趣？
+const GIAO_TIEP_3_B17_VOCAB = [];
+
+// Bài 18: 周末过得怎么样
+const GIAO_TIEP_3_B18_VOCAB = [];
+
+// Aliases cho Bài 1 - Bài 6 của Lớp Giao tiếp 3
+const GIAO_TIEP_3_B1_VOCAB = GIAO_TIEP_3_B13_VOCAB;
+const GIAO_TIEP_3_B2_VOCAB = GIAO_TIEP_3_B14_VOCAB;
+const GIAO_TIEP_3_B3_VOCAB = GIAO_TIEP_3_B15_VOCAB;
+const GIAO_TIEP_3_B4_VOCAB = GIAO_TIEP_3_B16_VOCAB;
+const GIAO_TIEP_3_B5_VOCAB = GIAO_TIEP_3_B17_VOCAB;
+const GIAO_TIEP_3_B6_VOCAB = GIAO_TIEP_3_B18_VOCAB;
+
 const LESSON_DIALOGUES = {
     "Giao tiếp 1": {
         1: [
@@ -655,6 +685,14 @@ const LESSON_DIALOGUES = {
             { speaker: "Học sinh A", role: "a", zh: "要的，我们把彩色气球挂到墙上。晚点儿朋友们就会来了。", pinyin: "Yào de, wǒmen bǎ cǎisè qìqiú guà dào qiáng shang. Wǎndiǎnr péngyoumen jiù huì lái le.", vi: "Có chứ, chúng mình treo bóng bay sắc màu lên tường nhé. Lát nữa muộn một chút là các bạn sẽ tới rồi đấy." },
             { speaker: "Học sinh B", role: "b", zh: "太棒了！一切都准备好了，六点半我去楼下接大家！", pinyin: "Tài bàng le! Yíqiè dōu zhǔnbèi hǎo le, liù diǎn bàn wǒ qù lóuxià jiē dàjiā!", vi: "Tuyệt vời ông mặt trời! Mọi thứ đã chuẩn bị xong xuôi hết rồi, 6 rưỡi tớ xuống tầng đón mọi người nhé!" }
         ]
+    },
+    "Giao tiếp 3": {
+        13: [],
+        14: [],
+        15: [],
+        16: [],
+        17: [],
+        18: []
     },
     "Từ vựng theo chủ đề": {
         1: [
@@ -1099,8 +1137,8 @@ function initClassFilters() {
  * --------------------------------------------------------------------------
  */
 window.enterCourse = function(courseName) {
-    if (courseName !== "Giao tiếp 1" && courseName !== "Giao tiếp 2" && courseName !== "Từ vựng theo chủ đề") {
-        alert(`Khóa học ${courseName} của cô Chang hiện đang được nâng cấp tài liệu tương tác. Bạn vui lòng chọn học lớp 'Giao tiếp 1', 'Giao tiếp 2' hoặc 'Từ vựng theo chủ đề' để khám phá trọn vẹn nhé! 💕`);
+    if (courseName !== "Giao tiếp 1" && courseName !== "Giao tiếp 2" && courseName !== "Giao tiếp 3" && courseName !== "Từ vựng theo chủ đề") {
+        alert(`Khóa học ${courseName} của cô Chang hiện đang được nâng cấp tài liệu tương tác. Bạn vui lòng chọn học lớp 'Giao tiếp 1', 'Giao tiếp 2', 'Giao tiếp 3' hoặc 'Từ vựng theo chủ đề' để khám phá trọn vẹn nhé! 💕`);
         return;
     }
 
@@ -1201,6 +1239,56 @@ window.enterCourse = function(courseName) {
                     <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
                 </div>
             `;
+        } else if (courseName === "Giao tiếp 3") {
+            gridContainer.innerHTML = `
+                <!-- Lesson 13 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(13)">
+                    <div class="lesson-num">Bài 13</div>
+                    <h3><span class="chinese-char">你是在哪儿长大的？</span></h3>
+                    <p class="lesson-desc-text">Giao tiếp về nơi sinh ra và lớn lên, quê quán, kỷ niệm tuổi thơ và trải nghiệm trưởng thành.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 14 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(14)">
+                    <div class="lesson-num">Bài 14</div>
+                    <h3><span class="chinese-char">你比以前更漂亮了。</span></h3>
+                    <p class="lesson-desc-text">Khen ngợi diện mạo, so sánh sự thay đổi của người và vật (cấu trúc câu chữ 比), phong cách ăn mặc.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 15 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(15)">
+                    <div class="lesson-num">Bài 15</div>
+                    <h3><span class="chinese-char">你是新搬来的吧？</span></h3>
+                    <p class="lesson-desc-text">Chào hỏi hàng xóm láng giềng mới, làm quen khu dân cư, hỏi thăm nhà cửa và môi trường sống.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 16 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(16)">
+                    <div class="lesson-num">Bài 16</div>
+                    <h3><span class="chinese-char">我想换一件</span></h3>
+                    <p class="lesson-desc-text">Mua sắm trang phục, thử đồ, đổi trả hàng hóa, kích cỡ, màu sắc và trao đổi với nhân viên bán hàng.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 17 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(17)">
+                    <div class="lesson-num">Bài 17</div>
+                    <h3><span class="chinese-char">你对什么运动感兴趣？</span></h3>
+                    <p class="lesson-desc-text">Thể thao, sở thích cá nhân, rèn luyện sức khỏe, mẫu câu "对...感兴趣" (có hứng thú với...).</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 18 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(18)">
+                    <div class="lesson-num">Bài 18</div>
+                    <h3><span class="chinese-char">周末过得怎么样</span></h3>
+                    <p class="lesson-desc-text">Hỏi thăm các hoạt động giải trí cuối tuần, chia sẻ trải nghiệm, thư giãn và kế hoạch nghỉ ngơi.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+            `;
         } else if (courseName === "Từ vựng theo chủ đề") {
             gridContainer.innerHTML = `
                 <!-- Lesson 1 (Unlocked) -->
@@ -1219,7 +1307,12 @@ window.enterCourse = function(courseName) {
 };
 
 window.enterLesson = function(lessonNum) {
-    if (lessonNum !== 1 && lessonNum !== 2 && lessonNum !== 5 && lessonNum !== 7 && lessonNum !== 8 && lessonNum !== 9 && lessonNum !== 10 && lessonNum !== 11 && lessonNum !== 12) {
+    if (currentCourse === "Giao tiếp 3" && lessonNum >= 1 && lessonNum <= 6) {
+        lessonNum = lessonNum + 12; // Hỗ trợ cả 1-6 và 13-18
+    }
+
+    const validLessons = [1, 2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
+    if (!validLessons.includes(lessonNum)) {
         alert("Bài học này đang được Cô Chang chuẩn bị nội dung. Bạn hãy chọn học các bài đang sẵn sàng nhé! 🥰");
         return;
     }
@@ -1276,6 +1369,38 @@ window.enterLesson = function(lessonNum) {
             document.getElementById('workspace-badge').style.display = 'inline-block';
             document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 2 - Bài 12: <span class="chinese-char">请把桌子擦一下</span>`;
             document.getElementById('workspace-badge').innerText = `Giao tiếp 2 • Bài 12`;
+        }
+    } else if (currentCourse === "Giao tiếp 3") {
+        if (lessonNum === 13) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B13_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 13: <span class="chinese-char">你是在哪儿长大的？</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 13`;
+        } else if (lessonNum === 14) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B14_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 14: <span class="chinese-char">你比以前更漂亮了。</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 14`;
+        } else if (lessonNum === 15) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B15_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 15: <span class="chinese-char">你是新搬来的吧？</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 15`;
+        } else if (lessonNum === 16) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B16_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 16: <span class="chinese-char">我想换一件</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 16`;
+        } else if (lessonNum === 17) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B17_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 17: <span class="chinese-char">你对什么运动感兴趣？</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 17`;
+        } else if (lessonNum === 18) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B18_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 18: <span class="chinese-char">周末过得怎么样</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 18`;
         }
     } else if (currentCourse === "Từ vựng theo chủ đề") {
         VOCAB_DATA = [...VOCAB_GUOJIA];

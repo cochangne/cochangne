@@ -746,6 +746,88 @@ const VOCAB_GUOJIA = [
     { char: "人", pinyin: "rén", hanViet: "Nhân", meaning: "Người", pos: "Danh từ" }
 ];
 
+// ==========================================================================
+// DỮ LIỆU TỪ VỰNG LỚP GIAO TIẾP 3 (BÀI 13 - 18)
+// Chờ cập nhật từ vựng từ người dùng
+// ==========================================================================
+// Bài 13: 你是在哪儿长大的？
+const GIAO_TIEP_3_B13_VOCAB = [
+    { char: "记者", pinyin: "jìzhě", hanViet: "Ký giả", meaning: "Nhà báo, phóng viên", pos: "Danh từ" },
+    { char: "作家", pinyin: "zuòjiā", hanViet: "Tác gia", meaning: "Nhà văn", pos: "Danh từ" },
+    { char: "警察", pinyin: "jǐngchá", hanViet: "Cảnh sát", meaning: "Cảnh sát, công an", pos: "Danh từ" },
+    { char: "出生", pinyin: "chūshēng", hanViet: "Xuất sinh", meaning: "Sinh ra, ra đời", pos: "Động từ" },
+    { char: "长大", pinyin: "zhǎngdà", hanViet: "Trưởng đại", meaning: "Lớn lên, trưởng thành", pos: "Động từ" },
+    { char: "小学", pinyin: "xiǎoxué", hanViet: "Tiểu học", meaning: "Tiểu học, cấp 1", pos: "Danh từ" },
+    { char: "初中", pinyin: "chūzhōng", hanViet: "Sơ trung", meaning: "Trung học cơ sở, cấp 2", pos: "Danh từ" },
+    { char: "高中", pinyin: "gāozhōng", hanViet: "Cao trung", meaning: "Trung học phổ thông, cấp 3", pos: "Danh từ" },
+    { char: "大学", pinyin: "dàxué", hanViet: "Đại học", meaning: "Đại học, trường đại học", pos: "Danh từ" },
+    { char: "怎么", pinyin: "zěnme", hanViet: "Chẩm ma", meaning: "Sao, tại sao, như thế nào", pos: "Đại từ" },
+    { char: "毕业", pinyin: "bìyè", hanViet: "Tốt nghiệp", meaning: "Tốt nghiệp", pos: "Động từ" },
+    { char: "专业", pinyin: "zhuānyè", hanViet: "Chuyên nghiệp", meaning: "Chuyên ngành, ngành học", pos: "Danh từ" },
+    { char: "新闻", pinyin: "xīnwén", hanViet: "Tân văn", meaning: "Báo chí, tin tức, thời sự", pos: "Danh từ" },
+    { char: "文学", pinyin: "wénxué", hanViet: "Văn học", meaning: "Văn học", pos: "Danh từ" },
+    { char: "经济", pinyin: "jīngjì", hanViet: "Kinh tế", meaning: "Kinh tế", pos: "Danh từ" },
+    { char: "师范", pinyin: "shīfàn", hanViet: "Sư phạm", meaning: "Sư phạm", pos: "Danh từ" },
+    { char: "金融", pinyin: "jīnróng", hanViet: "Kim dung", meaning: "Tài chính, ngân hàng", pos: "Danh từ" },
+    { char: "出差", pinyin: "chūchāi", hanViet: "Xuất sai", meaning: "Đi công tác", pos: "Động từ" },
+    { char: "加班", pinyin: "jiābān", hanViet: "Gia ban", meaning: "Tăng ca, làm thêm giờ", pos: "Động từ" },
+    { char: "已经", pinyin: "yǐjīng", hanViet: "Dĩ kinh", meaning: "Đã, rồi", pos: "Phó từ" },
+    { char: "对象", pinyin: "duìxiàng", hanViet: "Đối tượng", meaning: "Người yêu, đối tượng hẹn hò", pos: "Danh từ" },
+    { char: "结婚", pinyin: "jiéhūn", hanViet: "Kết hôn", meaning: "Kết hôn, lập gia đình", pos: "Động từ" },
+    { char: "约会", pinyin: "yuēhuì", hanViet: "Ước hội", meaning: "Hẹn hò", pos: "Động từ / Danh từ" },
+    { char: "谈恋爱", pinyin: "tán liàn'ài", hanViet: "Đàm luyến ái", meaning: "Yêu đương, hẹn hò", pos: "Động từ" },
+    { char: "希望", pinyin: "xīwàng", hanViet: "Hy vọng", meaning: "Hy vọng, mong muốn", pos: "Động từ / Danh từ" },
+    { char: "单身", pinyin: "dānshēn", hanViet: "Đơn thân", meaning: "Độc thân", pos: "Tính từ / Động từ" },
+    { char: "辛苦", pinyin: "xīnkǔ", hanViet: "Tân khổ", meaning: "Vất vả, cực nhọc", pos: "Tính từ" },
+    { char: "轻松", pinyin: "qīngsōng", hanViet: "Khinh tùng", meaning: "Nhẹ nhàng, thoải mái", pos: "Tính từ" },
+    { char: "收入", pinyin: "shōurù", hanViet: "Thu nhập", meaning: "Thu nhập", pos: "Danh từ" },
+    { char: "有意思", pinyin: "yǒu yìsi", hanViet: "Hữu ý tứ", meaning: "Thú vị, hay ho", pos: "Cụm từ / Tính từ" },
+    { char: "无聊", pinyin: "wúliáo", hanViet: "Vô liêu", meaning: "Nhàm chán, buồn tẻ", pos: "Tính từ" },
+    { char: "当", pinyin: "dāng", hanViet: "Đương", meaning: "Làm (nghề gì đó), đảm nhiệm", pos: "Động từ" },
+    { char: "觉得", pinyin: "juéde", hanViet: "Giác đắc", meaning: "Cảm thấy, thấy", pos: "Động từ" },
+    { char: "认为", pinyin: "rènwéi", hanViet: "Nhận vi", meaning: "Cho rằng, nghĩ rằng", pos: "Động từ" },
+    { char: "着急", pinyin: "zháojí", hanViet: "Trứ cấp", meaning: "Lo lắng, sốt ruột, vội", pos: "Tính từ / Động từ" },
+    { char: "生气", pinyin: "shēngqì", hanViet: "Sinh khí", meaning: "Tức giận, giận dữ", pos: "Động từ / Tính từ" },
+    { char: "紧张", pinyin: "jǐnzhāng", hanViet: "Khẩn trương", meaning: "Căng thẳng, hồi hộp", pos: "Tính từ" },
+    { char: "丢脸", pinyin: "diūliǎn", hanViet: "Điu liễn", meaning: "Mất mặt, xấu hổ", pos: "Động từ / Tính từ" },
+    { char: "面试", pinyin: "miànshì", hanViet: "Diện thí", meaning: "Phỏng vấn (xin việc)", pos: "Động từ / Danh từ" },
+    { char: "因为", pinyin: "yīnwèi", hanViet: "Nhân vi", meaning: "Bởi vì, vì", pos: "Liên từ" },
+    { char: "以前", pinyin: "yǐqián", hanViet: "Dĩ tiền", meaning: "Trước đây, trước kia", pos: "Danh từ" },
+    { char: "过", pinyin: "guò", hanViet: "Quá", meaning: "Từng, đã từng; qua, trải qua", pos: "Trợ từ / Động từ" },
+    { char: "刚", pinyin: "gāng", hanViet: "Cương", meaning: "Vừa mới", pos: "Phó từ" },
+    { char: "都", pinyin: "dōu", hanViet: "Đô", meaning: "Đều, tất cả", pos: "Phó từ" },
+    { char: "换", pinyin: "huàn", hanViet: "Hoán", meaning: "Đổi, thay đổi", pos: "Động từ" },
+    { char: "份", pinyin: "fèn", hanViet: "Phần", meaning: "Phần, bản (lượng từ chỉ công việc)", pos: "Lượng từ" },
+    { char: "外甥", pinyin: "wàisheng", hanViet: "Ngoại sinh", meaning: "Cháu trai (con của chị/em gái)", pos: "Danh từ" },
+    { char: "外甥子", pinyin: "wàishengzi", hanViet: "Ngoại sinh tử", meaning: "Cháu trai (con của chị/em gái)", pos: "Danh từ" },
+    { char: "外甥女", pinyin: "wàishengnǚ", hanViet: "Ngoại sinh nữ", meaning: "Cháu gái (con của chị/em gái)", pos: "Danh từ" },
+    { char: "侄子", pinyin: "zhízi", hanViet: "Điệt tử", meaning: "Cháu trai (con của anh/em trai)", pos: "Danh từ" },
+    { char: "侄女", pinyin: "zhínǚ", hanViet: "Điệt nữ", meaning: "Cháu gái (con của anh/em trai)", pos: "Danh từ" }
+];
+
+// Bài 14: 你比以前更漂亮了。
+const GIAO_TIEP_3_B14_VOCAB = [];
+
+// Bài 15: 你是新搬来的吧？
+const GIAO_TIEP_3_B15_VOCAB = [];
+
+// Bài 16: 我想换一件
+const GIAO_TIEP_3_B16_VOCAB = [];
+
+// Bài 17: 你对什么运动感兴趣？
+const GIAO_TIEP_3_B17_VOCAB = [];
+
+// Bài 18: 周末过得怎么样
+const GIAO_TIEP_3_B18_VOCAB = [];
+
+// Aliases cho Bài 1 - Bài 6 của Lớp Giao tiếp 3
+const GIAO_TIEP_3_B1_VOCAB = GIAO_TIEP_3_B13_VOCAB;
+const GIAO_TIEP_3_B2_VOCAB = GIAO_TIEP_3_B14_VOCAB;
+const GIAO_TIEP_3_B3_VOCAB = GIAO_TIEP_3_B15_VOCAB;
+const GIAO_TIEP_3_B4_VOCAB = GIAO_TIEP_3_B16_VOCAB;
+const GIAO_TIEP_3_B5_VOCAB = GIAO_TIEP_3_B17_VOCAB;
+const GIAO_TIEP_3_B6_VOCAB = GIAO_TIEP_3_B18_VOCAB;
+
 const LESSON_DIALOGUES = {
     "Giao tiếp 1": {
         1: [
@@ -881,6 +963,26 @@ const LESSON_DIALOGUES = {
             { speaker: "Học sinh A", role: "a", zh: "要的，我们把彩色气球挂到墙上。晚点儿朋友们就会来了。", pinyin: "Yào de, wǒmen bǎ cǎisè qìqiú guà dào qiáng shang. Wǎndiǎnr péngyoumen jiù huì lái le.", vi: "Có chứ, chúng mình treo bóng bay sắc màu lên tường nhé. Lát nữa muộn một chút là các bạn sẽ tới rồi đấy." },
             { speaker: "Học sinh B", role: "b", zh: "太棒了！一切都准备好了，六点半我去楼下接大家！", pinyin: "Tài bàng le! Yíqiè dōu zhǔnbèi hǎo le, liù diǎn bàn wǒ qù lóuxià jiē dàjiā!", vi: "Tuyệt vời ông mặt trời! Mọi thứ đã chuẩn bị xong xuôi hết rồi, 6 rưỡi tớ xuống tầng đón mọi người nhé!" }
         ]
+    },
+    "Giao tiếp 3": {
+        1: [
+            { speaker: "Học sinh A", role: "a", zh: "你是哪年出生的？你是在哪儿出生长大的？", pinyin: "Nǐ shì nǎ nián chūshēng de? Nǐ shì zài nǎr chūshēng zhǎngdà de?", vi: "Bạn sinh năm nào? Bạn sinh ra và lớn lên ở đâu thế?" },
+            { speaker: "Học sinh B", role: "b", zh: "我是1999年出生的，我是在胡志明市出生和长大的。", pinyin: "Wǒ shì yī-jiǔ-jiǔ-jiǔ nián chūshēng de, wǒ shì zài Húzhìmíng shì chūshēng hé zhǎngdà de.", vi: "Mình sinh năm 1999, mình sinh ra và lớn lên ở Thành phố Hồ Chí Minh." },
+            { speaker: "Học sinh A", role: "a", zh: "那你是在哪儿上小学、初中、高中和大学的？", pinyin: "Nà nǐ shì zài nǎr shàng xiǎoxué, chūzhōng, gāozhōng hé dàxué de?", vi: "Thế bạn học tiểu học, cấp 2, cấp 3 và đại học ở đâu?" },
+            { speaker: "Học sinh B", role: "b", zh: "我在英国上了三年的高中，2017年来到胡志明市上大学。你是学什么专业的？", pinyin: "Wǒ zài Yīngguó shàng le sān nián de gāozhōng, èr-líng-yī-qī nián lái dào Húzhìmíng shì shàng dàxué. Nǐ shì xué shénme zhuānyè de?", vi: "Mình đã học 3 năm cấp 3 ở Anh, năm 2017 thì đến TP.HCM học đại học. Bạn học chuyên ngành gì thế?" },
+            { speaker: "Học sinh A", role: "a", zh: "我是学经济专业的，以前刚毕业的时候我当记者。后来我换了一份工作，现在当老师。", pinyin: "Wǒ shì xué jīngjì zhuānyè de, yǐqián gāng bìyè de shíhou wǒ dāng jìzhě. Hòulái wǒ huàn le yí fèn gōngzuò, xiànzài dāng lǎoshī.", vi: "Mình học chuyên ngành kinh tế, trước đây lúc mới tốt nghiệp mình làm nhà báo. Sau đó mình đổi một công việc khác, bây giờ làm giáo viên." },
+            { speaker: "Học sinh B", role: "b", zh: "你怎么不当记者了？", pinyin: "Nǐ zěnme bù dāng jìzhě le?", vi: "Sao bạn lại không làm nhà báo nữa?" },
+            { speaker: "Học sinh A", role: "a", zh: "因为我觉得当记者很辛苦，常常要出差和加班。我觉得当老师很有意思，可是收入不太高。你觉得当警察或者作家怎么样？", pinyin: "Yīnwèi wǒ juéde dāng jìzhě hěn xīnkǔ, chángcháng yào chūchāi hé jiābān. Wǒ juéde dāng lǎoshī hěn yǒu yìsi, kěshì shōurù bú tài gāo. Nǐ juéde dāng jǐngchá huòzhě zuòjiā zěnmeyàng?", vi: "Bởi vì mình thấy làm nhà báo rất vất vả, thường xuyên phải đi công tác và tăng ca. Mình thấy làm giáo viên rất thú vị, nhưng thu nhập không cao lắm. Bạn thấy làm cảnh sát hay nhà văn thì thế nào?" },
+            { speaker: "Học sinh B", role: "b", zh: "我认为当警察也很辛苦，当作家虽然轻松一点儿，但有时候很无聊。对了，明天我有一个金融公司的面试，我现在很紧张！", pinyin: "Wǒ rènwéi dāng jǐngchá yě hěn xīnkǔ, dāng zuòjiā suīrán qīngsōng yìdiǎnr, dàn yǒu shíhou hěn wúliáo. Duìle, míngtiān wǒ yǒu yí gè jīnróng gōngsī de miànshì, wǒ xiànzài hěn jǐnzhāng!", vi: "Mình cho rằng làm cảnh sát cũng rất vất vả, làm nhà văn tuy thoải mái hơn chút nhưng có lúc hơi buồn tẻ. À đúng rồi, ngày mai mình có buổi phỏng vấn ở công ty tài chính, bây giờ mình hồi hộp quá!" },
+            { speaker: "Học sinh A", role: "a", zh: "别着急，你准备好了就不会丢脸的！你现在还单身吗？有没有对象，结婚了吗？", pinyin: "Bié zháojí, nǐ zhǔnbèi hǎo le jiù bú huì diūliǎn de! Nǐ xiànzài hái dānshēn ma? Yǒu méiyǒu duìxiàng, jiéhūn le ma?", vi: "Đừng lo lắng, bạn chuẩn bị kỹ rồi thì sẽ không bị mất mặt đâu! Bây giờ bạn vẫn độc thân à? Có người yêu chưa, kết hôn chưa?" },
+            { speaker: "Học sinh B", role: "b", zh: "我还没结婚呢，现在还是单身！我每天工作很忙，没有时间谈恋爱和约会。你呢？你为什么着急啊？", pinyin: "Wǒ hái méi jiéhūn ne, xiànzài háishì dānshēn! Wǒ měitiān gōngzuò hěn máng, méiyǒu shíjiān tán liàn'ài hé yuēhuì. Nǐ ne? Nǐ wèishénme zháojí a?", vi: "Mình vẫn chưa kết hôn đâu, giờ vẫn độc thân! Mỗi ngày mình bận rộn công việc, không có thời gian yêu đương với hẹn hò. Còn bạn? Sao bạn có vẻ sốt ruột thế?" },
+            { speaker: "Học sinh A", role: "a", zh: "因为我姐姐已经结婚了，我已经有外甥女、侄子和侄女了，现在我还希望有一个外甥呢！", pinyin: "Yīnwèi wǒ jiějie yǐjīng jiéhūn le, wǒ yǐjīng yǒu wàishengnǚ, zhízi hé zhínǚ le, xiànzài wǒ hái xīwàng yǒu yí gè wàisheng ne!", vi: "Tại vì chị gái mình đã kết hôn rồi, mình đã có cháu gái ngoại, cháu trai nội và cháu gái nội rồi, giờ mình còn mong có thêm một đứa cháu trai ngoại nữa!" }
+        ],
+        2: [],
+        3: [],
+        4: [],
+        5: [],
+        6: []
     },
     "Từ vựng theo chủ đề": {
         1: [
@@ -1222,7 +1324,65 @@ const CHAR_DATABASE = {
     "扇": { hanViet: "Phiến", radical: "Hộ (户) - cánh cửa, cái quạt", strokes: 10 },
     "墙": { hanViet: "Tường", radical: "Thổ (土) - đất cát, bức tường", strokes: 14 },
     "晚": { hanViet: "Vãn", radical: "Nhật (日) - mặt trời, buổi tối", strokes: 11 },
-    "为": { hanViet: "Vị", radical: "Vi (为) - vì, làm", strokes: 4 }
+    "为": { hanViet: "Vị", radical: "Vi (为) - vì, làm", strokes: 4 },
+
+    // Bài 13 (Giao tiếp 3 - Bài 1): 你是在哪儿长大的？
+    "记": { hanViet: "Ký", radical: "Ngôn (讠) - lời nói, ghi chép", strokes: 5 },
+    "者": { hanViet: "Giả", radical: "Lão (耂) - người, tác giả", strokes: 8 },
+    "警": { hanViet: "Cảnh", radical: "Ngôn (言) - lời nói, cảnh giác", strokes: 19 },
+    "察": { hanViet: "Sát", radical: "Miên (宀) - mái nhà, xem xét", strokes: 14 },
+    "长": { hanViet: "Trưởng / Trường", radical: "Trường (长) - dài, lớn lên", strokes: 4 },
+    "小": { hanViet: "Tiểu", radical: "Tiểu (小) - nhỏ bé", strokes: 3 },
+    "初": { hanViet: "Sơ", radical: "Y (衤) - áo quần, ban đầu", strokes: 7 },
+    "高": { hanViet: "Cao", radical: "Cao (高) - cao lớn", strokes: 10 },
+    "毕": { hanViet: "Tất", radical: "Bỉ (比) - so sánh, kết thúc", strokes: 6 },
+    "专": { hanViet: "Chuyên", radical: "Nhất (一) - chuyên tâm", strokes: 4 },
+    "闻": { hanViet: "Văn", radical: "Môn (门) - cánh cửa, nghe tin", strokes: 9 },
+    "文": { hanViet: "Văn", radical: "Văn (文) - văn chương, chữ viết", strokes: 4 },
+    "经": { hanViet: "Kinh", radical: "Mịch (纟) - sợi tơ, trải qua", strokes: 8 },
+    "济": { hanViet: "Tế", radical: "Thủy (氵) - nước, cứu giúp", strokes: 9 },
+    "范": { hanViet: "Phạm", radical: "Thảo (艹) - cỏ cây, khuôn mẫu", strokes: 8 },
+    "金": { hanViet: "Kim", radical: "Kim (金) - kim loại, vàng", strokes: 8 },
+    "融": { hanViet: "Dung", radical: "Trùng (虫) - sâu bọ, hòa hợp", strokes: 16 },
+    "已": { hanViet: "Dĩ", radical: "Kỷ (己) - đã, xong rồi", strokes: 3 },
+    "象": { hanViet: "Tượng", radical: "Thỉ (豕) - con voi, hình tượng", strokes: 11 },
+    "结": { hanViet: "Kết", radical: "Mịch (纟) - sợi tơ, kết nối", strokes: 9 },
+    "婚": { hanViet: "Hôn", radical: "Nữ (女) - phụ nữ, cưới hỏi", strokes: 11 },
+    "约": { hanViet: "Ước", radical: "Mịch (纟) - sợi tơ, hẹn ước", strokes: 6 },
+    "会": { hanViet: "Hội", radical: "Nhân (人) - con người, gặp gỡ", strokes: 6 },
+    "谈": { hanViet: "Đàm", radical: "Ngôn (讠) - lời nói, trò chuyện", strokes: 10 },
+    "恋": { hanViet: "Luyến", radical: "Tâm (心) - tấm lòng, yêu mến", strokes: 10 },
+    "爱": { hanViet: "Ái", radical: "Trảo (爫) - yêu thương", strokes: 10 },
+    "希": { hanViet: "Hy", radical: "Cân (巾) - khăn vải, hy vọng", strokes: 7 },
+    "望": { hanViet: "Vọng", radical: "Nguyệt (月) - mặt trăng, trông mong", strokes: 11 },
+    "单": { hanViet: "Đơn", radical: "Bát (丷) - đơn lẻ, một mình", strokes: 8 },
+    "身": { hanViet: "Thân", radical: "Thân (身) - thân thể, bản thân", strokes: 7 },
+    "辛": { hanViet: "Tân", radical: "Tân (辛) - cay đắng, vất vả", strokes: 7 },
+    "苦": { hanViet: "Khổ", radical: "Thảo (艹) - cỏ đắng, cực nhọc", strokes: 8 },
+    "轻": { hanViet: "Khinh", radical: "Xa (车) - xe cộ, nhẹ nhàng", strokes: 9 },
+    "松": { hanViet: "Tùng", radical: "Mộc (木) - cây tùng, thoải mái", strokes: 8 },
+    "收": { hanViet: "Thu", radical: "Phộc (攵) - đánh khẽ, thu nhận", strokes: 6 },
+    "入": { hanViet: "Nhập", radical: "Nhập (入) - đi vào, thu vào", strokes: 2 },
+    "思": { hanViet: "Tư", radical: "Tâm (心) - tấm lòng, suy nghĩ", strokes: 9 },
+    "无": { hanViet: "Vô", radical: "Vô (无) - không có", strokes: 4 },
+    "当": { hanViet: "Đương", radical: "Tiểu (⺌) - gánh vác, làm nghề", strokes: 6 },
+    "得": { hanViet: "Đắc", radical: "Xích (彳) - bước đi, đạt được", strokes: 11 },
+    "认": { hanViet: "Nhận", radical: "Ngôn (讠) - lời nói, nhận biết", strokes: 4 },
+    "着": { hanViet: "Trứ", radical: "Mục (目) - con mắt, lo lắng", strokes: 11 },
+    "急": { hanViet: "Cấp", radical: "Tâm (心) - tấm lòng, vội vàng", strokes: 9 },
+    "紧": { hanViet: "Khẩn", radical: "Mịch (糸) - sợi tơ, căng thẳng", strokes: 10 },
+    "张": { hanViet: "Trương", radical: "Cung (弓) - cây cung, căng ra", strokes: 7 },
+    "丢": { hanViet: "Điu", radical: "Phiệt (丿) - nét phẩy, làm mất", strokes: 6 },
+    "试": { hanViet: "Thí", radical: "Ngôn (讠) - lời nói, thử nghiệm", strokes: 8 },
+    "甥": { hanViet: "Sinh", radical: "Sinh (生) - sinh ra, cháu ngoại", strokes: 12 },
+    "子": { hanViet: "Tử", radical: "Tử (子) - con cái", strokes: 3 },
+    "以": { hanViet: "Dĩ", radical: "Nhân (人) - con người, lấy, để", strokes: 4 },
+    "过": { hanViet: "Quá", radical: "Sước (辶) - bước đi, đi qua", strokes: 6 },
+    "刚": { hanViet: "Cương", radical: "Đao (刂) - con dao, vừa mới", strokes: 6 },
+    "都": { hanViet: "Đô", radical: "Ấp (阝) - vùng đất, đều, tất cả", strokes: 10 },
+    "换": { hanViet: "Hoán", radical: "Thủ (扌) - bàn tay, thay đổi", strokes: 10 },
+    "女": { hanViet: "Nữ", radical: "Nữ (女) - phụ nữ, con gái", strokes: 3 },
+    "侄": { hanViet: "Điệt", radical: "Nhân (亻) - con người, cháu (con anh/em trai)", strokes: 8 }
 };
 
 // Application State Variables
@@ -1538,8 +1698,8 @@ function initClassFilters() {
  * --------------------------------------------------------------------------
  */
 window.enterCourse = function(courseName) {
-    if (courseName !== "Giao tiếp 1" && courseName !== "Giao tiếp 2" && courseName !== "Từ vựng theo chủ đề") {
-        alert(`Khóa học ${courseName} của cô Chang hiện đang được nâng cấp tài liệu tương tác. Bạn vui lòng chọn học lớp 'Giao tiếp 1', 'Giao tiếp 2' hoặc 'Từ vựng theo chủ đề' để khám phá trọn vẹn nhé! 💕`);
+    if (courseName !== "Giao tiếp 1" && courseName !== "Giao tiếp 2" && courseName !== "Giao tiếp 3" && courseName !== "Từ vựng theo chủ đề") {
+        alert(`Khóa học ${courseName} của cô Chang hiện đang được nâng cấp tài liệu tương tác. Bạn vui lòng chọn học lớp 'Giao tiếp 1', 'Giao tiếp 2', 'Giao tiếp 3' hoặc 'Từ vựng theo chủ đề' để khám phá trọn vẹn nhé! 💕`);
         return;
     }
 
@@ -1664,6 +1824,56 @@ window.enterCourse = function(courseName) {
                     <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
                 </div>
             `;
+        } else if (courseName === "Giao tiếp 3") {
+            gridContainer.innerHTML = `
+                <!-- Lesson 1 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(1)">
+                    <div class="lesson-num">Bài 1</div>
+                    <h3><span class="chinese-char">你是在哪儿长大的？</span></h3>
+                    <p class="lesson-desc-text">Giao tiếp về nơi sinh ra và lớn lên, học vấn, chuyên ngành, công việc, thu nhập và chuyện tình cảm.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 2 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(2)">
+                    <div class="lesson-num">Bài 2</div>
+                    <h3><span class="chinese-char">你比以前更漂亮了。</span></h3>
+                    <p class="lesson-desc-text">Khen ngợi diện mạo, so sánh sự thay đổi của người và vật (cấu trúc câu chữ 比), phong cách ăn mặc.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 3 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(3)">
+                    <div class="lesson-num">Bài 3</div>
+                    <h3><span class="chinese-char">你是新搬来的吧？</span></h3>
+                    <p class="lesson-desc-text">Chào hỏi hàng xóm láng giềng mới, làm quen khu dân cư, hỏi thăm nhà cửa và môi trường sống.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 4 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(4)">
+                    <div class="lesson-num">Bài 4</div>
+                    <h3><span class="chinese-char">我想换一件</span></h3>
+                    <p class="lesson-desc-text">Mua sắm trang phục, thử đồ, đổi trả hàng hóa, kích cỡ, màu sắc và trao đổi với nhân viên bán hàng.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 5 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(5)">
+                    <div class="lesson-num">Bài 5</div>
+                    <h3><span class="chinese-char">你对什么运动感兴趣？</span></h3>
+                    <p class="lesson-desc-text">Thể thao, sở thích cá nhân, rèn luyện sức khỏe, mẫu câu "对...感兴趣" (có hứng thú với...).</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+
+                <!-- Lesson 6 (Unlocked) -->
+                <div class="lesson-card unlocked border-yellow cursor-pointer" onclick="enterLesson(6)">
+                    <div class="lesson-num">Bài 6</div>
+                    <h3><span class="chinese-char">周末过得怎么样</span></h3>
+                    <p class="lesson-desc-text">Hỏi thăm các hoạt động giải trí cuối tuần, chia sẻ trải nghiệm, thư giãn và kế hoạch nghỉ ngơi.</p>
+                    <span class="lesson-status-badge">Sẵn sàng học &rarr;</span>
+                </div>
+            `;
         } else if (courseName === "Từ vựng theo chủ đề") {
             gridContainer.innerHTML = `
                 <!-- Lesson 1 (Unlocked) -->
@@ -1722,7 +1932,12 @@ window.enterCourse = function(courseName) {
 };
 
 window.enterLesson = function(lessonNum) {
-    if (lessonNum !== 1 && lessonNum !== 2 && lessonNum !== 3 && lessonNum !== 4 && lessonNum !== 5 && lessonNum !== 6 && lessonNum !== 7 && lessonNum !== 8 && lessonNum !== 9 && lessonNum !== 10 && lessonNum !== 11 && lessonNum !== 12) {
+    if (currentCourse === "Giao tiếp 3" && lessonNum >= 13 && lessonNum <= 18) {
+        lessonNum = lessonNum - 12; // Chuyển đổi dữ liệu cũ 13-18 sang 1-6
+    }
+
+    const validLessons = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+    if (!validLessons.includes(lessonNum)) {
         alert("Bài học này đang được Cô Chang chuẩn bị nội dung. Bạn hãy chọn học các bài đang sẵn sàng nhé! 🥰");
         return;
     }
@@ -1795,6 +2010,38 @@ window.enterLesson = function(lessonNum) {
             document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 2 - Bài 12: <span class="chinese-char">请把桌子擦一下</span>`;
             document.getElementById('workspace-badge').innerText = `Giao tiếp 2 • Bài 12`;
         }
+    } else if (currentCourse === "Giao tiếp 3") {
+        if (lessonNum === 1) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B1_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 1: <span class="chinese-char">你是在哪儿长大的？</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 1`;
+        } else if (lessonNum === 2) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B2_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 2: <span class="chinese-char">你比以前更漂亮了。</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 2`;
+        } else if (lessonNum === 3) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B3_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 3: <span class="chinese-char">你是新搬来的吧？</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 3`;
+        } else if (lessonNum === 4) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B4_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 4: <span class="chinese-char">我想换一件</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 4`;
+        } else if (lessonNum === 5) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B5_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 5: <span class="chinese-char">你对什么运动感兴趣？</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 5`;
+        } else if (lessonNum === 6) {
+            VOCAB_DATA = [...GIAO_TIEP_3_B6_VOCAB];
+            document.getElementById('workspace-badge').style.display = 'inline-block';
+            document.getElementById('workspace-lesson-title').innerHTML = `Lớp Giao tiếp 3 - Bài 6: <span class="chinese-char">周末过得怎么样</span>`;
+            document.getElementById('workspace-badge').innerText = `Giao tiếp 3 • Bài 6`;
+        }
     } else if (currentCourse === "Từ vựng theo chủ đề") {
         VOCAB_DATA = [...VOCAB_GUOJIA];
         document.getElementById('workspace-badge').style.display = 'none';
@@ -1815,8 +2062,12 @@ window.enterLesson = function(lessonNum) {
     // Update quiz start screen text dynamically
     const quizDescEl = document.getElementById('quiz-intro-desc');
     if (quizDescEl) {
-        let lessonName = (currentCourse === "Giao tiếp 1" || currentCourse === "Giao tiếp 2") ? `Bài ${lessonNum}` : `Chủ đề ${lessonNum}`;
-        quizDescEl.innerHTML = `Hệ thống tự động thiết kế bộ đề **30 câu hỏi** trắc nghiệm & tự luận đa dạng từ ${VOCAB_DATA.length} từ vựng của ${lessonName} để kiểm tra năng lực của bạn.`;
+        let lessonName = (currentCourse === "Giao tiếp 1" || currentCourse === "Giao tiếp 2" || currentCourse === "Giao tiếp 3") ? `Bài ${lessonNum}` : `Chủ đề ${lessonNum}`;
+        if (VOCAB_DATA.length > 0) {
+            quizDescEl.innerHTML = `Hệ thống tự động thiết kế bộ đề **30 câu hỏi** trắc nghiệm & tự luận đa dạng từ ${VOCAB_DATA.length} từ vựng của ${lessonName} để kiểm tra năng lực của bạn.`;
+        } else {
+            quizDescEl.innerHTML = `Nội dung từ vựng và bài tập của ${lessonName} đang được chuẩn bị. Bạn hãy đón chờ nhé! 💕`;
+        }
     }
     
     // Reset quiz startup screen
@@ -1873,7 +2124,7 @@ function loadDialogue() {
     container.innerHTML = '';
     
     const courseDialogues = LESSON_DIALOGUES[currentCourse];
-    if (!courseDialogues || !courseDialogues[currentLesson]) {
+    if (!courseDialogues || !courseDialogues[currentLesson] || courseDialogues[currentLesson].length === 0) {
         container.innerHTML = '<p class="text-center" style="grid-column: 1/-1; padding: 40px; color: var(--color-text-light); font-style: italic;">Bài khóa của bài học này đang được chuẩn bị. Bạn hãy xem các bài khác nhé! 💕</p>';
         const playAllBtn = document.getElementById('btn-play-all-dialogue');
         if (playAllBtn) playAllBtn.style.display = 'none';
@@ -1996,13 +2247,25 @@ window.playAllDialogue = async function() {
  * --------------------------------------------------------------------------
  */
 function loadFlashcard(index) {
-    const word = VOCAB_DATA[index];
     const interactiveCard = document.getElementById('interactive-flashcard');
     
     // Reset card flip to front face first
     if (interactiveCard) {
         interactiveCard.classList.remove('flipped');
     }
+
+    if (!VOCAB_DATA || VOCAB_DATA.length === 0) {
+        document.getElementById('fc-front-char').innerText = "📝";
+        document.getElementById('fc-back-char').innerText = "Đang chuẩn bị";
+        document.getElementById('fc-back-pinyin').innerText = "";
+        document.getElementById('fc-back-meaning').innerText = "Từ vựng của bài học này đang được chuẩn bị. Bạn hãy quay lại sau nhé! 💕";
+        document.getElementById('fc-back-pos').innerText = "Thông báo";
+        document.getElementById('fc-progress').innerText = "0 / 0";
+        return;
+    }
+
+    const word = VOCAB_DATA[index] || VOCAB_DATA[0];
+    if (!word) return;
 
     // Load textual contents
     document.getElementById('fc-front-char').innerText = word.char;
@@ -2023,11 +2286,13 @@ window.flipCard = function() {
 };
 
 window.prevCard = function() {
+    if (!VOCAB_DATA || VOCAB_DATA.length === 0) return;
     fcIndex = (fcIndex - 1 + VOCAB_DATA.length) % VOCAB_DATA.length;
     loadFlashcard(fcIndex);
 };
 
 window.nextCard = function() {
+    if (!VOCAB_DATA || VOCAB_DATA.length === 0) return;
     fcIndex = (fcIndex + 1) % VOCAB_DATA.length;
     loadFlashcard(fcIndex);
 };
@@ -2038,6 +2303,7 @@ window.speakWord = function(event) {
         event.stopPropagation(); // Avoid triggering card flip click!
     }
 
+    if (!VOCAB_DATA || VOCAB_DATA.length === 0 || !VOCAB_DATA[fcIndex]) return;
     const word = VOCAB_DATA[fcIndex].char;
     speakChineseText(word);
 };
@@ -2068,6 +2334,11 @@ function loadCharacterBreakdowns() {
     if (!gridContainer) return;
 
     gridContainer.innerHTML = ''; // Reset grid container
+
+    if (!VOCAB_DATA || VOCAB_DATA.length === 0) {
+        gridContainer.innerHTML = '<p class="text-center" style="grid-column: 1/-1; padding: 40px; color: var(--color-text-light); font-style: italic;">Chưa có dữ liệu bóc tách chữ Hán cho bài học này. Nội dung sẽ được cập nhật sớm! 💕</p>';
+        return;
+    }
     
     const searchInput = document.getElementById('char-search-input');
     const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
@@ -2172,6 +2443,11 @@ function loadCharacterBreakdowns() {
  * --------------------------------------------------------------------------
  */
 window.startQuiz = function() {
+    if (!VOCAB_DATA || VOCAB_DATA.length === 0) {
+        alert("Nội dung bài tập và từ vựng của bài học này đang được chuẩn bị. Bạn hãy quay lại sau nhé! 🥰");
+        return;
+    }
+
     // Generate fresh questions
     generateQuizQuestions();
     
@@ -2318,6 +2594,7 @@ function generateQuizQuestions() {
 
         return; // Fixed sequence 1 to 30
     }
+
     // Special exact 30-question format for Giao tiếp 2 - Bài 8: 你的新家在哪儿？
     if (currentCourse === "Giao tiếp 2" && currentLesson === 8) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -2447,6 +2724,7 @@ function generateQuizQuestions() {
 
         return; // Fixed sequence 1 to 30
     }
+
     // Special exact 30-question format for Giao tiếp 2 - Bài 9: 你怎么了？
     if (currentCourse === "Giao tiếp 2" && currentLesson === 9) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -2576,6 +2854,7 @@ function generateQuizQuestions() {
 
         return; // Fixed sequence 1 to 30
     }
+
     // Special exact 30-question format for Giao tiếp 2 - Bài 10: 你会修电脑吗？
     if (currentCourse === "Giao tiếp 2" && currentLesson === 10) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -2705,6 +2984,7 @@ function generateQuizQuestions() {
 
         return; // Fixed sequence 1 to 30
     }
+
     // Special exact 30-question format for Giao tiếp 2 - Bài 11: 太冷了！
     if (currentCourse === "Giao tiếp 2" && currentLesson === 11) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -2834,6 +3114,7 @@ function generateQuizQuestions() {
 
         return; // Fixed sequence 1 to 30
     }
+
     // Special exact 30-question format for Giao tiếp 2 - Bài 12: 请把桌子擦一下
     if (currentCourse === "Giao tiếp 2" && currentLesson === 12) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -2964,6 +3245,136 @@ function generateQuizQuestions() {
         return; // Fixed sequence 1 to 30
     }
 
+    // Special exact 30-question format for Giao tiếp 3 - Bài 1: 你是在哪儿长大的？
+    if (currentCourse === "Giao tiếp 3" && currentLesson === 1) {
+        // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
+        const part1MC = [
+            { question: `1. Từ <span class="chinese-char">记者</span> có nghĩa là gì?`, ans: "Nhà báo, phóng viên", opts: ["Nhà báo, phóng viên", "Nhà văn", "Cảnh sát", "Giáo viên"] },
+            { question: `2. Từ <span class="chinese-char">作家</span> có phiên âm là gì?`, ans: "zuòjiā", opts: ["zuòjiā", "jìzhě", "jǐngchá", "zhuānyè"] },
+            { question: `3. Từ <span class="chinese-char">警察</span> có nghĩa là gì?`, ans: "Cảnh sát, công an", opts: ["Cảnh sát, công an", "Nhà báo", "Nhà văn", "Nhân viên"] },
+            { question: `4. Từ <span class="chinese-char">毕业</span> có phiên âm là gì?`, ans: "bìyè", opts: ["bìyè", "chūshēng", "zhǎngdà", "miànshì"] },
+            { question: `5. Từ <span class="chinese-char">专业</span> có nghĩa là gì?`, ans: "Chuyên ngành, ngành học", opts: ["Chuyên ngành, ngành học", "Kinh tế", "Sư phạm", "Văn học"] },
+            { question: `6. Ngành "Tài chính, ngân hàng" tiếng Trung là gì?`, ans: "金融", opts: ["金融", "经济", "新闻", "师范"] },
+            { question: `7. Từ <span class="chinese-char">出差</span> có nghĩa là gì?`, ans: "Đi công tác", opts: ["Đi công tác", "Tăng ca", "Phỏng vấn", "Kết hôn"] },
+            { question: `8. Từ <span class="chinese-char">加班</span> có phiên âm là gì?`, ans: "jiābān", opts: ["jiābān", "chūchāi", "jiéhūn", "yuēhuì"] },
+            { question: `9. Từ <span class="chinese-char">谈恋爱</span> có nghĩa là gì?`, ans: "Yêu đương, hẹn hò", opts: ["Yêu đương, hẹn hò", "Kết hôn", "Độc thân", "Phỏng vấn"] },
+            { question: `10. Từ <span class="chinese-char">辛苦</span> có nghĩa là gì?`, ans: "Vất vả, cực nhọc", opts: ["Vất vả, cực nhọc", "Nhẹ nhàng, thoải mái", "Thú vị", "Nhàm chán"] },
+            { question: `11. Từ <span class="chinese-char">轻松</span> có phiên âm là gì?`, ans: "qīngsōng", opts: ["qīngsōng", "xīnkǔ", "jǐnzhāng", "zháojí"] },
+            { question: `12. Từ <span class="chinese-char">收入</span> có nghĩa là gì?`, ans: "Thu nhập", opts: ["Thu nhập", "Chuyên ngành", "Đối tượng", "Hy vọng"] },
+            { question: `13. Từ <span class="chinese-char">有意思</span> trái nghĩa với từ nào sau đây?`, ans: "无聊", opts: ["无聊", "紧张", "着急", "生气"] },
+            { question: `14. Từ <span class="chinese-char">面试</span> có nghĩa là gì?`, ans: "Phỏng vấn (xin việc)", opts: ["Phỏng vấn (xin việc)", "Mất mặt", "Hẹn hò", "Tốt nghiệp"] },
+            { question: `15. Từ <span class="chinese-char">着急</span> có nghĩa là gì?`, ans: "Lo lắng, sốt ruột, vội", opts: ["Lo lắng, sốt ruột, vội", "Tức giận", "Mất mặt", "Thoải mái"] },
+            { question: `16. "Cháu trai (con của chị/em gái)" trong tiếng Trung gọi là gì?`, ans: "外甥 / 外甥子", opts: ["外甥 / 外甥子", "外甥女", "侄子", "侄女"] }
+        ];
+
+        part1MC.forEach(item => {
+            quizQuestions.push({
+                type: "mc-meaning",
+                question: item.question,
+                correctAnswer: item.ans,
+                options: item.opts
+            });
+        });
+
+        // --- PART 2: 10 Sentence Rearrangement Questions (Questions 17 to 26) ---
+        const part2Rearrange = [
+            {
+                q: `17. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">哪儿 / 是 / 在 / 你 / 长大 / 出生 / 的 / ？</span>`,
+                ans: ["你是在哪儿出生长大的？", "你是在哪儿出生和长大的？"],
+                rubyAns: `<ruby>你<rt>nǐ</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>哪<rt>nǎ</rt></ruby><ruby>儿<rt>r</rt></ruby><ruby>出<rt>chū</rt></ruby><ruby>生<rt>shēng</rt></ruby><ruby>长<rt>zhǎng</rt></ruby><ruby>大<rt>dà</rt></ruby><ruby>的<rt>de</rt></ruby>？`
+            },
+            {
+                q: `18. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">胡志明市 / 是 / 在 / 我 / 出生 / 长大 / 和 / 的 / 。</span>`,
+                ans: ["我是在胡志明市出生和长大的。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>胡<rt>Hú</rt></ruby><ruby>志<rt>zhì</rt></ruby><ruby>明<rt>míng</rt></ruby><ruby>市<rt>shì</rt></ruby><ruby>出<rt>chū</rt></ruby><ruby>生<rt>shēng</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>长<rt>zhǎng</rt></ruby><ruby>大<rt>dà</rt></ruby><ruby>的<rt>de</rt></ruby>。`
+            },
+            {
+                q: `19. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">2017年 / 是 / 来 / 我 / 的 / 。</span>`,
+                ans: ["我是2017年来的。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>是<rt>shì</rt></ruby>2017<ruby>年<rt>nián</rt></ruby><ruby>来<rt>lái</rt></ruby><ruby>的<rt>de</rt></ruby>。`
+            },
+            {
+                q: `20. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">高中 / 在 / 是 / 你 / 哪儿 / 上 / 的 / ？</span>`,
+                ans: ["你是在哪儿上高中的？"],
+                rubyAns: `<ruby>你<rt>nǐ</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>哪<rt>nǎ</rt></ruby><ruby>儿<rt>r</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>高<rt>gāo</rt></ruby><ruby>中<rt>zhōng</rt></ruby><ruby>的<rt>de</rt></ruby>？`
+            },
+            {
+                q: `21. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">在 / 我 / 上了 / 三年 / 英国 / 高中 / 的 / 。</span>`,
+                ans: ["我在英国上了三年的高中。", "我在英国上了三年高中。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>英<rt>Yīng</rt></ruby><ruby>国<rt>guó</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>三<rt>sān</rt></ruby><ruby>年<rt>nián</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>高<rt>gāo</rt></ruby><ruby>中<rt>zhōng</rt></ruby>。`
+            },
+            {
+                q: `22. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">专业 / 是 / 你 / 学 / 什么 / 的 / ？</span>`,
+                ans: ["你是学什么专业的？"],
+                rubyAns: `<ruby>你<rt>nǐ</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>学<rt>xué</rt></ruby><ruby>什<rt>shén</rt></ruby><ruby>么<rt>me</rt></ruby><ruby>专<rt>zhuān</rt></ruby><ruby>业<rt>yè</rt></ruby><ruby>的<rt>de</rt></ruby>？`
+            },
+            {
+                q: `23. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">当 / 以后 / 毕业 / 记者 / 我 / 。</span>`,
+                ans: ["毕业以后我当记者。"],
+                rubyAns: `<ruby>毕<rt>bì</rt></ruby><ruby>业<rt>yè</rt></ruby><ruby>以<rt>yǐ</rt></ruby><ruby>后<rt>hòu</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>当<rt>dāng</rt></ruby><ruby>记<rt>jì</rt></ruby><ruby>者<rt>zhě</rt></ruby>。`
+            },
+            {
+                q: `24. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">很 / 我 / 记者 / 当 / 辛苦 / 觉得 / 。</span>`,
+                ans: ["我觉得当记者很辛苦。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>觉<rt>jué</rt></ruby><ruby>得<rt>de</rt></ruby><ruby>当<rt>dāng</rt></ruby><ruby>记<rt>jì</rt></ruby><ruby>者<rt>zhě</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>辛<rt>xīn</rt></ruby><ruby>苦<rt>kǔ</rt></ruby>。`
+            },
+            {
+                q: `25. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">没有 / 每天 / 时间 / 约会 / 我 / 很忙 / 工作 / ， / 。</span>`,
+                ans: ["我每天工作很忙，没有时间约会。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>每<rt>měi</rt></ruby><ruby>天<rt>tiān</rt></ruby><ruby>工<rt>gōng</rt></ruby><ruby>作<rt>zuò</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>忙<rt>máng</rt></ruby>，<ruby>没<rt>méi</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>时<rt>shí</rt></ruby><ruby>间<rt>jiān</rt></ruby><ruby>约<rt>yuē</rt></ruby><ruby>会<rt>huì</rt></ruby>。`
+            },
+            {
+                q: `26. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">希望 / 外甥 / 因为 / 有 / 我 / 一个 / 。</span>`,
+                ans: ["因为我希望有一个外甥。"],
+                rubyAns: `<ruby>因<rt>yīn</rt></ruby><ruby>为<rt>wèi</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>希<rt>xī</rt></ruby><ruby>望<rt>wàng</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>一<rt>yí</rt></ruby><ruby>个<rt>gè</rt></ruby><ruby>外<rt>wài</rt></ruby><ruby>甥<rt>sheng</rt></ruby>。`
+            }
+        ];
+
+        part2Rearrange.forEach(item => {
+            quizQuestions.push({
+                type: "written-rearrange",
+                question: item.q,
+                correctAnswer: item.ans,
+                rubyAnswer: item.rubyAns
+            });
+        });
+
+        // --- PART 3: 4 Translation Questions (Questions 27 to 30) ---
+        const part3Translation = [
+            {
+                q: `27. Dịch sang tiếng Trung câu sau:<br><b>"Tôi cảm thấy làm giáo viên rất thú vị, nhưng thu nhập không cao lắm."</b>`,
+                ans: ["我觉得当老师很有意思，可是收入不太高。", "我觉得当老师很有意思，但是收入不太高。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>觉<rt>jué</rt></ruby><ruby>得<rt>de</rt></ruby><ruby>当<rt>dāng</rt></ruby><ruby>老<rt>lǎo</rt></ruby><ruby>师<rt>shī</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>意<rt>yì</rt></ruby><ruby>思<rt>si</rt></ruby>，<ruby>可<rt>kě</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>收<rt>shōu</rt></ruby><ruby>入<rt>rù</rt></ruby><ruby>不<rt>bú</rt></ruby><ruby>太<rt>tài</rt></ruby><ruby>高<rt>gāo</rt></ruby>。`
+            },
+            {
+                q: `28. Dịch sang tiếng Trung câu sau:<br><b>"Tôi cho rằng làm cảnh sát rất vất vả, thu nhập cũng không cao."</b>`,
+                ans: ["我认为当警察很辛苦，收入也不高。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>认<rt>rèn</rt></ruby><ruby>为<rt>wéi</rt></ruby><ruby>当<rt>dāng</rt></ruby><ruby>警<rt>jǐng</rt></ruby><ruby>察<rt>chá</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>辛<rt>xīn</rt></ruby><ruby>苦<rt>kǔ</rt></ruby>，<ruby>收<rt>shōu</rt></ruby><ruby>入<rt>rù</rt></ruby><ruby>也<rt>yě</rt></ruby><ruby>不<rt>bù</rt></ruby><ruby>高<rt>gāo</rt></ruby>。`
+            },
+            {
+                q: `29. Dịch sang tiếng Trung câu sau:<br><b>"Tôi tốt nghiệp đại học năm 1999, tôi học chuyên ngành kinh tế."</b>`,
+                ans: ["我是1999年大学毕业的，我是学经济专业的。", "我1999年大学毕业，我是学经济专业的。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>是<rt>shì</rt></ruby>1999<ruby>年<rt>nián</rt></ruby><ruby>大<rt>dà</rt></ruby><ruby>学<rt>xué</rt></ruby><ruby>毕<rt>bì</rt></ruby><ruby>业<rt>yè</rt></ruby><ruby>的<rt>de</rt></ruby>，<ruby>我<rt>wǒ</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>学<rt>xué</rt></ruby><ruby>经<rt>jīng</rt></ruby><ruby>济<rt>jì</rt></ruby><ruby>专<rt>zhuān</rt></ruby><ruby>业<rt>yè</rt></ruby><ruby>的<rt>de</rt></ruby>。`
+            },
+            {
+                q: `30. Dịch sang tiếng Trung câu sau:<br><b>"Tôi vẫn chưa kết hôn vì không có thời gian hẹn hò, tôi hy vọng bạn trai tôi làm giáo viên."</b>`,
+                ans: ["我还没结婚呢，因为没有时间约会，我希望我男朋友当老师。", "我还没结婚，因为没有时间约会，我希望男朋友当老师。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>还<rt>hái</rt></ruby><ruby>没<rt>méi</rt></ruby><ruby>结<rt>jié</rt></ruby><ruby>婚<rt>hūn</rt></ruby><ruby>呢<rt>ne</rt></ruby>，<ruby>因<rt>yīn</rt></ruby><ruby>为<rt>wèi</rt></ruby><ruby>没<rt>méi</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>时<rt>shí</rt></ruby><ruby>间<rt>jiān</rt></ruby><ruby>约<rt>yuē</rt></ruby><ruby>会<rt>huì</rt></ruby>，<ruby>我<rt>wǒ</rt></ruby><ruby>希<rt>xī</rt></ruby><ruby>望<rt>wàng</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>男<rt>nán</rt></ruby><ruby>朋<rt>péng</rt></ruby><ruby>友<rt>you</rt></ruby><ruby>当<rt>dāng</rt></ruby><ruby>老<rt>lǎo</rt></ruby><ruby>师<rt>shī</rt></ruby>。`
+            }
+        ];
+
+        part3Translation.forEach(item => {
+            quizQuestions.push({
+                type: "written-translation",
+                question: item.q,
+                correctAnswer: item.ans,
+                rubyAnswer: item.rubyAns
+            });
+        });
+
+        return; // Fixed sequence 1 to 30
+    }
+
 
 
 
@@ -3044,12 +3455,13 @@ function generateQuizQuestions() {
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">老师是哪国人？</span><br>B: <span class="chinese-char">老师是_______人。</span> (Gợi ý: Nước Pháp)', ans: "法国", opts: ["法国", "中国", "意大利", "西班牙"] },
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">越南和中国是_______吗？</span><br>B: <span class="chinese-char">是的，它们是国家。</span>', ans: "国家", opts: ["国家", "名字", "同学", "号码"] },
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">她的手机_______是多少？</span><br>B: <span class="chinese-char">是 0988888888。</span>', ans: "号码", opts: ["号码", "手机", "名字", "老师"] },
-                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你是_______国人？</span><br>B: <span class="chinese-char">我是德国人。</span>', ans: "哪", opts: ["哪", "什么", "giữ", "谁"] },
+                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你是_______国人？</span><br>B: <span class="chinese-char">我是德国人。</span>', ans: "哪", opts: ["哪", "什么", "吗", "谁"] },
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">他是韩国人吗？</span><br>B: <span class="chinese-char">不，他是_______人。</span> (Gợi ý: Thái Lan)', ans: "泰国", opts: ["泰国", "韩国", "日本", "越南"] },
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">_______，你是李老师吗？</span><br>B: <span class="chinese-char">是的，我姓李。</span>', ans: "请问", opts: ["请问", "谢谢", "对不起", "没关系"] },
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你_______什么名字？</span><br>B: <span class="chinese-char">我叫玛丽。</span>', ans: "叫", opts: ["叫", "是", "姓", "的"] },
-                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你的手机号码是多少？</span><br>B: <span class="chinese-char">我的号码是：一二三_______五六七八九十。</span>', ans: "sì", opts: ["sì", "sí", "shí", "shì"] },
-                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">他是西班牙人吗？</span><br>B: <span class="chinese-char">是的，他是_______人。</span>', ans: "西班牙", opts: ["西班牙", "意大利", "英国", "德国"] }
+                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">他是西班牙人吗？</span><br>B: <span class="chinese-char">是的，他是_______人。</span>', ans: "西班牙", opts: ["西班牙", "意大利", "英国", "德国"] },
+                { q: 'Điền từ vào ô trống:<br><span class="chinese-char">认识您我很_______。</span>', ans: "高兴", opts: ["高兴", "好", "请问", "美国"] },
+                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你好吗？</span><br>B: <span class="chinese-char">我很好，_______？</span><br>A: <span class="chinese-char">我也很好。</span>', ans: "你呢", opts: ["你呢", "你吗", "你好", "请问"] }
             ];
         } else if (currentLesson === 2) {
             dialogues = [
@@ -3131,11 +3543,6 @@ function generateQuizQuestions() {
                 type: "written-fill-blank",
                 question: `Điền chữ Hán thích hợp để dịch câu "Bao nhiêu người": <span class="chinese-char">多少____？</span>`,
                 correctAnswer: "人"
-            });
-            quizQuestions.push({
-                type: "written-fill-blank",
-                question: `Điền chữ Hán thích hợp để dịch "Việt Nam và Trung Quốc là quốc gia": <span class="chinese-char">越南和中国是____家。</span>`,
-                correctAnswer: "国"
             });
             quizQuestions.push({
                 type: "written-fill-blank",
