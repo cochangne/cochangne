@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Nunito:wght@400;600;700;800&family=Caveat:wght@400;700&family=Satisfy&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style_v3.css?v=20261103_clean">
+    <link rel="stylesheet" href="style_v3.css?v=20261208_grammar">
 </head>
 <body>
 
@@ -429,6 +429,7 @@
                 <div class="learning-tabs">
                     <button class="tab-btn active" id="btn-tab-flashcard" onclick="switchLearningTab('flashcard')">Flashcard</button>
                     <button class="tab-btn" id="btn-tab-characters" onclick="switchLearningTab('characters')">Chữ Hán</button>
+                    <button class="tab-btn" id="btn-tab-grammar" onclick="switchLearningTab('grammar')" style="display: none;">Ngữ pháp</button>
                     <button class="tab-btn" id="btn-tab-practice" onclick="switchLearningTab('practice')">Luyện tập</button>
                     <button class="tab-btn" id="btn-tab-dialogue" onclick="switchLearningTab('dialogue')">Bài khóa</button>
                 </div>
@@ -463,6 +464,17 @@
                                     </div>
                                     <div class="fc-back-content">
                                         <div class="fc-back-meaning" id="fc-back-meaning">Bạn, anh, chị</div>
+                                        <div class="fc-example-box" id="fc-example-box">
+                                            <div class="fc-example-header">
+                                                <span class="fc-example-label">📝 Ví dụ minh họa</span>
+                                                <button class="fc-example-speak-btn" id="fc-example-speak-btn" onclick="speakExample(event)" title="Nghe câu ví dụ">
+                                                    🔊
+                                                </button>
+                                            </div>
+                                            <div class="fc-example-zh chinese-char" id="fc-example-zh"></div>
+                                            <div class="fc-example-pinyin" id="fc-example-pinyin"></div>
+                                            <div class="fc-example-vi" id="fc-example-vi"></div>
+                                        </div>
                                     </div>
                                     <p class="fc-flip-hint">Click để lật lại mặt trước</p>
                                 </div>
@@ -578,6 +590,17 @@
 
                     </div>
 
+                    <!-- TAB: NGỮ PHÁP (GRAMMAR - TỪ GIAO TIẾP 3 TRỞ ĐI) -->
+                    <div id="panel-grammar" class="tab-panel">
+                        <p class="tab-guideline">Chọn từng điểm ngữ pháp trọng tâm bên dưới để xem cấu trúc và luyện tập 10 câu sắp xếp câu hoàn chỉnh nhé! 🧩</p>
+                        <div class="grammar-topics-nav" id="grammar-topics-nav">
+                            <!-- Dynamically generated grammar topic pills -->
+                        </div>
+                        <div id="grammar-content-area">
+                            <!-- Dynamically generated grammar summary & 10 rearrangement questions -->
+                        </div>
+                    </div>
+
                     <!-- TAB 4: BÀI KHÓA (DIALOGUE) -->
                     <div id="panel-dialogue" class="tab-panel">
                         <p class="tab-guideline">Đọc đoạn hội thoại bài khóa dưới đây. Nhấp vào nút Loa để nghe phát âm từng câu, hoặc nhấp nút phát toàn bộ nhé! 🔊</p>
@@ -632,6 +655,8 @@
     <!-- Hanzi Writer for Stroke Order Animations -->
     <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5/dist/hanzi-writer.min.js"></script>
     <!-- Custom JavaScript -->
-    <script src="script_v9.js?v=20261201_gt3_b1"></script>
+    <script src="vocab_examples.js?v=20261201_fc_examples"></script>
+    <script src="grammar_data.js?v=20261208_gt3_b2"></script>
+    <script src="script_v9.js?v=20261208_gt3_b2"></script>
 </body>
 </html>

@@ -1385,6 +1385,71 @@ const CHAR_DATABASE = {
     "侄": { hanViet: "Điệt", radical: "Nhân (亻) - con người, cháu (con anh/em trai)", strokes: 8 }
 };
 
+// Pinyin lookup map for all characters in CHAR_DATABASE
+const CHAR_PINYIN_MAP = {
+    "你": "nǐ", "我": "wǒ", "他": "tā", "她": "tā", "们": "men", "您": "nín",
+    "老": "lǎo", "师": "shī", "同": "tóng", "学": "xué", "什": "shén", "么": "me",
+    "叫": "jiào", "名": "míng", "字": "zì", "再": "zài", "见": "jiàn",
+    "国": "guó", "家": "jiā", "越": "yuè", "南": "nán", "中": "zhōng", "美": "měi",
+    "英": "yīng", "法": "fǎ", "日": "rì", "本": "běn", "韩": "hán", "新": "xīn",
+    "加": "jiā", "坡": "pō", "哪": "nǎ", "人": "rén", "德": "dé", "西": "xī",
+    "班": "bān", "牙": "yá", "意": "yì", "大": "dà", "利": "lì", "泰": "tài",
+    "印": "yìn", "度": "dù", "请": "qǐng", "问": "wèn", "姓": "xìng", "贵": "guì",
+    "怎": "zěn", "称": "chēng", "呼": "hū", "现": "xiàn", "在": "zài", "点": "diǎn",
+    "分": "fēn", "刻": "kè", "半": "bàn", "差": "chà / chāi", "早": "zǎo", "上": "shàng",
+    "午": "wǔ", "晚": "wǎn", "睡": "shuì", "觉": "jiào / jué", "吃": "chī", "饭": "fàn",
+    "起": "qǐ", "床": "chuáng", "洗": "xǐ", "脸": "liǎn", "刷": "shuā", "回": "huí",
+    "课": "kè", "每": "měi", "天": "tiān", "看": "kàn", "电": "diàn", "视": "shì",
+    "做": "zuò", "作": "zuò", "业": "yè", "澡": "zǎo", "网": "wǎng", "去": "qù",
+    "运": "yùn", "动": "dòng", "跟": "gēn", "朋": "péng", "友": "yǒu", "面": "miàn",
+    "玩": "wán", "儿": "ér / r", "年": "nián", "月": "yuè", "号": "hào", "星": "xīng",
+    "期": "qī", "生": "shēng", "出": "chū", "周": "zhōu", "末": "mò", "前": "qián",
+    "昨": "zuó", "今": "jīn", "明": "míng", "后": "hòu", "这": "zhè", "个": "gè",
+    "谢": "xiè", "不": "bù", "客": "kè", "气": "qì", "对": "duì", "没": "méi",
+    "关": "guān", "系": "xì", "是": "shì", "手": "shǒu", "机": "jī", "码": "mǎ",
+    "多": "duō", "少": "shǎo", "的": "de", "一": "yī", "二": "èr", "三": "sān",
+    "四": "sì", "五": "wǔ", "六": "liù", "七": "qī", "八": "bā", "九": "jiǔ",
+    "十": "shí", "口": "kǒu", "爸": "bà", "妈": "mā", "哥": "gē", "弟": "dì",
+    "姐": "jiě", "妹": "mèi", "爷": "yé", "奶": "nǎi", "外": "wài", "公": "gōng",
+    "婆": "pó", "兄": "xiōng", "和": "hé", "有": "yǒu", "买": "mǎi", "卖": "mài",
+    "钱": "qián", "肉": "ròu", "鱼": "yú", "鸡": "jī", "菜": "cài", "付": "fù",
+    "茶": "chá", "酒": "jiǔ", "甜": "tián", "辣": "là", "酸": "suān", "左": "zuǒ",
+    "右": "yòu", "东": "dōng", "北": "běi", "边": "biān", "往": "wǎng", "拐": "guǎi",
+    "到": "dào", "灯": "dēng", "路": "lù", "从": "cóng", "直": "zhí", "走": "zǒu",
+    "骑": "qí", "坐": "zuò", "车": "chē", "铁": "tiě", "船": "chuán", "离": "lí",
+    "近": "jìn", "远": "yuǎn", "怕": "pà", "堵": "dǔ", "晕": "yùn", "迟": "chí",
+    "累": "lèi", "常": "cháng", "因": "yīn", "里": "lǐ", "旁": "páng", "桌": "zhuō",
+    "椅": "yǐ", "匙": "shi / chí", "箱": "xiāng", "间": "jiān", "站": "zhàn", "馆": "guǎn",
+    "址": "zhǐ", "郡": "jùn", "坊": "fāng", "搬": "bān", "原": "yuán", "样": "yàng",
+    "静": "jìng", "便": "biàn / pián", "全": "quán", "险": "xiǎn", "境": "jìng", "份": "fèn",
+    "报": "bào", "纸": "zhǐ", "柜": "guì", "鞋": "xié", "冰": "bīng", "台": "tái",
+    "部": "bù", "话": "huà", "房": "fáng", "体": "tǐ", "育": "yù", "图": "tú",
+    "袋": "dài", "找": "zhǎo", "杂": "zá", "志": "zhì", "包": "bāo", "之": "zhī",
+    "危": "wēi", "环": "huán", "拿": "ná", "俄": "é", "混": "hùn", "血": "xuè",
+    "修": "xiū", "脑": "nǎo", "坏": "huài", "极": "jí", "提": "tí", "游": "yóu",
+    "泳": "yǒng", "滑": "huá", "球": "qiú", "爬": "pá", "健": "jiàn", "散": "sàn",
+    "步": "bù", "跑": "pǎo", "羽": "yǔ", "毛": "máo", "篮": "lán", "踢": "tī",
+    "足": "zú", "毽": "jiàn", "练": "liàn", "画": "huà", "戏": "xì", "逛": "guàng",
+    "街": "jiē", "聊": "liáo", "空": "kōng / kòng", "总": "zǒng", "晴": "qíng", "阴": "yīn",
+    "雪": "xuě", "刮": "guā", "雾": "wù", "暴": "bào", "雷": "léi", "季": "jì",
+    "节": "jié", "春": "chūn", "夏": "xià", "秋": "qiū", "冬": "dōng", "暖": "nuǎn",
+    "凉": "liáng", "燥": "zào", "湿": "shī", "旱": "hàn", "伞": "sǎn", "景": "jǐng",
+    "厅": "tīng", "卧": "wò", "室": "shì", "厨": "chú", "帘": "lián", "梯": "tī",
+    "妆": "zhuāng", "橱": "chú", "炉": "lú", "锅": "guō", "熨": "yùn", "扫": "sǎo",
+    "拾": "shí / shi", "深": "shēn", "浅": "qiǎn", "姨": "yí", "插": "chā", "瓶": "píng",
+    "杯": "bēi", "挂": "guà", "扇": "shàn", "墙": "qiáng", "为": "wèi",
+    "记": "jì", "者": "zhě", "警": "jǐng", "察": "chá", "长": "zhǎng / cháng", "小": "xiǎo",
+    "初": "chū", "高": "gāo", "毕": "bì", "专": "zhuān", "闻": "wén", "文": "wén",
+    "经": "jīng", "济": "jì", "范": "fàn", "金": "jīn", "融": "róng", "已": "yǐ",
+    "象": "xiàng", "结": "jié", "婚": "hūn", "约": "yuē", "会": "huì", "谈": "tán",
+    "恋": "liàn", "爱": "ài", "希": "xī", "望": "wàng", "单": "dān", "身": "shēn",
+    "辛": "xīn", "苦": "kǔ", "轻": "qīng", "松": "sōng", "收": "shōu", "入": "rù",
+    "思": "sī", "无": "wú", "当": "dāng", "得": "de / dé", "认": "rèn", "着": "zháo / zhe",
+    "急": "jí", "紧": "jǐn", "张": "zhāng", "丢": "diū", "试": "shì", "甥": "sheng",
+    "子": "zi / zǐ", "以": "yǐ", "过": "guò", "刚": "gāng", "都": "dōu", "换": "huàn",
+    "女": "nǚ", "侄": "zhí"
+};
+
 // Application State Variables
 let currentCourse = "Giao tiếp 1";
 let currentLesson = 1;
@@ -2048,15 +2113,29 @@ window.enterLesson = function(lessonNum) {
         document.getElementById('workspace-lesson-title').innerHTML = `Từ vựng theo chủ đề - Chủ đề 1: <span class="chinese-char">国家</span>`;
     }
     
+    // Toggle Grammar tab visibility (available from Giao tiếp 3 onwards)
+    const showGrammarTab = (currentCourse === "Giao tiếp 3" || currentCourse === "Giao tiếp 4");
+    const grammarTabBtn = document.getElementById('btn-tab-grammar');
+    if (grammarTabBtn) {
+        grammarTabBtn.style.display = showGrammarTab ? 'inline-block' : 'none';
+    }
+
     // Reset workspace states
     fcIndex = 0;
     loadFlashcard(fcIndex);
     loadDialogue();
+    loadGrammar();
     const searchInput = document.getElementById('char-search-input');
     if (searchInput) searchInput.value = '';
     loadCharacterBreakdowns();
     // Restore saved tab or default to 'flashcard'
-    const savedTab = localStorage.getItem('currentTab') || 'flashcard';
+    let savedTab = localStorage.getItem('currentTab') || 'flashcard';
+    if (!showGrammarTab && savedTab === 'grammar') {
+        savedTab = 'flashcard';
+    }
+    if (VOCAB_DATA.length === 0 && showGrammarTab && activeGrammarTopics.length > 0) {
+        savedTab = 'grammar';
+    }
     switchLearningTab(savedTab);
 
     // Update quiz start screen text dynamically
@@ -2114,7 +2193,233 @@ window.switchLearningTab = function(tabName) {
 
     if (tabName === 'stroke') {
         loadCharacterBreakdowns();
+    } else if (tabName === 'grammar') {
+        const navEl = document.getElementById('grammar-topics-nav');
+        if (navEl && navEl.innerHTML.trim() === '') {
+            loadGrammar();
+        }
     }
+};
+
+/**
+ * --------------------------------------------------------------------------
+ * NGỮ PHÁP (GRAMMAR) TAB LOGIC (GIAO TIẾP 3+)
+ * --------------------------------------------------------------------------
+ */
+let activeGrammarTopics = [];
+let activeGrammarTopicIdx = 0;
+let grammarSessionState = {};
+
+function createShuffledChunks(chunks) {
+    const items = chunks.map((text, idx) => ({ text, origIdx: idx }));
+    if (items.length <= 1) return items;
+    const target = chunks.join('');
+    for (let attempt = 0; attempt < 8; attempt++) {
+        shuffleArray(items);
+        if (items.map(it => it.text).join('') !== target) break;
+    }
+    return items;
+}
+
+function loadGrammar() {
+    const navEl = document.getElementById('grammar-topics-nav');
+    const contentEl = document.getElementById('grammar-content-area');
+    if (!navEl || !contentEl) return;
+
+    navEl.innerHTML = '';
+    contentEl.innerHTML = '';
+    grammarSessionState = {};
+    activeGrammarTopicIdx = 0;
+
+    const courseGrammar = (typeof LESSON_GRAMMAR !== 'undefined') ? LESSON_GRAMMAR[currentCourse] : null;
+    activeGrammarTopics = (courseGrammar && courseGrammar[currentLesson]) ? courseGrammar[currentLesson] : [];
+
+    if (!activeGrammarTopics || activeGrammarTopics.length === 0) {
+        contentEl.innerHTML = '<p class="text-center" style="padding: 40px; color: var(--color-text-light); font-style: italic;">Nội dung ngữ pháp của bài học này đang được chuẩn bị. Bạn hãy đón chờ nhé! 💕</p>';
+        return;
+    }
+
+    activeGrammarTopics.forEach((topic, idx) => {
+        const btn = document.createElement('button');
+        btn.className = `grammar-topic-pill${idx === 0 ? ' active' : ''}`;
+        btn.id = `grammar-pill-${idx}`;
+        btn.innerText = topic.title;
+        btn.onclick = () => selectGrammarTopic(idx);
+        navEl.appendChild(btn);
+    });
+
+    selectGrammarTopic(0);
+}
+
+window.selectGrammarTopic = function(topicIdx) {
+    if (!activeGrammarTopics[topicIdx]) return;
+    activeGrammarTopicIdx = topicIdx;
+
+    // Update active pill styling
+    activeGrammarTopics.forEach((_, idx) => {
+        const pill = document.getElementById(`grammar-pill-${idx}`);
+        if (pill) {
+            if (idx === topicIdx) pill.classList.add('active');
+            else pill.classList.remove('active');
+        }
+    });
+
+    const topic = activeGrammarTopics[topicIdx];
+    const stateKey = `${currentCourse}_${currentLesson}_${topicIdx}`;
+    if (!grammarSessionState[stateKey]) {
+        grammarSessionState[stateKey] = {
+            banks: topic.exercises.map(ex => createShuffledChunks(ex.chunks)),
+            selected: topic.exercises.map(() => []),
+            status: topic.exercises.map(() => null) // null | 'correct' | 'incorrect'
+        };
+    }
+
+    renderActiveGrammarTopic();
+};
+
+function renderActiveGrammarTopic() {
+    const contentEl = document.getElementById('grammar-content-area');
+    const topic = activeGrammarTopics[activeGrammarTopicIdx];
+    if (!contentEl || !topic) return;
+
+    const stateKey = `${currentCourse}_${currentLesson}_${activeGrammarTopicIdx}`;
+    const state = grammarSessionState[stateKey];
+    const correctCount = state.status.filter(s => s === 'correct').length;
+
+    let html = `
+        <div class="grammar-summary-card">
+            <div class="grammar-summary-header">
+                <div>
+                    <div class="grammar-summary-title">${topic.title}</div>
+                    <div class="grammar-summary-subtitle">${topic.subtitle || ''}</div>
+                </div>
+                <div class="grammar-progress-pill" id="grammar-progress-pill">
+                    Đã đúng: ${correctCount} / ${topic.exercises.length} câu
+                </div>
+            </div>
+            <div class="grammar-formula-box">📌 Công thức: ${topic.formula}</div>
+            <div class="grammar-note-text">${topic.note}</div>
+        </div>
+        <div class="grammar-exercises-list">
+    `;
+
+    topic.exercises.forEach((ex, qIdx) => {
+        const status = state.status[qIdx];
+        const statusClass = status === 'correct' ? 'is-correct' : (status === 'incorrect' ? 'is-incorrect' : '');
+        const bank = state.banks[qIdx];
+        const selected = state.selected[qIdx];
+
+        const answerChipsHtml = selected.length > 0
+            ? selected.map((bankIdx, selPos) =>
+                `<button class="grammar-chip selected-in-zone" onclick="removeGrammarChunk(${qIdx}, ${selPos})" title="Bấm để bỏ cụm này">${bank[bankIdx].text}</button>`
+              ).join('')
+            : `<span class="grammar-answer-placeholder">Bấm vào các cụm từ bên dưới theo đúng thứ tự để ghép câu...</span>`;
+
+        const bankChipsHtml = bank.map((item, bankIdx) => {
+            const isUsed = selected.includes(bankIdx);
+            return `<button class="grammar-chip${isUsed ? ' used' : ''}" ${isUsed ? 'disabled' : ''} onclick="pickGrammarChunk(${qIdx}, ${bankIdx})">${item.text}</button>`;
+        }).join('');
+
+        let feedbackHtml = '';
+        if (status === 'correct') {
+            feedbackHtml = `
+                <div class="grammar-feedback show correct">
+                    <strong>✅ Chính xác!</strong> <span class="chinese-char">${ex.answers[0]}</span><br>
+                    <span style="font-weight:700;">${ex.pinyin}</span> — <em>${ex.vi}</em>
+                </div>
+            `;
+        } else if (status === 'incorrect') {
+            feedbackHtml = `
+                <div class="grammar-feedback show incorrect">
+                    <strong>❌ Chưa đúng rồi.</strong> Đáp án đúng: <span class="chinese-char">${ex.answers[0]}</span><br>
+                    <span style="font-weight:700;">${ex.pinyin}</span> — <em>${ex.vi}</em>
+                </div>
+            `;
+        } else {
+            feedbackHtml = `<div class="grammar-feedback" id="grammar-fb-${qIdx}"></div>`;
+        }
+
+        html += `
+            <div class="grammar-exercise-card ${statusClass}" id="grammar-card-${qIdx}">
+                <div class="grammar-q-header">
+                    <span class="grammar-q-num">Câu ${qIdx + 1} / ${topic.exercises.length}</span>
+                    <span class="grammar-q-hint">Gợi ý nghĩa: "${ex.vi}"</span>
+                </div>
+                <div class="grammar-answer-zone" id="grammar-zone-${qIdx}">${answerChipsHtml}</div>
+                <div class="grammar-chip-bank" id="grammar-bank-${qIdx}">${bankChipsHtml}</div>
+                <div class="grammar-actions">
+                    <button class="grammar-btn-check" onclick="checkGrammarExercise(${qIdx})">Kiểm tra</button>
+                    <button class="grammar-btn-reset" onclick="resetGrammarExercise(${qIdx})">Làm lại</button>
+                    <button class="fc-example-speak-btn" onclick="speakGrammarSentence(${qIdx})" title="Nghe đáp án mẫu">🔊</button>
+                </div>
+                ${feedbackHtml}
+            </div>
+        `;
+    });
+
+    html += `</div>`;
+    contentEl.innerHTML = html;
+}
+
+window.pickGrammarChunk = function(qIdx, bankIdx) {
+    const stateKey = `${currentCourse}_${currentLesson}_${activeGrammarTopicIdx}`;
+    const state = grammarSessionState[stateKey];
+    if (!state) return;
+    if (!state.selected[qIdx].includes(bankIdx)) {
+        state.selected[qIdx].push(bankIdx);
+        state.status[qIdx] = null;
+        renderActiveGrammarTopic();
+    }
+};
+
+window.removeGrammarChunk = function(qIdx, selPos) {
+    const stateKey = `${currentCourse}_${currentLesson}_${activeGrammarTopicIdx}`;
+    const state = grammarSessionState[stateKey];
+    if (!state) return;
+    state.selected[qIdx].splice(selPos, 1);
+    state.status[qIdx] = null;
+    renderActiveGrammarTopic();
+};
+
+window.checkGrammarExercise = function(qIdx) {
+    const topic = activeGrammarTopics[activeGrammarTopicIdx];
+    const stateKey = `${currentCourse}_${currentLesson}_${activeGrammarTopicIdx}`;
+    const state = grammarSessionState[stateKey];
+    if (!topic || !state) return;
+
+    const ex = topic.exercises[qIdx];
+    const selected = state.selected[qIdx];
+    if (selected.length === 0) {
+        alert('Bạn hãy chọn các cụm từ để ghép thành câu trước khi kiểm tra nhé! 🌸');
+        return;
+    }
+
+    const bank = state.banks[qIdx];
+    const userSentence = selected.map(bi => bank[bi].text).join('');
+    const norm = (s) => s.replace(/[\s，。？！,\.\?\!]/g, '');
+    const userNorm = norm(userSentence);
+    const isMatch = ex.answers.some(ans => norm(ans) === userNorm);
+
+    state.status[qIdx] = isMatch ? 'correct' : 'incorrect';
+    renderActiveGrammarTopic();
+};
+
+window.resetGrammarExercise = function(qIdx) {
+    const topic = activeGrammarTopics[activeGrammarTopicIdx];
+    const stateKey = `${currentCourse}_${currentLesson}_${activeGrammarTopicIdx}`;
+    const state = grammarSessionState[stateKey];
+    if (!topic || !state) return;
+
+    state.banks[qIdx] = createShuffledChunks(topic.exercises[qIdx].chunks);
+    state.selected[qIdx] = [];
+    state.status[qIdx] = null;
+    renderActiveGrammarTopic();
+};
+
+window.speakGrammarSentence = function(qIdx) {
+    const topic = activeGrammarTopics[activeGrammarTopicIdx];
+    if (!topic || !topic.exercises[qIdx]) return;
+    speakChineseText(topic.exercises[qIdx].answers[0]);
 };
 
 function loadDialogue() {
@@ -2246,8 +2551,43 @@ window.playAllDialogue = async function() {
  * FLASHCARD TAB LOGIC
  * --------------------------------------------------------------------------
  */
+function applyFlashcardLengthClass(el, text) {
+    if (!el) return;
+    el.classList.remove('fc-len-1', 'fc-len-2', 'fc-len-3', 'fc-len-4', 'fc-len-long');
+    const len = (text || '').trim().length;
+    if (len >= 5) {
+        el.classList.add('fc-len-long');
+    } else if (len === 4) {
+        el.classList.add('fc-len-4');
+    } else if (len === 3) {
+        el.classList.add('fc-len-3');
+    } else if (len === 2) {
+        el.classList.add('fc-len-2');
+    } else {
+        el.classList.add('fc-len-1');
+    }
+}
+
+function getWordExample(word) {
+    if (!word) return null;
+    if (word.exampleZh) {
+        return { zh: word.exampleZh, pinyin: word.examplePinyin || '', vi: word.exampleVi || '' };
+    }
+    if (typeof VOCAB_EXAMPLES !== 'undefined') {
+        const scopedKey = `${currentCourse}_${currentLesson}_${word.char}`;
+        return VOCAB_EXAMPLES[scopedKey] || VOCAB_EXAMPLES[word.char] || null;
+    }
+    return null;
+}
+
 function loadFlashcard(index) {
     const interactiveCard = document.getElementById('interactive-flashcard');
+    const frontCharEl = document.getElementById('fc-front-char');
+    const backCharEl = document.getElementById('fc-back-char');
+    const exampleBoxEl = document.getElementById('fc-example-box');
+    const exampleZhEl = document.getElementById('fc-example-zh');
+    const examplePinyinEl = document.getElementById('fc-example-pinyin');
+    const exampleViEl = document.getElementById('fc-example-vi');
     
     // Reset card flip to front face first
     if (interactiveCard) {
@@ -2255,11 +2595,14 @@ function loadFlashcard(index) {
     }
 
     if (!VOCAB_DATA || VOCAB_DATA.length === 0) {
-        document.getElementById('fc-front-char').innerText = "📝";
-        document.getElementById('fc-back-char').innerText = "Đang chuẩn bị";
+        frontCharEl.innerText = "📝";
+        applyFlashcardLengthClass(frontCharEl, "📝");
+        backCharEl.innerText = "Đang chuẩn bị";
+        applyFlashcardLengthClass(backCharEl, "Đang chuẩn bị");
         document.getElementById('fc-back-pinyin').innerText = "";
         document.getElementById('fc-back-meaning').innerText = "Từ vựng của bài học này đang được chuẩn bị. Bạn hãy quay lại sau nhé! 💕";
         document.getElementById('fc-back-pos').innerText = "Thông báo";
+        if (exampleBoxEl) exampleBoxEl.style.display = 'none';
         document.getElementById('fc-progress').innerText = "0 / 0";
         return;
     }
@@ -2267,12 +2610,27 @@ function loadFlashcard(index) {
     const word = VOCAB_DATA[index] || VOCAB_DATA[0];
     if (!word) return;
 
-    // Load textual contents
-    document.getElementById('fc-front-char').innerText = word.char;
-    document.getElementById('fc-back-char').innerText = word.char;
+    // Load textual contents and adaptive sizing for 3-4+ char words
+    frontCharEl.innerText = word.char;
+    applyFlashcardLengthClass(frontCharEl, word.char);
+    backCharEl.innerText = word.char;
+    applyFlashcardLengthClass(backCharEl, word.char);
     document.getElementById('fc-back-pinyin').innerText = word.pinyin;
     document.getElementById('fc-back-meaning').innerText = word.meaning;
     document.getElementById('fc-back-pos').innerText = word.pos;
+
+    // Load example sentence (Chinese, Pinyin, Vietnamese)
+    const example = getWordExample(word);
+    if (exampleBoxEl && exampleZhEl && examplePinyinEl && exampleViEl) {
+        if (example && example.zh) {
+            exampleBoxEl.style.display = 'flex';
+            exampleZhEl.innerText = example.zh;
+            examplePinyinEl.innerText = example.pinyin;
+            exampleViEl.innerText = example.vi;
+        } else {
+            exampleBoxEl.style.display = 'none';
+        }
+    }
 
     // Progress counter
     document.getElementById('fc-progress').innerText = `${index + 1} / ${VOCAB_DATA.length}`;
@@ -2306,6 +2664,18 @@ window.speakWord = function(event) {
     if (!VOCAB_DATA || VOCAB_DATA.length === 0 || !VOCAB_DATA[fcIndex]) return;
     const word = VOCAB_DATA[fcIndex].char;
     speakChineseText(word);
+};
+
+window.speakExample = function(event) {
+    if (event) {
+        event.stopPropagation(); // Avoid triggering card flip click!
+    }
+
+    if (!VOCAB_DATA || VOCAB_DATA.length === 0 || !VOCAB_DATA[fcIndex]) return;
+    const example = getWordExample(VOCAB_DATA[fcIndex]);
+    if (example && example.zh) {
+        speakChineseText(example.zh);
+    }
 };
 
 function speakChineseText(text) {
@@ -2351,11 +2721,13 @@ function loadCharacterBreakdowns() {
             if (!uniqueChars.includes(char) && CHAR_DATABASE[char]) {
                 if (query) {
                     const data = CHAR_DATABASE[char];
+                    const pinyinStr = data.pinyin || CHAR_PINYIN_MAP[char] || '';
                     const matchesChar = char.toLowerCase().includes(query);
+                    const matchesPinyin = pinyinStr.toLowerCase().includes(query);
                     const matchesHanViet = data.hanViet && data.hanViet.toLowerCase().includes(query);
                     const matchesRadical = data.radical && data.radical.toLowerCase().includes(query);
                     
-                    if (!matchesChar && !matchesHanViet && !matchesRadical) {
+                    if (!matchesChar && !matchesPinyin && !matchesHanViet && !matchesRadical) {
                         continue;
                     }
                 }
@@ -2376,6 +2748,7 @@ function loadCharacterBreakdowns() {
     // Populate each parsed character details
     uniqueChars.forEach(char => {
         const data = CHAR_DATABASE[char];
+        const charPinyin = data.pinyin || CHAR_PINYIN_MAP[char] || '';
         
         const card = document.createElement('div');
         card.className = 'char-analysis-card';
@@ -2384,7 +2757,7 @@ function loadCharacterBreakdowns() {
             <div class="char-analysis-header">
                 <div class="char-box-large">${char}</div>
                 <div class="char-analysis-summary">
-                    <span class="char-pinyin-val" style="font-size: 1.5rem; font-weight: 800; color: var(--color-sky-deep);">${data.hanViet}</span>
+                    <span class="char-pinyin-val" style="font-size: 1.5rem; font-weight: 800; color: var(--color-sky-deep);">${charPinyin}</span>
                 </div>
             </div>
             <div class="char-analysis-body">
