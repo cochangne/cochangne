@@ -557,6 +557,75 @@ const LESSON_GRAMMAR = {
                         vi: "Hôm nay họ không đang học ở thư viện, đều về nhà cả rồi."
                     }
                 ]
+            },
+            {
+                id: "cuxian-zhe",
+                title: "4. 处所 + V + 着 + O",
+                subtitle: "Câu tồn hiện — diễn tả ở một nơi chốn có người/vật đang tồn tại ở trạng thái nào đó",
+                formula: "<br>• Khẳng định: Từ chỉ nơi chốn (处所) + V + 着 + Tân ngữ (O)<br>• Phủ định: Từ chỉ nơi chốn (处所) + 没(有) + V + 着 + Tân ngữ (O)<br>• Nghi vấn: Từ chỉ nơi chốn (处所) + V + 着 + O + 吗？ / ... + V + 着 + 什么...？",
+                note: "Thường dùng các động từ chỉ sự đặt để, vị trí tĩnh (放, 挂, 插, 贴, 停, 住, 坐, 站, 写...) kết hợp với 着 để miêu tả sự vật đang đặt, treo, đỗ, cắm, sống tại một nơi chốn. Tân ngữ O thường là danh từ không xác định (kèm số lượng từ như 一幅画, 两盆花...). Phủ định dùng 没(有).",
+                exercises: [
+                    {
+                        chunks: ["阳台上", "放着", "两盆", "很漂亮的", "鲜花", "呢。"],
+                        answers: ["阳台上放着两盆很漂亮的鲜花呢。"],
+                        pinyin: "Yángtái shang fàng zhe liǎng pén hěn piàoliang de xiānhuā ne.",
+                        vi: "Trên ban công đang đặt hai chậu hoa tươi rất đẹp."
+                    },
+                    {
+                        chunks: ["客厅的", "白墙上", "挂着", "一幅", "好看的", "画。"],
+                        answers: ["客厅的白墙上挂着一幅好看的画。"],
+                        pinyin: "Kètīng de bái qiáng shang guà zhe yì fú hǎokàn de huà.",
+                        vi: "Trên bức tường trắng ở phòng khách có treo một bức tranh đẹp."
+                    },
+                    {
+                        chunks: ["桌上的", "花瓶里", "插着", "几朵", "白色的", "花儿。"],
+                        answers: ["桌上的花瓶里插着几朵白色的花儿。"],
+                        pinyin: "Zhuō shang de huāpíng lǐ chā zhe jǐ duǒ báisè de huār.",
+                        vi: "Trong bình hoa trên bàn có cắm mấy bông hoa màu trắng."
+                    },
+                    {
+                        chunks: ["公寓", "楼下", "停着", "很多", "自行车和", "汽车。"],
+                        answers: ["公寓楼下停着很多自行车和汽车。"],
+                        pinyin: "Gōngyù lóuxià tíng zhe hěn duō zìxíngchē hé qìchē.",
+                        vi: "Dưới lầu khu chung cư đang đỗ rất nhiều xe đạp và ô tô."
+                    },
+                    {
+                        chunks: ["卧室的", "门上", "贴着", "几张", "可爱的", "宠物画。"],
+                        answers: ["卧室的门上贴着几张可爱的宠物画。"],
+                        pinyin: "Wòshì de mén shang tiē zhe jǐ zhāng kě'ài de chǒngwù huà.",
+                        vi: "Trên cửa phòng ngủ có dán mấy bức tranh thú cưng đáng yêu."
+                    },
+                    {
+                        chunks: ["我的", "楼上", "住着", "一位", "热情的", "新邻居。"],
+                        answers: ["我的楼上住着一位热情的新邻居。"],
+                        pinyin: "Wǒ de lóushàng zhù zhe yí wèi rèqíng de xīn línjū.",
+                        vi: "Tầng trên nhà tôi có một người hàng xóm mới rất nhiệt tình đang ở."
+                    },
+                    {
+                        chunks: ["茶几上", "没放着", "报纸，", "只放着", "两本", "杂志。"],
+                        answers: ["茶几上没放着报纸，只放着两本杂志。"],
+                        pinyin: "Chájī shang méi fàng zhe bàozhǐ, zhǐ fàng zhe liǎng běn zázhì.",
+                        vi: "Trên bàn trà không có đặt báo, chỉ đặt hai cuốn tạp chí."
+                    },
+                    {
+                        chunks: ["客厅的", "墙上", "没挂着", "大电视机", "和", "新画。"],
+                        answers: ["客厅的墙上没挂着大电视机和新画。"],
+                        pinyin: "Kètīng de qiáng shang méi guà zhe dà diànshìjī hé xīn huà.",
+                        vi: "Trên tường phòng khách không có treo chiếc tivi lớn và bức tranh mới."
+                    },
+                    {
+                        chunks: ["桌子", "上", "放着", "一封", "朋友的", "信吗？"],
+                        answers: ["桌子上放着一封朋友的信吗？"],
+                        pinyin: "Zhuōzi shang fàng zhe yì fēng péngyou de xìn ma?",
+                        vi: "Trên bàn có đang đặt một bức thư của bạn phải không?"
+                    },
+                    {
+                        chunks: ["公寓", "花园", "门口", "停着", "什么", "车呢？"],
+                        answers: ["公寓花园门口停着什么车呢？"],
+                        pinyin: "Gōngyù huāyuán ménkǒu tíng zhe shénme chē ne?",
+                        vi: "Trước cổng vườn hoa khu chung cư đang đỗ xe gì thế?"
+                    }
+                ]
             }
         ]
     }

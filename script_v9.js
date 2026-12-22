@@ -851,11 +851,121 @@ const GIAO_TIEP_3_B14_VOCAB = [
     { char: "袜子", pinyin: "wàzi", hanViet: "Miệt tử", meaning: "Tất, vớ", pos: "Danh từ" }
 ];
 
-// Bài 15: 你是新搬来的吧？
-const GIAO_TIEP_3_B15_VOCAB = [];
+// Bài 15 (Giao tiếp 3 - Bài 3): 你是新搬来的吧？
+const GIAO_TIEP_3_B15_VOCAB = [
+    { char: "套", pinyin: "tào", hanViet: "Sáo", meaning: "Căn, bộ (lượng từ cho căn hộ, bộ đồ...)", pos: "Lượng từ" },
+    { char: "间", pinyin: "jiān", hanViet: "Gian", meaning: "Gian, căn, phòng (lượng từ cho phòng)", pos: "Lượng từ" },
+    { char: "层", pinyin: "céng", hanViet: "Tằng", meaning: "Tầng (lầu), lớp", pos: "Lượng từ / Danh từ" },
+    { char: "阳台", pinyin: "yángtái", hanViet: "Dương đài", meaning: "Ban công", pos: "Danh từ" },
+    { char: "花园", pinyin: "huāyuán", hanViet: "Hoa viên", meaning: "Vườn hoa, khu vườn", pos: "Danh từ" },
+    { char: "干净", pinyin: "gānjìng", hanViet: "Can tịnh", meaning: "Sạch sẽ", pos: "Tính từ" },
+    { char: "脏", pinyin: "zāng", hanViet: "Tạng", meaning: "Bẩn, dơ", pos: "Tính từ" },
+    { char: "乱", pinyin: "luàn", hanViet: "Loạn", meaning: "Bừa bộn, lộn xộn", pos: "Tính từ / Phó từ" },
+    { char: "整齐", pinyin: "zhěngqí", hanViet: "Chỉnh tề", meaning: "Gọn gàng, ngăn nắp", pos: "Tính từ" },
+    { char: "要求", pinyin: "yāoqiú", hanViet: "Yêu cầu", meaning: "Yêu cầu, đòi hỏi", pos: "Danh từ / Động từ" },
+    { char: "面积", pinyin: "miànjī", hanViet: "Diện tích", meaning: "Diện tích", pos: "Danh từ" },
+    { char: "平方米", pinyin: "píngfāngmǐ", hanViet: "Bình phương mễ", meaning: "Mét vuông (m²)", pos: "Lượng từ" },
+    { char: "公寓", pinyin: "gōngyù", hanViet: "Công ngụ", meaning: "Căn hộ, chung cư", pos: "Danh từ" },
+    { char: "满意", pinyin: "mǎnyì", hanViet: "Mãn ý", meaning: "Hài lòng, vừa ý", pos: "Động từ / Tính từ" },
+    { char: "合适", pinyin: "héshì", hanViet: "Hợp thích", meaning: "Thích hợp, phù hợp", pos: "Tính từ" },
+    { char: "容易", pinyin: "róngyì", hanViet: "Dung dị", meaning: "Dễ, dễ dàng", pos: "Tính từ" },
+    { char: "难", pinyin: "nán", hanViet: "Nan", meaning: "Khó, khó khăn", pos: "Tính từ" },
+    { char: "房租", pinyin: "fángzū", hanViet: "Phòng tô", meaning: "Tiền thuê nhà", pos: "Danh từ" },
+    { char: "配套设施", pinyin: "pèitào shèshī", hanViet: "Phối sáo thiết thi", meaning: "Cơ sở vật chất, tiện ích đi kèm", pos: "Danh từ" },
+    { char: "安全", pinyin: "ānquán", hanViet: "An toàn", meaning: "An toàn", pos: "Tính từ / Danh từ" },
+    { char: "齐全", pinyin: "qíquán", hanViet: "Tề toàn", meaning: "Đầy đủ, hoàn chỉnh", pos: "Tính từ" },
+    { char: "才", pinyin: "cái", hanViet: "Tài", meaning: "Mới, chỉ (nhấn mạnh muộn/ít/điều kiện)", pos: "Phó từ" },
+    { char: "住", pinyin: "zhù", hanViet: "Trụ", meaning: "Ở, sống, cư trú", pos: "Động từ" },
+    { char: "楼上", pinyin: "lóushàng", hanViet: "Lâu thượng", meaning: "Trên lầu, tầng trên", pos: "Danh từ" },
+    { char: "邻居", pinyin: "línjū", hanViet: "Lân cư", meaning: "Hàng xóm, láng giềng", pos: "Danh từ" },
+    { char: "声音", pinyin: "shēngyīn", hanViet: "Thanh âm", meaning: "Âm thanh, tiếng động, giọng nói", pos: "Danh từ" },
+    { char: "搬", pinyin: "bān", hanViet: "Ban", meaning: "Chuyển (nhà), dọn, khuân vác", pos: "Động từ" },
+    { char: "摔", pinyin: "shuāi", hanViet: "Suất", meaning: "Ngã, làm rơi vỡ, ném", pos: "Động từ" },
+    { char: "垃圾", pinyin: "lājī", hanViet: "Lạp ngập", meaning: "Rác, rác thải", pos: "Danh từ" },
+    { char: "乱扔垃圾", pinyin: "luàn rēng lājī", hanViet: "Loạn nhưng lạp ngập", meaning: "Vứt rác bừa bãi", pos: "Cụm động từ" },
+    { char: "宠物", pinyin: "chǒngwù", hanViet: "Sủng vật", meaning: "Thú cưng, vật nuôi", pos: "Danh từ" },
+    { char: "注意", pinyin: "zhùyì", hanViet: "Chú ý", meaning: "Chú ý, để ý", pos: "Động từ" },
+    { char: "报纸", pinyin: "bàozhǐ", hanViet: "Báo chỉ", meaning: "Báo, tờ báo", pos: "Danh từ" },
+    { char: "杂志", pinyin: "zázhì", hanViet: "Tạp chí", meaning: "Tạp chí", pos: "Danh từ" },
+    { char: "封", pinyin: "fēng", hanViet: "Phong", meaning: "Bức, lá (lượng từ cho thư, email)", pos: "Lượng từ" },
+    { char: "盆", pinyin: "pén", hanViet: "Bồn", meaning: "Chậu (hoa, cây...)", pos: "Lượng từ / Danh từ" },
+    { char: "朵", pinyin: "duǒ", hanViet: "Đóa", meaning: "Bông, đóa (hoa, mây)", pos: "Lượng từ" },
+    { char: "画", pinyin: "huà", hanViet: "Họa", meaning: "Bức tranh; vẽ", pos: "Danh từ / Động từ" },
+    { char: "电视机", pinyin: "diànshìjī", hanViet: "Điện thị cơ", meaning: "Máy tivi, cái tivi", pos: "Danh từ" },
+    { char: "电视节目", pinyin: "diànshì jiémù", hanViet: "Điện thị tiết mục", meaning: "Chương trình tivi / truyền hình", pos: "Danh từ" },
+    { char: "越来越", pinyin: "yuèláiyuè", hanViet: "Việt lai việt", meaning: "Càng ngày càng...", pos: "Phó từ" },
+    { char: "放", pinyin: "fàng", hanViet: "Phóng", meaning: "Đặt, để", pos: "Động từ" },
+    { char: "停", pinyin: "tíng", hanViet: "Đình", meaning: "Dừng, đỗ (xe)", pos: "Động từ" },
+    { char: "挂", pinyin: "guà", hanViet: "Quải", meaning: "Treo", pos: "Động từ" },
+    { char: "插", pinyin: "chā", hanViet: "Sáp", meaning: "Cắm (hoa)", pos: "Động từ" },
+    { char: "贴", pinyin: "tiē", hanViet: "Thiếp", meaning: "Dán (tranh, chữ...)", pos: "Động từ" },
+    { char: "拿", pinyin: "ná", hanViet: "Nã", meaning: "Cầm, lấy", pos: "Động từ" }
+];
 
-// Bài 16: 我想换一件
-const GIAO_TIEP_3_B16_VOCAB = [];
+// Bài 16 (Giao tiếp 3 - Bài 4): 我想换一件
+const GIAO_TIEP_3_B16_VOCAB = [
+    { char: "大衣", pinyin: "dàyī", hanViet: "Đại y", meaning: "Áo khoác dáng dài, áo choàng", pos: "Danh từ" },
+    { char: "多高", pinyin: "duō gāo", hanViet: "Đa cao", meaning: "Cao bao nhiêu", pos: "Cụm nghi vấn" },
+    { char: "多重", pinyin: "duō zhòng", hanViet: "Đa trọng", meaning: "Nặng bao nhiêu", pos: "Cụm nghi vấn" },
+    { char: "尺寸", pinyin: "chǐcùn", hanViet: "Xích thốn", meaning: "Kích cỡ, kích thước, size", pos: "Danh từ" },
+    { char: "超小号", pinyin: "chāoxiǎohào", hanViet: "Siêu tiểu hiệu", meaning: "Cỡ siêu nhỏ (XXS)", pos: "Danh từ" },
+    { char: "超大号", pinyin: "chāodàhào", hanViet: "Siêu đại hiệu", meaning: "Cỡ siêu lớn (XXL)", pos: "Danh từ" },
+    { char: "特小号", pinyin: "tèxiǎohào", hanViet: "Đặc tiểu hiệu", meaning: "Cỡ đặc biệt nhỏ (XS)", pos: "Danh từ" },
+    { char: "特大号", pinyin: "tèdàhào", hanViet: "Đặc đại hiệu", meaning: "Cỡ đặc biệt lớn (XL)", pos: "Danh từ" },
+    { char: "加小号", pinyin: "jiāxiǎohào", hanViet: "Gia tiểu hiệu", meaning: "Cỡ nhỏ tăng cường (XS)", pos: "Danh từ" },
+    { char: "加大号", pinyin: "jiādàhào", hanViet: "Gia đại hiệu", meaning: "Cỡ lớn tăng cường (XL/XXL)", pos: "Danh từ" },
+    { char: "小号", pinyin: "xiǎohào", hanViet: "Tiểu hiệu", meaning: "Cỡ nhỏ (size S)", pos: "Danh từ" },
+    { char: "中号", pinyin: "zhōnghào", hanViet: "Trung hiệu", meaning: "Cỡ vừa (size M)", pos: "Danh từ" },
+    { char: "大号", pinyin: "dàhào", hanViet: "Đại hiệu", meaning: "Cỡ lớn (size L)", pos: "Danh từ" },
+    { char: "比较", pinyin: "bǐjiào", hanViet: "Tỉ giảo", meaning: "Khá, tương đối; so sánh", pos: "Phó từ / Động từ" },
+    { char: "应该", pinyin: "yīnggāi", hanViet: "Ưng cai", meaning: "Nên, phải", pos: "Động từ năng nguyện" },
+    { char: "记得", pinyin: "jìde", hanViet: "Ký đắc", meaning: "Nhớ, nhớ lấy", pos: "Động từ" },
+    { char: "换", pinyin: "huàn", hanViet: "Hoán", meaning: "Đổi, thay đổi", pos: "Động từ" },
+    { char: "最好", pinyin: "zuìhǎo", hanViet: "Tối hảo", meaning: "Tốt nhất, hay nhất là", pos: "Phó từ / Tính từ" },
+    { char: "退货", pinyin: "tuìhuò", hanViet: "Thoái hóa", meaning: "Trả hàng, hoàn hàng", pos: "Động từ" },
+    { char: "售货员", pinyin: "shòuhuòyuán", hanViet: "Thụ hóa viên", meaning: "Nhân viên bán hàng", pos: "Danh từ" },
+    { char: "顾客", pinyin: "gùkè", hanViet: "Cố khách", meaning: "Khách hàng", pos: "Danh từ" },
+    { char: "浅", pinyin: "qiǎn", hanViet: "Thiển", meaning: "Nhạt (màu sắc); nông", pos: "Tính từ" },
+    { char: "款式", pinyin: "kuǎnshì", hanViet: "Khoản thức", meaning: "Kiểu dáng, mẫu mã", pos: "Danh từ" },
+    { char: "订", pinyin: "dìng", hanViet: "Đính", meaning: "Đặt (hàng, vé, phòng...)", pos: "Động từ" },
+    { char: "订单", pinyin: "dìngdān", hanViet: "Đính đơn", meaning: "Đơn đặt hàng", pos: "Danh từ" },
+    { char: "桶", pinyin: "tǒng", hanViet: "Thủng", meaning: "Thùng, bình (nước)", pos: "Lượng từ / Danh từ" },
+    { char: "师傅", pinyin: "shīfu", hanViet: "Sư phụ", meaning: "Bác/anh thợ, người giao hàng, sư phụ", pos: "Danh từ" },
+    { char: "找得到", pinyin: "zhǎodedào", hanViet: "Trảo đắc đáo", meaning: "Tìm được, tìm thấy (khả năng)", pos: "Cụm động từ" },
+    { char: "找不到", pinyin: "zhǎobudào", hanViet: "Trảo bất đáo", meaning: "Không tìm thấy, không tìm được", pos: "Cụm động từ" },
+    { char: "地址", pinyin: "dìzhǐ", hanViet: "Địa chỉ", meaning: "Địa chỉ", pos: "Danh từ" },
+    { char: "放心", pinyin: "fàngxīn", hanViet: "Phóng tâm", meaning: "Yên tâm", pos: "Động từ / Tính từ" },
+    { char: "催", pinyin: "cuī", hanViet: "Thôi", meaning: "Thúc giục, giục", pos: "Động từ" },
+    { char: "尽快", pinyin: "jǐnkuài", hanViet: "Tận khoái", meaning: "Nhanh nhất có thể, sớm nhất", pos: "Phó từ" },
+    { char: "马上", pinyin: "mǎshàng", hanViet: "Mã thượng", meaning: "Lập tức, ngay bây giờ", pos: "Phó từ" },
+    { char: "联系", pinyin: "liánxì", hanViet: "Liên hệ", meaning: "Liên hệ, liên lạc", pos: "Động từ / Danh từ" },
+    { char: "逛", pinyin: "guàng", hanViet: "Cuống", meaning: "Đi dạo, dạo phố", pos: "Động từ" },
+    { char: "受", pinyin: "shòu", hanViet: "Thụ", meaning: "Chịu, nhận", pos: "Động từ" },
+    { char: "得了", pinyin: "deliǎo", hanViet: "Đắc liễu", meaning: "(Làm/chịu) được, nổi (bổ ngữ khả năng)", pos: "Bổ ngữ khả năng" },
+    { char: "不了", pinyin: "buliǎo", hanViet: "Bất liễu", meaning: "Không (làm/chịu) được, không nổi", pos: "Bổ ngữ khả năng" },
+    { char: "陪", pinyin: "péi", hanViet: "Bồi", meaning: "Đi cùng, ở cùng, tiếp đón", pos: "Động từ" },
+    { char: "差不多", pinyin: "chàbuduō", hanViet: "Sai bất đa", meaning: "Xấp xỉ, gần như, tương đương", pos: "Tính từ / Phó từ" },
+    { char: "香水", pinyin: "xiāngshuǐ", hanViet: "Hương thủy", meaning: "Nước hoa", pos: "Danh từ" },
+    { char: "口红", pinyin: "kǒuhóng", hanViet: "Khẩu hồng", meaning: "Son môi", pos: "Danh từ" },
+    { char: "化妆品", pinyin: "huàzhuāngpǐn", hanViet: "Hóa trang phẩm", meaning: "Mỹ phẩm", pos: "Danh từ" },
+    { char: "食品", pinyin: "shípǐn", hanViet: "Thực phẩm", meaning: "Thực phẩm, đồ ăn", pos: "Danh từ" },
+    { char: "服装", pinyin: "fúzhuāng", hanViet: "Phục trang", meaning: "Quần áo, trang phục", pos: "Danh từ" },
+    { char: "日用品", pinyin: "rìyòngpǐn", hanViet: "Nhật dụng phẩm", meaning: "Đồ dùng sinh hoạt hàng ngày", pos: "Danh từ" },
+    { char: "电器", pinyin: "diànqì", hanViet: "Điện khí", meaning: "Đồ điện, thiết bị điện", pos: "Danh từ" },
+    { char: "微波炉", pinyin: "wēibōlú", hanViet: "Vi ba lô", meaning: "Lò vi sóng", pos: "Danh từ" },
+    { char: "洗衣机", pinyin: "xǐyījī", hanViet: "Tẩy y cơ", meaning: "Máy giặt", pos: "Danh từ" },
+    { char: "容量", pinyin: "róngliàng", hanViet: "Dung lượng", meaning: "Dung tích, dung lượng", pos: "Danh từ" },
+    { char: "升", pinyin: "shēng", hanViet: "Thăng", meaning: "Lít (đơn vị thể tích)", pos: "Lượng từ" },
+    { char: "功率", pinyin: "gōnglǜ", hanViet: "Công suất", meaning: "Công suất", pos: "Danh từ" },
+    { char: "瓦", pinyin: "wǎ", hanViet: "Ngõa", meaning: "Oát (W - đơn vị công suất)", pos: "Lượng từ" },
+    { char: "能耗", pinyin: "nénghào", hanViet: "Năng háo", meaning: "Mức tiêu thụ năng lượng", pos: "Danh từ" },
+    { char: "保修", pinyin: "bǎoxiū", hanViet: "Bảo tu", meaning: "Bảo hành", pos: "Động từ / Danh từ" },
+    { char: "说明书", pinyin: "shuōmíngshū", hanViet: "Thuyết minh thư", meaning: "Sách hướng dẫn sử dụng", pos: "Danh từ" },
+    { char: "故障", pinyin: "gùzhàng", hanViet: "Cố chướng", meaning: "Sự cố, trục trặc, hỏng hóc", pos: "Danh từ" },
+    { char: "退换", pinyin: "tuìhuàn", hanViet: "Thoái hoán", meaning: "Đổi trả (hàng hóa)", pos: "Động từ" },
+    { char: "划算", pinyin: "huásuàn", hanViet: "Hoa toán", meaning: "Hời, đáng tiền, có lợi", pos: "Tính từ" },
+    { char: "省电", pinyin: "shěngdiàn", hanViet: "Tỉnh điện", meaning: "Tiết kiệm điện", pos: "Tính từ / Động từ" }
+];
 
 // Bài 17: 你对什么运动感兴趣？
 const GIAO_TIEP_3_B17_VOCAB = [];
@@ -1033,8 +1143,26 @@ const LESSON_DIALOGUES = {
             { speaker: "Học sinh A", role: "a", zh: "太棒了！不像我性格这么内向，有时候还很粗心。外边天气冷，你出门记得戴帽子和手套、穿好袜子啊！", pinyin: "Tài bàng le! Bú xiàng wǒ xìnggé zhème nèixiàng, yǒu shíhou hái hěn cūxīn. Wàibian tiānqì lěng, nǐ chūmén jìde dài màozi hé shǒutào, chuān hǎo wàzi a!", vi: "Tuyệt vời quá! Không giống mình tính hướng nội thế này, có lúc lại còn rất bất cẩn. Bên ngoài trời lạnh, ra ngoài bạn nhớ đội mũ, đeo găng tay và đi tất cẩn thận nhé!" },
             { speaker: "Học sinh B", role: "b", zh: "好的，谢谢你！快进来坐吧，我们好好聊聊天！", pinyin: "Hǎo de, xièxie nǐ! Kuài jìnlái zuò ba, wǒmen hǎohǎo liáoliáotiān!", vi: "Ừ, cảm ơn bạn nhé! Mau vào đây ngồi đi, chúng mình trò chuyện thật vui nào!" }
         ],
-        3: [],
-        4: [],
+        3: [
+            { speaker: "Học sinh A", role: "a", zh: "你好！你是新搬来的吧？", pinyin: "Nǐ hǎo! Nǐ shì xīn bān lái de ba?", vi: "Chào bạn! Bạn là người mới chuyển đến đúng không?" },
+            { speaker: "Học sinh B", role: "b", zh: "是的，我昨天下午才搬过来，我就住在你楼上五层。", pinyin: "Shì de, wǒ zuótiān xiàwǔ cái bān guòlái, wǒ jiù zhù zài nǐ lóushàng wǔ céng.", vi: "Đúng rồi, chiều hôm qua mình mới chuyển tới, mình sống ngay ở tầng 5 phía trên nhà bạn đấy." },
+            { speaker: "Học sinh A", role: "a", zh: "欢迎欢迎！以后我们就是邻居了！你对新公寓满意吗？", pinyin: "Huānyíng huānyíng! Yǐhòu wǒmen jiùshì línjū le! Nǐ duì xīn gōngyù mǎnyì ma?", vi: "Hoan nghênh nhé! Sau này chúng ta là hàng xóm rồi! Bạn có hài lòng với căn hộ mới không?" },
+            { speaker: "Học sinh B", role: "b", zh: "非常满意！我这套公寓面积有八十平方米，有两间卧室、一个阳台，房租也很合适。", pinyin: "Fēicháng mǎnyì! Wǒ zhè tào gōngyù miànjī yǒu bāshí píngfāngmǐ, yǒu liǎng jiān wòshì, yí gè yángtái, fángzū yě hěn héshì.", vi: "Vô cùng hài lòng! Căn hộ của mình rộng 80 mét vuông, có hai phòng ngủ, một ban công, tiền thuê nhà cũng rất hợp lý." },
+            { speaker: "Học sinh A", role: "a", zh: "这里配套设施齐全，楼下还有一个小花园，门口停着很多车，又安全又方便。", pinyin: "Zhèlǐ pèitào shèshī qíquán, lóuxià hái yǒu yí gè xiǎo huāyuán, ménkǒu tíng zhe hěn duō chē, yòu ānquán yòu fāngbiàn.", vi: "Ở đây tiện ích đi kèm đầy đủ, dưới lầu còn có một vườn hoa nhỏ, trước cổng đỗ nhiều xe, vừa an toàn vừa tiện lợi." },
+            { speaker: "Học sinh B", role: "b", zh: "是啊，小区里环境越来越干净整齐了，大家都注意不乱扔垃圾。", pinyin: "Shì a, xiǎoqū lǐ huánjìng yuèláiyuè gānjìng zhěngqí le, dàjiā dōu zhùyì bú luàn rēng lājī.", vi: "Đúng thế, môi trường trong khu chung cư ngày càng sạch sẽ gọn gàng, mọi người đều chú ý không vứt rác bừa bãi." },
+            { speaker: "Học sinh A", role: "a", zh: "我现在正在收拾房间呢，阳台上放着两盆花，墙上挂着一幅画，门上贴着福字。", pinyin: "Wǒ xiànzài zhèngzài shōushi fángjiān ne, yángtái shang fàng zhe liǎng pén huā, qiáng shang guà zhe yì fú huà, mén shang tiē zhe fú zì.", vi: "Bây giờ mình đang dọn dẹp phòng đây, trên ban công đặt hai chậu hoa, trên tường treo một bức tranh, trên cửa dán chữ Phúc." },
+            { speaker: "Học sinh B", role: "b", zh: "真热闹！我正在找一套好看的电视节目呢，一会儿我拿几本杂志和报纸上去找你聊天！", pinyin: "Zhēn rènào! Wǒ zhèngzài zhǎo yí tào hǎokàn de diànshì jiémù ne, yíhuìr wǒ ná jǐ běn zázhì hé bàozhǐ shàngqù zhǎo nǐ liáotiān!", vi: "Vui quá! Mình đang tìm xem một chương trình tivi hay đây, lát nữa mình cầm mấy cuốn tạp chí và tờ báo lên tìm bạn trò chuyện nhé!" }
+        ],
+        4: [
+            { speaker: "Học sinh A", role: "a", zh: "你好！昨天我在你们店里买了一件浅色大衣，有点儿小，我想换一件大号的。", pinyin: "Nǐ hǎo! Zuótiān wǒ zài nǐmen diàn lǐ mǎi le yí jiàn qiǎnsè dàyī, yǒudiǎnr xiǎo, wǒ xiǎng huàn yí jiàn dàhào de.", vi: "Chào bạn! Hôm qua mình mua ở cửa hàng bạn một chiếc áo khoác màu nhạt, hơi nhỏ nên mình muốn đổi một chiếc cỡ lớn." },
+            { speaker: "Học sinh B", role: "b", zh: "没问题！我是这里的售货员。请问您多高、多重？我们这里尺寸齐全，小号、中号、大号、特大号和加大号都有。", pinyin: "Méi wèntí! Wǒ shì zhèlǐ de shòuhuòyuán. Qǐngwèn nín duō gāo, duō zhòng? Wǒmen zhèlǐ chǐcùn qíquán, xiǎohào, zhōnghào, dàhào, tèdàhào hé jiādàhào dōu yǒu.", vi: "Không vấn đề gì ạ! Em là nhân viên bán hàng ở đây. Xin hỏi chị cao bao nhiêu, nặng bao nhiêu ạ? Bên em đủ size từ nhỏ, vừa, lớn đến cực đại và đại tăng thêm." },
+            { speaker: "Học sinh A", role: "a", zh: "我一米六五，五十多公斤，应该穿大号比较合适。这个款式我很喜欢，不用退货。", pinyin: "Wǒ yì mǐ liùwǔ, wǔshí duō gōngjīn, yīnggāi chuān dàhào bǐjiào héshì. Zhège kuǎnshì wǒ hěn xǐhuan, búyòng tuìhuò.", vi: "Mình cao 1m65, hơn 50kg, chắc mặc cỡ lớn là khá vừa. Kiểu dáng này mình rất thích, không cần trả hàng đâu." },
+            { speaker: "Học sinh B", role: "b", zh: "好的，您记得带小票，以后七天内都可以退换。今天我们店里服装和化妆品、香水、口红都打折，非常划算！", pinyin: "Hǎo de, nín jìde dài xiǎopiào, yǐhòu qī tiān nèi dōu kěyǐ tuìhuàn. Jīntiān wǒmen diàn lǐ fúzhuāng hé huàzhuāngpǐn, xiāngshuǐ, kǒuhóng dōu dǎzhé, fēicháng huásuàn!", vi: "Vâng ạ, chị nhớ giữ hóa đơn, trong vòng 7 ngày đều có thể đổi trả. Hôm nay cửa hàng em quần áo và mỹ phẩm, nước hoa, son môi đều giảm giá, rất hời đấy ạ!" },
+            { speaker: "Học sinh A", role: "a", zh: "太好了，等会儿我陪朋友逛一逛！对了，我前天在网上还订了一台洗衣机和一台微波炉，不知道订单到哪儿了？", pinyin: "Tài hǎo le, děng huìr wǒ péi péngyou guàng yí guàng! Duìle, wǒ qiántiān zài wǎngshang hái dìng le yì tái xǐyījī hé yì tái wēibōlú, bù zhīdào dìngdān dào nǎr le?", vi: "Tuyệt quá, lát nữa mình dạo quanh một chút cùng bạn! À đúng rồi, hôm kia mình còn đặt trên mạng một chiếc máy giặt và một chiếc lò vi sóng, không biết đơn hàng tới đâu rồi?" },
+            { speaker: "Học sinh B", role: "b", zh: "您放心，送货师傅马上就跟您联系！只要地址写清楚，师傅一定找得到，我再帮您催一下让他尽快送到。", pinyin: "Nín fàngxīn, sònghuò shīfu mǎshàng jiù gēn nín liánxì! Zhǐyào dìzhǐ xiě qīngchu, shīfu yídìng zhǎo de dào, wǒ zài bāng nín cuī yíxià ràng tā jǐnkuài sòng dào.", vi: "Chị yên tâm, anh giao hàng sẽ liên hệ với chị ngay! Chỉ cần ghi rõ địa chỉ là anh ấy nhất định tìm được, để em giục thêm giúp chị cho giao sớm nhất nhé." },
+            { speaker: "Học sinh A", role: "a", zh: "谢谢你！这款洗衣机容量十升左右吗？功率多少瓦？省电吗？", pinyin: "Xièxie nǐ! Zhè kuǎn xǐyījī róngliàng shí shēng zuǒyòu ma? Gōnglǜ duōshao wǎ? Shěngdiàn ma?", vi: "Cảm ơn bạn nhé! Mẫu máy giặt này dung tích khoảng 10 lít à? Công suất bao nhiêu oát? Có tiết kiệm điện không?" },
+            { speaker: "Học sinh B", role: "b", zh: "这台洗衣机能耗很低、特别省电，而且保修三年。使用前您最好先看说明书，如果有什么故障随时联系我们！", pinyin: "Zhè tái xǐyījī nénghào hěn dī, tèbié shěngdiàn, érqiě bǎoxiū sān nián. Shǐyòng qián nín zuìhǎo xiān kàn shuōmíngshū, rúguǒ yǒu shénme gùzhàng suíshí liánxì wǒmen!", vi: "Chiếc máy giặt này tiêu hao điện thấp, rất tiết kiệm điện, lại còn bảo hành 3 năm. Trước khi dùng chị tốt nhất xem qua sách hướng dẫn, nếu có sự cố gì cứ liên hệ tụi em bất cứ lúc nào ạ!" }
+        ],
         5: [],
         6: []
     },
@@ -1497,7 +1625,109 @@ const CHAR_DATABASE = {
     "围": { hanViet: "Vi", radical: "Vi (囗) - vây quanh, quàng cổ", strokes: 7 },
     "巾": { hanViet: "Cân", radical: "Cân (巾) - chiếc khăn vải", strokes: 3 },
     "套": { hanViet: "Sáo", radical: "Đại (大) - bao bọc, bộ đồ, găng tay", strokes: 10 },
-    "袜": { hanViet: "Miệt", radical: "Y (衤) - áo quần, đôi tất", strokes: 10 }
+    "袜": { hanViet: "Miệt", radical: "Y (衤) - áo quần, đôi tất", strokes: 10 },
+    "层": { hanViet: "Tằng", radical: "Thi (尸) - tầng lầu, lớp", strokes: 7 },
+    "阳": { hanViet: "Dương", radical: "Phụ (阝) - ánh nắng, ban công", strokes: 6 },
+    "花": { hanViet: "Hoa", radical: "Thảo (艹) - cây cỏ, bông hoa", strokes: 7 },
+    "园": { hanViet: "Viên", radical: "Vi (囗) - khu vườn bao quanh", strokes: 7 },
+    "干": { hanViet: "Can", radical: "Can (干) - khô ráo, sạch sẽ", strokes: 3 },
+    "净": { hanViet: "Tịnh", radical: "Băng (冫) - nước, trong sạch", strokes: 8 },
+    "脏": { hanViet: "Tạng", radical: "Nguyệt (月) - dơ bẩn", strokes: 10 },
+    "乱": { hanViet: "Loạn", radical: "Ất (乚) - bừa bộn, lộn xộn", strokes: 7 },
+    "整": { hanViet: "Chỉnh", radical: "Phộc (攵) - chỉnh đốn, gọn gàng", strokes: 16 },
+    "齐": { hanViet: "Tề", radical: "Tề (齐) - đều đặn, ngay ngắn", strokes: 6 },
+    "要": { hanViet: "Yêu / Yếu", radical: "Á (襾) - cần thiết, yêu cầu", strokes: 9 },
+    "求": { hanViet: "Cầu", radical: "Thủy (水) - tìm cầu, đòi hỏi", strokes: 7 },
+    "积": { hanViet: "Tích", radical: "Hòa (禾) - tích lũy, diện tích", strokes: 10 },
+    "方": { hanViet: "Phương", radical: "Phương (方) - vuông, phương hướng", strokes: 4 },
+    "米": { hanViet: "Mễ", radical: "Mễ (米) - gạo, đơn vị mét", strokes: 6 },
+    "寓": { hanViet: "Ngụ", radical: "Miên (宀) - mái nhà, căn hộ", strokes: 12 },
+    "满": { hanViet: "Mãn", radical: "Thủy (氵) - đầy đủ, hài lòng", strokes: 13 },
+    "合": { hanViet: "Hợp", radical: "Khẩu (口) - kết hợp, phù hợp", strokes: 6 },
+    "适": { hanViet: "Thích", radical: "Sước (辶) - đi lại, thích hợp", strokes: 9 },
+    "容": { hanViet: "Dung", radical: "Miên (宀) - chứa đựng, dễ dàng", strokes: 10 },
+    "易": { hanViet: "Dịch", radical: "Nhật (日) - dễ dàng, thay đổi", strokes: 8 },
+    "难": { hanViet: "Nan", radical: "Truy (隹) - khó khăn", strokes: 10 },
+    "租": { hanViet: "Tô", radical: "Hòa (禾) - tiền thuê, thuê mướn", strokes: 10 },
+    "配": { hanViet: "Phối", radical: "Dậu (酉) - ghép đôi, phối hợp", strokes: 10 },
+    "设": { hanViet: "Thiết", radical: "Ngôn (讠) - sắp đặt, thiết bị", strokes: 6 },
+    "施": { hanViet: "Thi", radical: "Phương (方) - thực hiện, cơ sở", strokes: 9 },
+    "安": { hanViet: "An", radical: "Miên (宀) - mái nhà, bình an", strokes: 6 },
+    "才": { hanViet: "Tài", radical: "Thủ (手) - tài năng, mới chỉ", strokes: 3 },
+    "住": { hanViet: "Trụ", radical: "Nhân đứng (亻) - cư trú, ở", strokes: 7 },
+    "楼": { hanViet: "Lâu", radical: "Mộc (木) - tòa nhà, tầng lầu", strokes: 13 },
+    "邻": { hanViet: "Lân", radical: "Ấp (阝) - hàng xóm, lân cận", strokes: 7 },
+    "居": { hanViet: "Cư", radical: "Thi (尸) - nơi ở, cư ngụ", strokes: 8 },
+    "声": { hanViet: "Thanh", radical: "Sĩ (士) - âm thanh, tiếng", strokes: 7 },
+    "音": { hanViet: "Âm", radical: "Âm (音) - âm thanh, giọng nói", strokes: 9 },
+    "摔": { hanViet: "Suất", radical: "Thủ (扌) - tay, ngã, làm rơi", strokes: 14 },
+    "垃": { hanViet: "Lạp", radical: "Thổ (土) - đất, rác thải", strokes: 8 },
+    "圾": { hanViet: "Ngập", radical: "Thổ (土) - đất, rác thải", strokes: 6 },
+    "扔": { hanViet: "Nhưng", radical: "Thủ (扌) - bàn tay, vứt, ném", strokes: 5 },
+    "宠": { hanViet: "Sủng", radical: "Miên (宀) - mái nhà, thú cưng", strokes: 8 },
+    "物": { hanViet: "Vật", radical: "Ngưu (牜) - đồ vật, sinh vật", strokes: 8 },
+    "注": { hanViet: "Chú", radical: "Thủy (氵) - tập trung, chú ý", strokes: 8 },
+    "封": { hanViet: "Phong", radical: "Thốn (寸) - niêm phong, bức thư", strokes: 9 },
+    "盆": { hanViet: "Bồn", radical: "Mãnh (皿) - đồ đựng, cái chậu", strokes: 9 },
+    "朵": { hanViet: "Đóa", radical: "Mộc (木) - cây cối, bông hoa", strokes: 6 },
+    "目": { hanViet: "Mục", radical: "Mục (目) - con mắt, tiết mục", strokes: 5 },
+    "来": { hanViet: "Lai", radical: "Mộc (木) - đến, tới", strokes: 7 },
+    "放": { hanViet: "Phóng", radical: "Phộc (攵) - thả ra, đặt để", strokes: 8 },
+    "停": { hanViet: "Đình", radical: "Nhân đứng (亻) - dừng lại, đỗ xe", strokes: 11 },
+    "贴": { hanViet: "Thiếp", radical: "Bối (贝) - dán vào, đính kèm", strokes: 9 },
+    "衣": { hanViet: "Y", radical: "Y (衣) - quần áo", strokes: 6 },
+    "重": { hanViet: "Trọng", radical: "Lý (里) - nặng, trọng lượng", strokes: 9 },
+    "尺": { hanViet: "Xích", radical: "Thi (尸) - thước đo, kích thước", strokes: 4 },
+    "寸": { hanViet: "Thốn", radical: "Thốn (寸) - tấc, kích cỡ", strokes: 3 },
+    "超": { hanViet: "Siêu", radical: "Tẩu (走) - vượt quá, siêu cấp", strokes: 12 },
+    "比": { hanViet: "Tỉ", radical: "Tỉ (比) - so sánh", strokes: 4 },
+    "较": { hanViet: "Giảo", radical: "Xa (车) - so sánh, tương đối", strokes: 10 },
+    "应": { hanViet: "Ưng", radical: "Nghiễm (广) - nên, đáp ứng", strokes: 7 },
+    "该": { hanViet: "Cai", radical: "Ngôn (讠) - nên, đáng phải", strokes: 8 },
+    "最": { hanViet: "Tối", radical: "Viết (曰) - nhất, cực điểm", strokes: 12 },
+    "退": { hanViet: "Thoái", radical: "Sước (辶) - lùi lại, trả hàng", strokes: 9 },
+    "货": { hanViet: "Hóa", radical: "Bối (贝) - tiền bạc, hàng hóa", strokes: 8 },
+    "售": { hanViet: "Thụ", radical: "Khẩu (口) - rao bán, bán hàng", strokes: 11 },
+    "员": { hanViet: "Viên", radical: "Bối (贝) - nhân viên", strokes: 7 },
+    "顾": { hanViet: "Cố", radical: "Hiệt (页) - ngoái nhìn, khách hàng", strokes: 10 },
+    "款": { hanViet: "Khoản", radical: "Khiếm (欠) - kiểu dáng, hạng mục", strokes: 12 },
+    "式": { hanViet: "Thức", radical: "Dặc (弋) - kiểu mẫu, hình thức", strokes: 6 },
+    "订": { hanViet: "Đính", radical: "Ngôn (讠) - hẹn trước, đặt hàng", strokes: 4 },
+    "桶": { hanViet: "Thủng", radical: "Mộc (木) - cái thùng, bình", strokes: 11 },
+    "傅": { hanViet: "Phụ", radical: "Nhân đứng (亻) - thầy dạy, thợ", strokes: 12 },
+    "地": { hanViet: "Địa", radical: "Thổ (土) - đất đai, nơi chốn", strokes: 6 },
+    "催": { hanViet: "Thôi", radical: "Nhân đứng (亻) - thúc giục", strokes: 13 },
+    "尽": { hanViet: "Tận", radical: "Thi (尸) - hết sức, sớm nhất", strokes: 6 },
+    "快": { hanViet: "Khoái", radical: "Tâm đứng (忄) - nhanh chóng, vui vẻ", strokes: 7 },
+    "马": { hanViet: "Mã", radical: "Mã (马) - con ngựa, lập tức", strokes: 3 },
+    "联": { hanViet: "Liên", radical: "Nhĩ (耳) - nối liền, liên hệ", strokes: 12 },
+    "受": { hanViet: "Thụ", radical: "Hựu (又) - tiếp nhận, chịu đựng", strokes: 8 },
+    "了": { hanViet: "Liễu", radical: "Quyết (亅) - xong xuôi, trợ từ", strokes: 2 },
+    "陪": { hanViet: "Bồi", radical: "Phụ (阝) - đi cùng, tiếp đón", strokes: 10 },
+    "香": { hanViet: "Hương", radical: "Hương (香) - mùi thơm, nước hoa", strokes: 9 },
+    "水": { hanViet: "Thủy", radical: "Thủy (水) - nước", strokes: 4 },
+    "红": { hanViet: "Hồng", radical: "Mịch (纟) - màu đỏ, son môi", strokes: 6 },
+    "品": { hanViet: "Phẩm", radical: "Khẩu (口) - hàng hóa, sản phẩm", strokes: 9 },
+    "食": { hanViet: "Thực", radical: "Thực (食) - ăn uống, đồ ăn", strokes: 9 },
+    "用": { hanViet: "Dụng", radical: "Dụng (用) - sử dụng, dùng", strokes: 5 },
+    "器": { hanViet: "Khí", radical: "Khẩu (口) - dụng cụ, thiết bị", strokes: 16 },
+    "微": { hanViet: "Vi", radical: "Xích (彳) - nhỏ bé, vi ba", strokes: 13 },
+    "波": { hanViet: "Ba", radical: "Thủy (氵) - sóng nước, vi sóng", strokes: 8 },
+    "量": { hanViet: "Lượng", radical: "Lý (里) - đo lường, dung lượng", strokes: 12 },
+    "升": { hanViet: "Thăng", radical: "Thập (十) - nâng lên, đơn vị lít", strokes: 4 },
+    "功": { hanViet: "Công", radical: "Lực (力) - công sức, công suất", strokes: 5 },
+    "率": { hanViet: "Suất", radical: "Huyền (玄) - tỉ lệ, công suất", strokes: 11 },
+    "瓦": { hanViet: "Ngõa", radical: "Ngõa (瓦) - viên ngói, đơn vị oát", strokes: 4 },
+    "能": { hanViet: "Năng", radical: "Nguyệt (月) - khả năng, năng lượng", strokes: 10 },
+    "耗": { hanViet: "Háo", radical: "Lỗi (耒) - tiêu hao, hao tổn", strokes: 10 },
+    "保": { hanViet: "Bảo", radical: "Nhân đứng (亻) - giữ gìn, bảo hành", strokes: 9 },
+    "说": { hanViet: "Thuyết", radical: "Ngôn (讠) - nói, giải thích", strokes: 9 },
+    "书": { hanViet: "Thư", radical: "Ất (乚) - sách vở, tài liệu", strokes: 4 },
+    "故": { hanViet: "Cố", radical: "Phộc (攵) - nguyên do, sự cố", strokes: 9 },
+    "障": { hanViet: "Chướng", radical: "Phụ (阝) - che chắn, trở ngại", strokes: 13 },
+    "划": { hanViet: "Hoa", radical: "Đao (刂) - vạch, tính toán hợp lý", strokes: 6 },
+    "算": { hanViet: "Toán", radical: "Trúc (竹) - tính toán", strokes: 14 },
+    "省": { hanViet: "Tỉnh", radical: "Mục (目) - tiết kiệm, tỉnh thành", strokes: 9 }
 };
 
 // Pinyin lookup map for all characters in CHAR_DATABASE
@@ -1572,7 +1802,25 @@ const CHAR_PINYIN_MAP = {
     "化": "huà", "更": "gèng", "恭": "gōng", "喜": "xǐ", "平": "píng", "时": "shí",
     "装": "zhuāng", "服": "fú", "穿": "chuān", "戴": "dài", "领": "lǐng", "带": "dài",
     "帽": "mào", "项": "xiàng", "链": "liàn", "眼": "yǎn", "镜": "jìng", "戒": "jiè",
-    "指": "zhǐ", "围": "wéi", "巾": "jīn", "套": "tào", "袜": "wà"
+    "指": "zhǐ", "围": "wéi", "巾": "jīn", "套": "tào", "袜": "wà",
+    "层": "céng", "阳": "yáng", "花": "huā", "园": "yuán", "干": "gān", "净": "jìng",
+    "脏": "zāng", "乱": "luàn", "整": "zhěng", "齐": "qí", "要": "yāo / yào", "求": "qiú",
+    "积": "jī", "方": "fāng", "米": "mǐ", "寓": "yù", "满": "mǎn", "合": "hé",
+    "适": "shì", "容": "róng", "易": "yì", "难": "nán", "租": "zū", "配": "pèi",
+    "设": "shè", "施": "shī", "安": "ān", "才": "cái", "住": "zhù", "楼": "lóu",
+    "邻": "lín", "居": "jū", "声": "shēng", "音": "yīn", "摔": "shuāi", "垃": "lā",
+    "圾": "jī", "扔": "rēng", "宠": "chǒng", "物": "wù", "注": "zhù", "封": "fēng",
+    "盆": "pén", "朵": "duǒ", "目": "mù", "来": "lái", "放": "fàng", "停": "tíng",
+    "贴": "tiē",
+    "衣": "yī", "重": "zhòng", "尺": "chǐ", "寸": "cùn", "超": "chāo", "比": "bǐ",
+    "较": "jiào", "应": "yīng", "该": "gāi", "最": "zuì", "退": "tuì", "货": "huò",
+    "售": "shòu", "员": "yuán", "顾": "gù", "款": "kuǎn", "式": "shì", "订": "dìng",
+    "桶": "tǒng", "傅": "fu / fù", "地": "dì", "催": "cuī", "尽": "jǐn", "快": "kuài",
+    "马": "mǎ", "联": "lián", "受": "shòu", "了": "liǎo / le", "陪": "péi", "香": "xiāng",
+    "水": "shuǐ", "红": "hóng", "品": "pǐn", "食": "shí", "用": "yòng", "器": "qì",
+    "微": "wēi", "波": "bō", "量": "liàng", "升": "shēng", "功": "gōng", "率": "lǜ",
+    "瓦": "wǎ", "能": "néng", "耗": "hào", "保": "bǎo", "说": "shuō", "书": "shū",
+    "故": "gù", "障": "zhàng", "划": "huá", "算": "suàn", "省": "shěng"
 };
 
 // Application State Variables
@@ -3994,6 +4242,266 @@ function generateQuizQuestions() {
                 q: `30. Dịch sang tiếng Trung câu sau:<br><b>"Trời bên ngoài rất lạnh, ra ngoài nhớ đội mũ, quàng khăn và đeo găng tay nhé."</b>`,
                 ans: ["外边很冷，出门记得戴帽子、围巾和手套。", "外边太冷了，出门记得戴帽子、戴围巾和手套。"],
                 rubyAns: `<ruby>外<rt>wài</rt></ruby><ruby>边<rt>bian</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>冷<rt>lěng</rt></ruby>，<ruby>出<rt>chū</rt></ruby><ruby>门<rt>mén</rt></ruby><ruby>记<rt>jì</rt></ruby><ruby>得<rt>de</rt></ruby><ruby>戴<rt>dài</rt></ruby><ruby>帽<rt>mào</rt></ruby><ruby>子<rt>zi</rt></ruby>、<ruby>围<rt>wéi</rt></ruby><ruby>巾<rt>jīn</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>手<rt>shǒu</rt></ruby><ruby>套<rt>tào</rt></ruby>。`
+            }
+        ];
+
+        part3Translation.forEach(item => {
+            quizQuestions.push({
+                type: "written-translation",
+                question: item.q,
+                correctAnswer: item.ans,
+                rubyAnswer: item.rubyAns
+            });
+        });
+
+        return; // Fixed sequence 1 to 30
+    }
+
+    // Special exact 30-question format for Giao tiếp 3 - Bài 3: 你是新搬来的吧？
+    if (currentCourse === "Giao tiếp 3" && currentLesson === 3) {
+        // --- PART 1: 16 MC Questions (11 Vocab + 5 Fill-in-the-blank) ---
+        const part1MC = [
+            { question: `1. Từ <span class="chinese-char">阳台</span> có nghĩa là gì?`, ans: "Ban công", opts: ["Ban công", "Vườn hoa", "Tầng lầu", "Hàng xóm"] },
+            { question: `2. Từ <span class="chinese-char">公寓</span> có phiên âm là gì?`, ans: "gōngyù", opts: ["gōngyù", "huāyuán", "fángzū", "miànjī"] },
+            { question: `3. Từ <span class="chinese-char">干净</span> trái nghĩa với từ nào sau đây?`, ans: "脏", opts: ["脏", "整齐", "安全", "齐全"] },
+            { question: `4. Từ <span class="chinese-char">整齐</span> trái nghĩa với từ nào sau đây?`, ans: "乱", opts: ["乱", "难", "脏", "容易"] },
+            { question: `5. Từ <span class="chinese-char">房租</span> có nghĩa là gì?`, ans: "Tiền thuê nhà", opts: ["Tiền thuê nhà", "Diện tích", "Tiện ích đi kèm", "Yêu cầu"] },
+            { question: `6. Từ <span class="chinese-char">邻居</span> có phiên âm là gì?`, ans: "línjū", opts: ["línjū", "lóushàng", "chǒngwù", "shēngyīn"] },
+            { question: `7. Cụm từ <span class="chinese-char">乱扔垃圾</span> có nghĩa là gì?`, ans: "Vứt rác bừa bãi", opts: ["Vứt rác bừa bãi", "Chuyển nhà", "Nuôi thú cưng", "Đọc báo"] },
+            { question: `8. Từ <span class="chinese-char">宠物</span> có nghĩa là gì?`, ans: "Thú cưng, vật nuôi", opts: ["Thú cưng, vật nuôi", "Chương trình tivi", "Bức tranh", "Rác thải"] },
+            { question: `9. Từ <span class="chinese-char">容易</span> trái nghĩa với từ nào sau đây?`, ans: "难", opts: ["难", "乱", "脏", "合适"] },
+            { question: `10. Từ <span class="chinese-char">杂志</span> có phiên âm là gì?`, ans: "zázhì", opts: ["zázhì", "bàozhǐ", "diànshìjī", "yángtái"] },
+            { question: `11. Cụm từ <span class="chinese-char">越来越</span> có nghĩa là gì?`, ans: "Càng ngày càng...", opts: ["Càng ngày càng...", "Chú ý", "Vừa mới", "Hài lòng"] },
+            { type: "mc-fill-blank", question: `12. Điền lượng từ thích hợp vào chỗ trống:<br><span class="chinese-char">我想租一 ____ 两室一厅的公寓。</span>`, ans: "套", opts: ["间", "套", "封", "盆"] },
+            { type: "mc-fill-blank", question: `13. Điền lượng từ thích hợp vào chỗ trống:<br><span class="chinese-char">阳台上放着两 ____ 漂亮的鲜花。</span>`, ans: "盆", opts: ["盆", "封", "套", "层"] },
+            { type: "mc-fill-blank", question: `14. Điền động từ thích hợp vào chỗ trống (Ngữ pháp 处所+V+着+O):<br><span class="chinese-char">客厅的白墙上 ____ 着一幅好看的画。</span>`, ans: "挂", opts: ["停", "插", "挂", "搬"] },
+            { type: "mc-fill-blank", question: `15. Điền từ thích hợp vào chỗ trống (Ngữ pháp 结果补语):<br><span class="chinese-char">这本中文书太难，我没看 ____。</span>`, ans: "懂", opts: ["饱", "干净", "懂", "会"] },
+            { type: "mc-fill-blank", question: `16. Điền từ thích hợp vào chỗ trống (Ngữ pháp 又 / 再):<br><span class="chinese-char">今天太晚了，我们明天 ____ 搬吧。</span>`, ans: "再", opts: ["又", "再", "才", "正在"] }
+        ];
+
+        part1MC.forEach(item => {
+            quizQuestions.push({
+                type: item.type || "mc-meaning",
+                question: item.question,
+                correctAnswer: item.ans,
+                options: item.opts
+            });
+        });
+
+        // --- PART 2: 10 Sentence Rearrangement Questions (Questions 17 to 26) ---
+        const part2Rearrange = [
+            {
+                q: `17. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">新 / 来的 / 搬 / 你 / 是 / 吧 / ？</span>`,
+                ans: ["你是新搬来的吧？"],
+                rubyAns: `<ruby>你<rt>nǐ</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>新<rt>xīn</rt></ruby><ruby>搬<rt>bān</rt></ruby><ruby>来<rt>lái</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>吧<rt>ba</rt></ruby>？`
+            },
+            {
+                q: `18. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">满意 / 对 / 很 / 我 / 公寓 / 这套 / 。</span>`,
+                ans: ["我对这套公寓很满意。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>对<rt>duì</rt></ruby><ruby>这<rt>zhè</rt></ruby><ruby>套<rt>tào</rt></ruby><ruby>公<rt>gōng</rt></ruby><ruby>寓<rt>yù</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>满<rt>mǎn</rt></ruby><ruby>意<rt>yì</rt></ruby>。`
+            },
+            {
+                q: `19. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">楼下 / 很多 / 停着 / 汽车 / 。</span>`,
+                ans: ["楼下停着很多汽车。"],
+                rubyAns: `<ruby>楼<rt>lóu</rt></ruby><ruby>下<rt>xià</rt></ruby><ruby>停<rt>tíng</rt></ruby><ruby>着<rt>zhe</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>多<rt>duō</rt></ruby><ruby>汽<rt>qì</rt></ruby><ruby>车<rt>chē</rt></ruby>。`
+            },
+            {
+                q: `20. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">插着 / 花瓶里 / 玫瑰花 / 几朵 / 。</span>`,
+                ans: ["花瓶里插着几朵玫瑰花。"],
+                rubyAns: `<ruby>花<rt>huā</rt></ruby><ruby>瓶<rt>píng</rt></ruby><ruby>里<rt>lǐ</rt></ruby><ruby>插<rt>chā</rt></ruby><ruby>着<rt>zhe</rt></ruby><ruby>几<rt>jǐ</rt></ruby><ruby>朵<rt>duǒ</rt></ruby><ruby>玫<rt>méi</rt></ruby><ruby>瑰<rt>guī</rt></ruby><ruby>花<rt>huā</rt></ruby>。`
+            },
+            {
+                q: `21. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">干净 / 越来越 / 环境 / 这里的 / 了 / 。</span>`,
+                ans: ["这里的环境越来越干净了。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>里<rt>lǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>环<rt>huán</rt></ruby><ruby>境<rt>jìng</rt></ruby><ruby>越<rt>yuè</rt></ruby><ruby>来<rt>lái</rt></ruby><ruby>越<rt>yuè</rt></ruby><ruby>干<rt>gān</rt></ruby><ruby>净<rt>jìng</rt></ruby><ruby>了<rt>le</rt></ruby>。`
+            },
+            {
+                q: `22. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">门上 / 贴着 / 一张 / 没 / 画 / 。</span>`,
+                ans: ["门上没贴着一张画。"],
+                rubyAns: `<ruby>门<rt>mén</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>没<rt>méi</rt></ruby><ruby>贴<rt>tiē</rt></ruby><ruby>着<rt>zhe</rt></ruby><ruby>一<rt>yì</rt></ruby><ruby>张<rt>zhāng</rt></ruby><ruby>画<rt>huà</rt></ruby>。`
+            },
+            {
+                q: `23. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">正在 / 看 / 妹妹 / 呢 / 电视节目 / 。</span>`,
+                ans: ["妹妹正在看电视节目呢。"],
+                rubyAns: `<ruby>妹<rt>mèi</rt></ruby><ruby>妹<rt>mei</rt></ruby><ruby>正<rt>zhèng</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>看<rt>kàn</rt></ruby><ruby>电<rt>diàn</rt></ruby><ruby>视<rt>shì</rt></ruby><ruby>节<rt>jié</rt></ruby><ruby>目<rt>mù</rt></ruby><ruby>呢<rt>ne</rt></ruby>。`
+            },
+            {
+                q: `24. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">手里 / 拿着 / 一封信 / 他 / 。</span>`,
+                ans: ["他手里拿着一封信。"],
+                rubyAns: `<ruby>他<rt>tā</rt></ruby><ruby>手<rt>shǒu</rt></ruby><ruby>里<rt>lǐ</rt></ruby><ruby>拿<rt>ná</rt></ruby><ruby>着<rt>zhe</rt></ruby><ruby>一<rt>yì</rt></ruby><ruby>封<rt>fēng</rt></ruby><ruby>信<rt>xìn</rt></ruby>。`
+            },
+            {
+                q: `25. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">小狗 / 住在 / 宠物 / 我的 / 旁边 / 。</span>`,
+                ans: ["宠物小狗住在我的旁边。"],
+                rubyAns: `<ruby>宠<rt>chǒng</rt></ruby><ruby>物<rt>wù</rt></ruby><ruby>小<rt>xiǎo</rt></ruby><ruby>狗<rt>gǒu</rt></ruby><ruby>住<rt>zhù</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>旁<rt>páng</rt></ruby><ruby>边<rt>biān</rt></ruby>。`
+            },
+            {
+                q: `26. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">不要 / 大家 / 乱扔垃圾 / 注意 / 。</span>`,
+                ans: ["大家注意不要乱扔垃圾。"],
+                rubyAns: `<ruby>大<rt>dà</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>注<rt>zhù</rt></ruby><ruby>意<rt>yì</rt></ruby><ruby>不<rt>bú</rt></ruby><ruby>要<rt>yào</rt></ruby><ruby>乱<rt>luàn</rt></ruby><ruby>扔<rt>rēng</rt></ruby><ruby>垃<rt>lā</rt></ruby><ruby>圾<rt>jī</rt></ruby>。`
+            }
+        ];
+
+        part2Rearrange.forEach(item => {
+            quizQuestions.push({
+                type: "written-rearrange",
+                question: item.q,
+                correctAnswer: item.ans,
+                rubyAnswer: item.rubyAns
+            });
+        });
+
+        // --- PART 3: 4 Translation Questions (Questions 27 to 30) ---
+        const part3Translation = [
+            {
+                q: `27. Dịch sang tiếng Trung câu sau:<br><b>"Căn hộ này diện tích rộng 90 mét vuông, tiện ích đi kèm rất đầy đủ."</b>`,
+                ans: ["这套公寓面积九十平方米，配套设施很齐全。", "这套公寓面积有九十平方米，配套设施很齐全。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>套<rt>tào</rt></ruby><ruby>公<rt>gōng</rt></ruby><ruby>寓<rt>yù</rt></ruby><ruby>面<rt>miàn</rt></ruby><ruby>积<rt>jī</rt></ruby><ruby>九<rt>jiǔ</rt></ruby><ruby>十<rt>shí</rt></ruby><ruby>平<rt>píng</rt></ruby><ruby>方<rt>fāng</rt></ruby><ruby>米<rt>mǐ</rt></ruby>，<ruby>配<rt>pèi</rt></ruby><ruby>套<rt>tào</rt></ruby><ruby>设<rt>shè</rt></ruby><ruby>施<rt>shī</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>齐<rt>qí</rt></ruby><ruby>全<rt>quán</rt></ruby>。`
+            },
+            {
+                q: `28. Dịch sang tiếng Trung câu sau:<br><b>"Trên bàn đặt hai tờ báo và một bức thư."</b>`,
+                ans: ["桌子上放着两张报纸和一封信。", "桌上放着两份报纸和一封信。"],
+                rubyAns: `<ruby>桌<rt>zhuō</rt></ruby><ruby>子<rt>zi</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>放<rt>fàng</rt></ruby><ruby>着<rt>zhe</rt></ruby><ruby>两<rt>liǎng</rt></ruby><ruby>张<rt>zhāng</rt></ruby><ruby>报<rt>bào</rt></ruby><ruby>纸<rt>zhǐ</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>一<rt>yì</rt></ruby><ruby>封<rt>fēng</rt></ruby><ruby>信<rt>xìn</rt></ruby>。`
+            },
+            {
+                q: `29. Dịch sang tiếng Trung câu sau:<br><b>"Hàng xóm ở tầng trên ngày càng chú ý giữ gìn sạch sẽ gọn gàng rồi."</b>`,
+                ans: ["楼上的邻居越来越注意干净整齐了。", "楼上邻居越来越注意干净整齐了。"],
+                rubyAns: `<ruby>楼<rt>lóu</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>邻<rt>lín</rt></ruby><ruby>居<rt>jū</rt></ruby><ruby>越<rt>yuè</rt></ruby><ruby>来<rt>lái</rt></ruby><ruby>越<rt>yuè</rt></ruby><ruby>注<rt>zhù</rt></ruby><ruby>意<rt>yì</rt></ruby><ruby>干<rt>gān</rt></ruby><ruby>净<rt>jìng</rt></ruby><ruby>整<rt>zhěng</rt></ruby><ruby>齐<rt>qí</rt></ruby><ruby>了<rt>le</rt></ruby>。`
+            },
+            {
+                q: `30. Dịch sang tiếng Trung câu sau:<br><b>"Mẹ đang đặt hai chậu hoa lên ban công đấy."</b>`,
+                ans: ["妈妈正在把两盆花放在阳台上呢。", "妈妈正在阳台上放两盆花呢。"],
+                rubyAns: `<ruby>妈<rt>mā</rt></ruby><ruby>妈<rt>ma</rt></ruby><ruby>正<rt>zhèng</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>把<rt>bǎ</rt></ruby><ruby>两<rt>liǎng</rt></ruby><ruby>盆<rt>pén</rt></ruby><ruby>花<rt>huā</rt></ruby><ruby>放<rt>fàng</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>阳<rt>yáng</rt></ruby><ruby>台<rt>tái</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>呢<rt>ne</rt></ruby>。`
+            }
+        ];
+
+        part3Translation.forEach(item => {
+            quizQuestions.push({
+                type: "written-translation",
+                question: item.q,
+                correctAnswer: item.ans,
+                rubyAnswer: item.rubyAns
+            });
+        });
+
+        return; // Fixed sequence 1 to 30
+    }
+
+    // Special exact 30-question format for Giao tiếp 3 - Bài 4: 我想换一件
+    if (currentCourse === "Giao tiếp 3" && currentLesson === 4) {
+        // --- PART 1: 16 MC Questions (11 Vocab + 5 Fill-in-the-blank) ---
+        const part1MC = [
+            { question: `1. Từ <span class="chinese-char">大衣</span> có nghĩa là gì?`, ans: "Áo khoác dáng dài", opts: ["Áo khoác dáng dài", "Bộ đồ tây", "Đồ thể thao", "Áo sơ mi"] },
+            { question: `2. Từ <span class="chinese-char">尺寸</span> có phiên âm là gì?`, ans: "chǐcùn", opts: ["chǐcùn", "kuǎnshì", "bǎoxiū", "gùzhàng"] },
+            { question: `3. Từ <span class="chinese-char">退货</span> có nghĩa là gì?`, ans: "Trả hàng, hoàn hàng", opts: ["Trả hàng, hoàn hàng", "Đặt hàng", "Bảo hành", "Giao hàng"] },
+            { question: `4. Từ <span class="chinese-char">售货员</span> có nghĩa là gì?`, ans: "Nhân viên bán hàng", opts: ["Nhân viên bán hàng", "Khách hàng", "Hàng xóm", "Người giao hàng"] },
+            { question: `5. Từ <span class="chinese-char">款式</span> có phiên âm là gì?`, ans: "kuǎnshì", opts: ["kuǎnshì", "dìngdān", "huàzhuāngpǐn", "rìyòngpǐn"] },
+            { question: `6. Từ <span class="chinese-char">放心</span> có nghĩa là gì?`, ans: "Yên tâm", opts: ["Yên tâm", "Thúc giục", "Liên hệ", "Chịu đựng"] },
+            { question: `7. Từ <span class="chinese-char">差不多</span> có nghĩa là gì?`, ans: "Xấp xỉ, gần như", opts: ["Xấp xỉ, gần như", "Lập tức", "Nhanh nhất có thể", "Tốt nhất"] },
+            { question: `8. Từ <span class="chinese-char">化妆品</span> có phiên âm là gì?`, ans: "huàzhuāngpǐn", opts: ["huàzhuāngpǐn", "rìyòngpǐn", "shípǐn", "fúzhuāng"] },
+            { question: `9. Từ <span class="chinese-char">微波炉</span> là thiết bị gì?`, ans: "Lò vi sóng", opts: ["Lò vi sóng", "Máy giặt", "Tủ lạnh", "Điều hòa"] },
+            { question: `10. Từ <span class="chinese-char">保修</span> có nghĩa là gì?`, ans: "Bảo hành", opts: ["Bảo hành", "Công suất", "Dung tích", "Sự cố"] },
+            { question: `11. Từ <span class="chinese-char">划算</span> có nghĩa là gì?`, ans: "Hời, đáng tiền", opts: ["Hời, đáng tiền", "Tiết kiệm điện", "Bị hỏng", "Bất cẩn"] },
+            { type: "mc-fill-blank", question: `12. Điền lượng từ thích hợp vào chỗ trống:<br><span class="chinese-char">请帮我订两 ____ 饮用水送到家里。</span>`, ans: "桶", opts: ["件", "桶", "封", "朵"] },
+            { type: "mc-fill-blank", question: `13. Điền đơn vị thích hợp vào chỗ trống:<br><span class="chinese-char">这台微波炉的功率是八百 ____。</span>`, ans: "瓦", opts: ["升", "瓦", "层", "份"] },
+            { type: "mc-fill-blank", question: `14. Điền bổ ngữ khả năng thích hợp:<br><span class="chinese-char">这么吵的声音，我真的受 ____。</span>`, ans: "不了", opts: ["得了", "不了", "得到", "合适"] },
+            { type: "mc-fill-blank", question: `15. Điền từ thích hợp vào chỗ trống:<br><span class="chinese-char">地址写得很清楚，师傅一定找 ____。</span>`, ans: "得到", opts: ["得到", "不到", "不了", "最好"] },
+            { type: "mc-fill-blank", question: `16. Điền từ thích hợp vào chỗ trống:<br><span class="chinese-char">用新电器前，____ 先看一下说明书。</span>`, ans: "最好", opts: ["尽快", "马上", "最好", "差不多"] }
+        ];
+
+        part1MC.forEach(item => {
+            quizQuestions.push({
+                type: item.type || "mc-meaning",
+                question: item.question,
+                correctAnswer: item.ans,
+                options: item.opts
+            });
+        });
+
+        // --- PART 2: 10 Sentence Rearrangement Questions (Questions 17 to 26) ---
+        const part2Rearrange = [
+            {
+                q: `17. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">换 / 想 / 一件 / 我 / 大号的 / 。</span>`,
+                ans: ["我想换一件大号的。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>想<rt>xiǎng</rt></ruby><ruby>换<rt>huàn</rt></ruby><ruby>一<rt>yí</rt></ruby><ruby>件<rt>jiàn</rt></ruby><ruby>大<rt>dà</rt></ruby><ruby>号<rt>hào</rt></ruby><ruby>的<rt>de</rt></ruby>。`
+            },
+            {
+                q: `18. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">这件 / 穿 / 中号 / 您 / 大衣 / 正合适 / 。</span>`,
+                ans: ["这件大衣您穿中号正合适。", "您穿这件大衣中号正合适。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>件<rt>jiàn</rt></ruby><ruby>大<rt>dà</rt></ruby><ruby>衣<rt>yī</rt></ruby><ruby>您<rt>nín</rt></ruby><ruby>穿<rt>chuān</rt></ruby><ruby>中<rt>zhōng</rt></ruby><ruby>号<rt>hào</rt></ruby><ruby>正<rt>zhèng</rt></ruby><ruby>合<rt>hé</rt></ruby><ruby>适<rt>shì</rt></ruby>。`
+            },
+            {
+                q: `19. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">请问 / 多高 / 您 / 多重 / ？</span>`,
+                ans: ["请问您多高多重？", "请问您多高、多重？"],
+                rubyAns: `<ruby>请<rt>qǐng</rt></ruby><ruby>问<rt>wèn</rt></ruby><ruby>您<rt>nín</rt></ruby><ruby>多<rt>duō</rt></ruby><ruby>高<rt>gāo</rt></ruby><ruby>多<rt>duō</rt></ruby><ruby>重<rt>zhòng</rt></ruby>？`
+            },
+            {
+                q: `20. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">师傅 / 马上 / 送货 / 跟您 / 联系 / 就 / 。</span>`,
+                ans: ["送货师傅马上就跟您联系。"],
+                rubyAns: `<ruby>送<rt>sòng</rt></ruby><ruby>货<rt>huò</rt></ruby><ruby>师<rt>shī</rt></ruby><ruby>傅<rt>fu</rt></ruby><ruby>马<rt>mǎ</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>就<rt>jiù</rt></ruby><ruby>跟<rt>gēn</rt></ruby><ruby>您<rt>nín</rt></ruby><ruby>联<rt>lián</rt></ruby><ruby>系<rt>xì</rt></ruby>。`
+            },
+            {
+                q: `21. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">七天以内 / 退换 / 都可以 / 这件服装 / 。</span>`,
+                ans: ["这件服装七天以内都可以退换。", "七天以内这件服装都可以退换。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>件<rt>jiàn</rt></ruby><ruby>服<rt>fú</rt></ruby><ruby>装<rt>zhuāng</rt></ruby><ruby>七<rt>qī</rt></ruby><ruby>天<rt>tiān</rt></ruby><ruby>以<rt>yǐ</rt></ruby><ruby>内<rt>nèi</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>可<rt>kě</rt></ruby><ruby>以<rt>yǐ</rt></ruby><ruby>退<rt>tuì</rt></ruby><ruby>换<rt>huàn</rt></ruby>。`
+            },
+            {
+                q: `22. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">陪 / 周末 / 逛商场 / 妈妈 / 我常常 / 。</span>`,
+                ans: ["周末我常常陪妈妈逛商场。", "我周末常常陪妈妈逛商场。"],
+                rubyAns: `<ruby>周<rt>zhōu</rt></ruby><ruby>末<rt>mò</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>常<rt>cháng</rt></ruby><ruby>常<rt>cháng</rt></ruby><ruby>陪<rt>péi</rt></ruby><ruby>妈<rt>mā</rt></ruby><ruby>妈<rt>ma</rt></ruby><ruby>逛<rt>guàng</rt></ruby><ruby>商<rt>shāng</rt></ruby><ruby>场<rt>chǎng</rt></ruby>。`
+            },
+            {
+                q: `23. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">这瓶 / 好闻 / 香水 / 真 / 的味道 / 。</span>`,
+                ans: ["这瓶香水的味道真好闻。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>瓶<rt>píng</rt></ruby><ruby>香<rt>xiāng</rt></ruby><ruby>水<rt>shuǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>味<rt>wèi</rt></ruby><ruby>道<rt>dào</rt></ruby><ruby>真<rt>zhēn</rt></ruby><ruby>好<rt>hǎo</rt></ruby><ruby>闻<rt>wén</rt></ruby>。`
+            },
+            {
+                q: `24. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">而且 / 很省电 / 这台 / 保修三年 / 洗衣机 / 。</span>`,
+                ans: ["这台洗衣机很省电，而且保修三年。", "这台洗衣机保修三年，而且很省电。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>台<rt>tái</rt></ruby><ruby>洗<rt>xǐ</rt></ruby><ruby>衣<rt>yī</rt></ruby><ruby>机<rt>jī</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>省<rt>shěng</rt></ruby><ruby>电<rt>diàn</rt></ruby>，<ruby>而<rt>ér</rt></ruby><ruby>且<rt>qiě</rt></ruby><ruby>保<rt>bǎo</rt></ruby><ruby>修<rt>xiū</rt></ruby><ruby>三<rt>sān</rt></ruby><ruby>年<rt>nián</rt></ruby>。`
+            },
+            {
+                q: `25. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">先 / 说明书 / 看 / 应该 / 买新电器后 / 。</span>`,
+                ans: ["买新电器后应该先看说明书。"],
+                rubyAns: `<ruby>买<rt>mǎi</rt></ruby><ruby>新<rt>xīn</rt></ruby><ruby>电<rt>diàn</rt></ruby><ruby>器<rt>qì</rt></ruby><ruby>后<rt>hòu</rt></ruby><ruby>应<rt>yīng</rt></ruby><ruby>该<rt>gāi</rt></ruby><ruby>先<rt>xiān</rt></ruby><ruby>看<rt>kàn</rt></ruby><ruby>说<rt>shuō</rt></ruby><ruby>明<rt>míng</rt></ruby><ruby>书<rt>shū</rt></ruby>。`
+            },
+            {
+                q: `26. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">我怕 / 找不到 / 太乱了 / 这里的路 / 师傅 / 。</span>`,
+                ans: ["这里的路太乱了，我怕师傅找不到。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>里<rt>lǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>路<rt>lù</rt></ruby><ruby>太<rt>tài</rt></ruby><ruby>乱<rt>luàn</rt></ruby><ruby>了<rt>le</rt></ruby>，<ruby>我<rt>wǒ</rt></ruby><ruby>怕<rt>pà</rt></ruby><ruby>师<rt>shī</rt></ruby><ruby>傅<rt>fu</rt></ruby><ruby>找<rt>zhǎo</rt></ruby><ruby>不<rt>bú</rt></ruby><ruby>到<rt>dào</rt></ruby>。`
+            }
+        ];
+
+        part2Rearrange.forEach(item => {
+            quizQuestions.push({
+                type: "written-rearrange",
+                question: item.q,
+                correctAnswer: item.ans,
+                rubyAnswer: item.rubyAns
+            });
+        });
+
+        // --- PART 3: 4 Translation Questions (Questions 27 to 30) ---
+        const part3Translation = [
+            {
+                q: `27. Dịch sang tiếng Trung câu sau:<br><b>"Chiếc áo khoác này kiểu dáng đẹp lắm, tôi muốn đổi một chiếc cỡ lớn."</b>`,
+                ans: ["这件大衣款式很好看，我想换一件大号的。", "这件大衣款式真好看，我想换一件大号的。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>件<rt>jiàn</rt></ruby><ruby>大<rt>dà</rt></ruby><ruby>衣<rt>yī</rt></ruby><ruby>款<rt>kuǎn</rt></ruby><ruby>式<rt>shì</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>好<rt>hǎo</rt></ruby><ruby>看<rt>kàn</rt></ruby>，<ruby>我<rt>wǒ</rt></ruby><ruby>想<rt>xiǎng</rt></ruby><ruby>换<rt>huàn</rt></ruby><ruby>一<rt>yí</rt></ruby><ruby>件<rt>jiàn</rt></ruby><ruby>大<rt>dà</rt></ruby><ruby>号<rt>hào</rt></ruby><ruby>的<rt>de</rt></ruby>。`
+            },
+            {
+                q: `28. Dịch sang tiếng Trung câu sau:<br><b>"Bạn cứ yên tâm, chúng tôi sẽ liên hệ với anh giao hàng để giao tới sớm nhất có thể."</b>`,
+                ans: ["您放心，我们会联系师傅尽快送到。", "你放心，我们会联系送货师傅尽快送到。"],
+                rubyAns: `<ruby>您<rt>nín</rt></ruby><ruby>放<rt>fàng</rt></ruby><ruby>心<rt>xīn</rt></ruby>，<ruby>我<rt>wǒ</rt></ruby><ruby>们<rt>men</rt></ruby><ruby>会<rt>huì</rt></ruby><ruby>联<rt>lián</rt></ruby><ruby>系<rt>xì</rt></ruby><ruby>师<rt>shī</rt></ruby><ruby>傅<rt>fu</rt></ruby><ruby>尽<rt>jǐn</rt></ruby><ruby>快<rt>kuài</rt></ruby><ruby>送<rt>sòng</rt></ruby><ruby>到<rt>dào</rt></ruby>。`
+            },
+            {
+                q: `29. Dịch sang tiếng Trung câu sau:<br><b>"Hôm nay công việc nhiều quá, tôi có thể không đi dạo phố cùng bạn được rồi."</b>`,
+                ans: ["今天工作太多了，我可能陪不了你逛街了。", "今天工作太多，我今天去不了逛街了。"],
+                rubyAns: `<ruby>今<rt>jīn</rt></ruby><ruby>天<rt>tiān</rt></ruby><ruby>工<rt>gōng</rt></ruby><ruby>作<rt>zuò</rt></ruby><ruby>太<rt>tài</rt></ruby><ruby>多<rt>duō</rt></ruby><ruby>了<rt>le</rt></ruby>，<ruby>我<rt>wǒ</rt></ruby><ruby>可<rt>kě</rt></ruby><ruby>能<rt>néng</rt></ruby><ruby>陪<rt>péi</rt></ruby><ruby>不<rt>bu</rt></ruby><ruby>了<rt>liǎo</rt></ruby><ruby>你<rt>nǐ</rt></ruby><ruby>逛<rt>guàng</rt></ruby><ruby>街<rt>jiē</rt></ruby><ruby>了<rt>le</rt></ruby>。`
+            },
+            {
+                q: `30. Dịch sang tiếng Trung câu sau:<br><b>"Chiếc lò vi sóng này dung tích 20 lít, mức tiêu thụ điện rất thấp lại còn rất hời."</b>`,
+                ans: ["这台微波炉容量二十升，能耗很低而且很划算。", "这台微波炉容量是二十升，能耗很低，非常划算。"],
+                rubyAns: `<ruby>这<rt>zhè</rt></ruby><ruby>台<rt>tái</rt></ruby><ruby>微<rt>wēi</rt></ruby><ruby>波<rt>bō</rt></ruby><ruby>炉<rt>lú</rt></ruby><ruby>容<rt>róng</rt></ruby><ruby>量<rt>liàng</rt></ruby><ruby>二<rt>èr</rt></ruby><ruby>十<rt>shí</rt></ruby><ruby>升<rt>shēng</rt></ruby>，<ruby>能<rt>néng</rt></ruby><ruby>耗<rt>hào</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>低<rt>dī</rt></ruby><ruby>而<rt>ér</rt></ruby><ruby>且<rt>qiě</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>划<rt>huá</rt></ruby><ruby>算<rt>suàn</rt></ruby>。`
             }
         ];
 
