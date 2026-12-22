@@ -355,20 +355,20 @@ const LESSON_GRAMMAR = {
                 id: "resultative-complement",
                 title: "1. 结果补语 (Bổ ngữ chỉ kết quả)",
                 subtitle: "Diễn tả kết quả của hành động: 找到, 看见/到/懂, 听见/到/懂, 洗干净, 学会, 吃完/饱, 喝完/饱",
-                formula: "Khẳng định: Chủ ngữ + V + Bổ ngữ kết quả + (了) + (Tân ngữ)   |   Phủ định: 没(有) + V + Bổ ngữ kết quả",
-                note: "Bổ ngữ kết quả đặt ngay sau động từ để nói rõ hành động đạt được kết quả gì: 找 + 到 (tìm thấy), 看/听 + 见/到/懂 (nhìn/nghe thấy/hiểu), 洗 + 干净 (giặt/rửa sạch), 学 + 会 (học được/biết làm), 吃/喝 + 完/饱 (ăn/uống xong/no). Dạng phủ định dùng 没(有) và không dùng 了 cuối câu.",
+                formula: "<br>• Khẳng định: Chủ ngữ + V + Bổ ngữ kết quả + (了) + (Tân ngữ)<br>• Phủ định: Chủ ngữ + 没(有) + V + Bổ ngữ kết quả + (Tân ngữ)<br>• Nghi vấn: Chủ ngữ + V + Bổ ngữ kết quả + (Tân ngữ) + 了 + 吗？ / ... + 了没有？",
+                note: "Bổ ngữ kết quả đặt ngay sau động từ để nói rõ kết quả hành động: 找 + 到 (tìm thấy), 看/听 + 见/到/懂 (nhìn/nghe thấy/hiểu), 洗 + 干净 (giặt/rửa sạch), 学 + 会 (học được), 吃/喝 + 完/饱 (ăn/uống xong/no). Phủ định dùng 没(有) và bỏ 了 cuối câu; nghi vấn thêm 了吗？ hoặc 了没有？.",
                 exercises: [
                     {
-                        chunks: ["我", "终于", "找到", "我的", "家门", "钥匙了。"],
-                        answers: ["我终于找到我的家门钥匙了。"],
-                        pinyin: "Wǒ zhōngyú zhǎodào wǒ de jiāmén yàoshi le.",
-                        vi: "Cuối cùng tôi cũng tìm thấy chìa khóa nhà mình rồi."
+                        chunks: ["我", "在房间里", "找到", "我的", "家门", "钥匙了。"],
+                        answers: ["我在房间里找到我的家门钥匙了。"],
+                        pinyin: "Wǒ zài fángjiān lǐ zhǎodào wǒ de jiāmén yàoshi le.",
+                        vi: "Tôi đã tìm thấy chìa khóa nhà mình ở trong phòng rồi."
                     },
                     {
-                        chunks: ["我", "刚才", "在", "公园", "看见", "他了。"],
-                        answers: ["我刚才在公园看见他了。"],
-                        pinyin: "Wǒ gāngcái zài gōngyuán kànjiàn tā le.",
-                        vi: "Lúc nãy tôi nhìn thấy anh ấy ở công viên rồi."
+                        chunks: ["今天", "上午", "你在", "公园里", "看见", "他了吗？"],
+                        answers: ["今天上午你在公园里看见他了吗？"],
+                        pinyin: "Jīntiān shàngwǔ nǐ zài gōngyuán lǐ kànjiàn tā le ma?",
+                        vi: "Sáng nay bạn có nhìn thấy anh ấy ở trong công viên không?"
                     },
                     {
                         chunks: ["我", "在楼上", "看到", "很多", "漂亮的", "花儿。"],
@@ -383,22 +383,22 @@ const LESSON_GRAMMAR = {
                         vi: "Quyển sách tiếng Trung này khó quá, tôi đọc không hiểu."
                     },
                     {
-                        chunks: ["刚才", "外边", "打雷，", "你", "听见", "了吗？"],
-                        answers: ["刚才外边打雷，你听见了吗？"],
-                        pinyin: "Gāngcái wàibian dǎléi, nǐ tīngjiàn le ma?",
-                        vi: "Lúc nãy bên ngoài có tiếng sấm, bạn có nghe thấy không?"
+                        chunks: ["昨天", "晚上", "外边", "打雷，", "你听见", "了没有？"],
+                        answers: ["昨天晚上外边打雷，你听见了没有？"],
+                        pinyin: "Zuótiān wǎnshang wàibian dǎléi, nǐ tīngjiàn le méiyǒu?",
+                        vi: "Tối hôm qua bên ngoài có tiếng sấm, bạn có nghe thấy không?"
                     },
                     {
-                        chunks: ["我听到", "刚才", "老师", "讲的话，", "可是", "没听懂。"],
-                        answers: ["我听到刚才老师讲的话，可是没听懂。"],
-                        pinyin: "Wǒ tīngdào gāngcái lǎoshī jiǎng de huà, kěshì méi tīngdǒng.",
-                        vi: "Tôi có nghe thấy lời cô giáo vừa giảng, nhưng nghe không hiểu."
+                        chunks: ["我", "听到", "李老师", "讲的话，", "可是", "没听懂。"],
+                        answers: ["我听到李老师讲的话，可是没听懂。"],
+                        pinyin: "Wǒ tīngdào Lǐ lǎoshī jiǎng de huà, kěshì méi tīngdǒng.",
+                        vi: "Tôi có nghe thấy lời thầy Lý giảng, nhưng nghe không hiểu."
                     },
                     {
-                        chunks: ["阿姨", "已经", "把", "这些衣服", "洗干净", "了。"],
-                        answers: ["阿姨已经把这些衣服洗干净了。"],
-                        pinyin: "Āyí yǐjīng bǎ zhèxiē yīfu xǐ gānjìng le.",
-                        vi: "Dì ấy đã giặt sạch đống quần áo này rồi."
+                        chunks: ["妹妹", "的手", "还没", "洗干净，", "不能", "吃饭。"],
+                        answers: ["妹妹的手还没洗干净，不能吃饭。"],
+                        pinyin: "Mèimei de shǒu hái méi xǐ gānjìng, bù néng chīfàn.",
+                        vi: "Tay của em gái vẫn chưa rửa sạch, không thể ăn cơm."
                     },
                     {
                         chunks: ["我", "已经", "学会", "用筷子", "吃", "米饭了。"],
@@ -407,10 +407,10 @@ const LESSON_GRAMMAR = {
                         vi: "Tôi đã học được cách dùng đũa ăn cơm rồi."
                     },
                     {
-                        chunks: ["我", "吃饱了，", "桌子上的", "菜", "已经", "吃完了。"],
-                        answers: ["我吃饱了，桌子上的菜已经吃完了。"],
-                        pinyin: "Wǒ chībǎo le, zhuōzi shang de cài yǐjīng chīwán le.",
-                        vi: "Tôi ăn no rồi, thức ăn trên bàn cũng đã ăn hết rồi."
+                        chunks: ["你", "吃完", "面条", "以后，", "现在", "吃饱了吗？"],
+                        answers: ["你吃完面条以后，现在吃饱了吗？"],
+                        pinyin: "Nǐ chīwán miàntiáo yǐhòu, xiànzài chībǎo le ma?",
+                        vi: "Sau khi ăn xong mì rồi, bây giờ bạn đã ăn no chưa?"
                     },
                     {
                         chunks: ["妹妹", "喝完", "牛奶", "以后", "就已经", "喝饱了。"],
@@ -446,10 +446,10 @@ const LESSON_GRAMMAR = {
                         vi: "Vì hôm nay tắc đường nên tôi đi học lại bị muộn nữa rồi."
                     },
                     {
-                        chunks: ["刚才", "没听懂，", "请", "老师", "再说", "一遍吧。"],
-                        answers: ["刚才没听懂，请老师再说一遍吧。"],
-                        pinyin: "Gāngcái méi tīngdǒng, qǐng lǎoshī zài shuō yí biàn ba.",
-                        vi: "Vừa nãy chưa nghe hiểu, xin thầy nói lại một lần nữa ạ."
+                        chunks: ["我", "还没", "听懂，", "请", "老师", "再说一遍吧。"],
+                        answers: ["我还没听懂，请老师再说一遍吧。"],
+                        pinyin: "Wǒ hái méi tīngdǒng, qǐng lǎoshī zài shuō yí biàn ba.",
+                        vi: "Tôi vẫn chưa nghe hiểu, xin thầy nói lại một lần nữa ạ."
                     },
                     {
                         chunks: ["这个", "蛋糕", "真好吃，", "我", "想", "再吃一块。"],
@@ -492,9 +492,9 @@ const LESSON_GRAMMAR = {
             {
                 id: "zhengzai-ne",
                 title: "3. 正在......呢",
-                subtitle: "Thể tiếp diễn — hành động đang diễn ra",
-                formula: "S + 正在 / 在 + V + (O) + 呢",
-                note: "“正在......呢” nhấn mạnh hành động đang diễn ra ở thời điểm nói (hoặc thời điểm được nhắc đến). Có thể dùng kết hợp “正在...呢”, “在...呢” hoặc “正...呢”.",
+                subtitle: "Thể tiếp diễn — hành động đang diễn ra (Khẳng định, Phủ định, Nghi vấn)",
+                formula: "<br>• Khẳng định: Chủ ngữ + 正在 / 在 / 正 + V + (O) + 呢<br>• Phủ định: Chủ ngữ + 没(在) + V + (O)  （không dùng 正在, không dùng 呢）<br>• Nghi vấn: Chủ ngữ + (正)在 + V + (O) + 吗？ / ... + (正)在 + 做什么/干什么 + 呢？",
+                note: "“正在......呢” nhấn mạnh hành động đang diễn ra tại thời điểm nói. Dạng phủ định dùng 没(在) + V + (O) (lưu ý KHÔNG dùng 不, 正在 hay 呢). Dạng nghi vấn có thể thêm 吗？ vào cuối câu hoặc kết hợp đại từ nghi vấn (做什么呢？).",
                 exercises: [
                     {
                         chunks: ["妈妈", "正在", "厨房", "里", "准备", "晚饭呢。"],
@@ -509,10 +509,10 @@ const LESSON_GRAMMAR = {
                         vi: "Tôi đang dùng điện thoại nhắn WeChat cho bạn."
                     },
                     {
-                        chunks: ["妹妹", "正在", "房间里", "做作业", "和", "听音乐呢。"],
-                        answers: ["妹妹正在房间里做作业和听音乐呢。"],
-                        pinyin: "Mèimei zhèngzài fángjiān lǐ zuò zuòyè hé tīng yīnyuè ne.",
-                        vi: "Em gái đang làm bài tập và nghe nhạc trong phòng."
+                        chunks: ["妹妹", "和弟弟", "正在", "房间里", "做什么", "呢？"],
+                        answers: ["妹妹和弟弟正在房间里做什么呢？"],
+                        pinyin: "Mèimei hé dìdi zhèngzài fángjiān lǐ zuò shénme ne?",
+                        vi: "Em gái và em trai đang làm gì ở trong phòng thế?"
                     },
                     {
                         chunks: ["李老师", "正在", "教室里", "给", "同学们", "上课呢。"],
@@ -521,16 +521,16 @@ const LESSON_GRAMMAR = {
                         vi: "Thầy Lý đang giảng bài cho các bạn học sinh trong lớp học."
                     },
                     {
-                        chunks: ["姐姐", "正在", "用洗衣机", "洗", "深色的", "衣服呢。"],
-                        answers: ["姐姐正在用洗衣机洗深色的衣服呢。"],
-                        pinyin: "Jiějie zhèngzài yòng xǐyījī xǐ shēnsè de yīfu ne.",
-                        vi: "Chị gái đang dùng máy giặt để giặt quần áo tối màu."
+                        chunks: ["姐姐", "没在", "洗衣服，", "她在", "客厅", "喝茶呢。"],
+                        answers: ["姐姐没在洗衣服，她在客厅喝茶呢。"],
+                        pinyin: "Jiějie méi zài xǐ yīfu, tā zài kètīng hēchá ne.",
+                        vi: "Chị gái không đang giặt quần áo, chị ấy đang uống trà ở phòng khách."
                     },
                     {
-                        chunks: ["爷爷", "和奶奶", "正在", "客厅里", "看", "电视呢。"],
-                        answers: ["爷爷和奶奶正在客厅里看电视呢。"],
-                        pinyin: "Yéye hé nǎinai zhèngzài kètīng lǐ kàn diànshì ne.",
-                        vi: "Ông và bà đang xem tivi ở trong phòng khách."
+                        chunks: ["爷爷", "和奶奶", "正在", "客厅里", "看电视", "吗？"],
+                        answers: ["爷爷和奶奶正在客厅里看电视吗？"],
+                        pinyin: "Yéye hé nǎinai zhèngzài kètīng lǐ kàn diànshì ma?",
+                        vi: "Ông và bà đang xem tivi ở trong phòng khách phải không?"
                     },
                     {
                         chunks: ["外边", "正在", "刮大风", "下大雨", "呢，", "别出去了。"],
@@ -539,22 +539,22 @@ const LESSON_GRAMMAR = {
                         vi: "Bên ngoài đang nổi gió to mưa lớn đấy, đừng ra ngoài nữa."
                     },
                     {
-                        chunks: ["哥哥", "正在", "公司", "办公室", "里", "加班呢。"],
-                        answers: ["哥哥正在公司办公室里加班呢。"],
-                        pinyin: "Gēge zhèngzài gōngsī bàngōngshì lǐ jiābān ne.",
-                        vi: "Anh trai đang tăng ca ở trong văn phòng công ty."
+                        chunks: ["哥哥", "今天", "没在", "公司", "办公室里", "加班。"],
+                        answers: ["哥哥今天没在公司办公室里加班。"],
+                        pinyin: "Gēge jīntiān méi zài gōngsī bàngōngshì lǐ jiābān.",
+                        vi: "Hôm nay anh trai không tăng ca ở văn phòng công ty."
                     },
                     {
-                        chunks: ["客人们", "正在", "客厅", "里", "喝茶", "聊天呢。"],
-                        answers: ["客人们正在客厅里喝茶聊天呢。"],
-                        pinyin: "Kèrenmen zhèngzài kètīng lǐ hēchá liáotiān ne.",
-                        vi: "Các vị khách đang uống trà trò chuyện trong phòng khách."
+                        chunks: ["王老师", "现在", "正在", "办公室", "里", "工作吗？"],
+                        answers: ["王老师现在正在办公室里工作吗？"],
+                        pinyin: "Wáng lǎoshī xiànzài zhèngzài bàngōngshì lǐ gōngzuò ma?",
+                        vi: "Bây giờ thầy Vương đang làm việc ở trong văn phòng phải không?"
                     },
                     {
-                        chunks: ["我们", "正在", "新家", "打扫房间", "准备", "晚会呢。"],
-                        answers: ["我们正在新家打扫房间准备晚会呢。"],
-                        pinyin: "Wǒmen zhèngzài xīnjiā dǎsǎo fángjiān zhǔnbèi wǎnhuì ne.",
-                        vi: "Chúng tôi đang dọn dẹp phòng ở nhà mới để chuẩn bị tiệc tối."
+                        chunks: ["他们", "今天", "没在", "图书馆", "学习，", "都回家了。"],
+                        answers: ["他们今天没在图书馆学习，都回家了。"],
+                        pinyin: "Tāmen jīntiān méi zài túshūguǎn xuéxí, dōu huíjiā le.",
+                        vi: "Hôm nay họ không đang học ở thư viện, đều về nhà cả rồi."
                     }
                 ]
             }
