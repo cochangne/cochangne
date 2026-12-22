@@ -3886,24 +3886,24 @@ function generateQuizQuestions() {
             { question: `1. Từ <span class="chinese-char">头发</span> có nghĩa là gì?`, ans: "Tóc", opts: ["Tóc", "Làn da", "Vóc dáng", "Tính cách"] },
             { question: `2. Từ <span class="chinese-char">皮肤</span> có phiên âm là gì?`, ans: "pífū", opts: ["pífū", "tóufa", "shēncái", "xìnggé"] },
             { question: `3. Từ <span class="chinese-char">苗条</span> có nghĩa là gì?`, ans: "Thon thả, mảnh mai", opts: ["Thon thả, mảnh mai", "Trắng mịn", "Cố chấp", "Hòa đồng"] },
-            { question: `4. Từ <span class="chinese-char">白嫩</span> có nghĩa là gì?`, ans: "Trắng mịn, trắng nõn nà", opts: ["Trắng mịn, trắng nõn nà", "Thon thả", "Lãng mạn", "Bất cẩn"] },
-            { question: `5. Từ <span class="chinese-char">性格</span> có phiên âm là gì?`, ans: "xìnggé", opts: ["xìnggé", "gèzi", "biànhuà", "xīzhuāng"] },
-            { question: `6. Từ <span class="chinese-char">固执</span> trái nghĩa với từ nào sau đây?`, ans: "随和", opts: ["随和", "浪漫", "苗条", "白嫩"] },
-            { question: `7. Từ <span class="chinese-char">浪漫</span> có nghĩa là gì?`, ans: "Lãng mạn", opts: ["Lãng mạn", "Hướng nội", "Cẩu thả", "Cố chấp"] },
-            { question: `8. Cụm từ <span class="chinese-char">开玩笑</span> có nghĩa là gì?`, ans: "Nói đùa, đùa giỡn", opts: ["Nói đùa, đùa giỡn", "Chúc mừng", "Đi du học", "Đeo kính"] },
-            { question: `9. Từ <span class="chinese-char">巧克力</span> là món gì?`, ans: "Sô-cô-la", opts: ["Sô-cô-la", "Trà sữa", "Cà phê", "Bánh kem"] },
-            { question: `10. Từ <span class="chinese-char">怪不得</span> có phiên âm là gì?`, ans: "guàibude", opts: ["guàibude", "hǎojiǔ bújiàn", "shénmeyàng", "kāi wánxiào"] },
-            { question: `11. Từ <span class="chinese-char">细心</span> trái nghĩa với từ nào sau đây?`, ans: "粗心", opts: ["粗心", "内向", "外向", "随和"] },
-            { question: `12. Từ <span class="chinese-char">内向</span> có nghĩa là gì?`, ans: "Hướng nội", opts: ["Hướng nội", "Hướng ngoại", "Cẩn thận", "Lãng mạn"] },
-            { question: `13. Từ <span class="chinese-char">领带</span> có nghĩa là gì?`, ans: "Cà vạt", opts: ["Cà vạt", "Khăn quàng cổ", "Dây chuyền", "Găng tay"] },
-            { question: `14. Để nói "đeo nhẫn, đội mũ, đeo kính" dùng động từ nào?`, ans: "戴", opts: ["戴", "穿", "送", "变"] },
-            { question: `15. Từ <span class="chinese-char">项链</span> có phiên âm là gì?`, ans: "xiàngliàn", opts: ["xiàngliàn", "jièzhi", "yǎnjìng", "wéijīn"] },
-            { question: `16. Từ <span class="chinese-char">手套</span> có nghĩa là gì?`, ans: "Găng tay, bao tay", opts: ["Găng tay, bao tay", "Tất, vớ", "Mũ nón", "Khăn quàng cổ"] }
+            { question: `4. Từ <span class="chinese-char">性格</span> có phiên âm là gì?`, ans: "xìnggé", opts: ["xìnggé", "gèzi", "biànhuà", "xīzhuāng"] },
+            { question: `5. Từ <span class="chinese-char">固执</span> trái nghĩa với từ nào sau đây?`, ans: "随和", opts: ["随和", "浪漫", "苗条", "白嫩"] },
+            { question: `6. Từ <span class="chinese-char">浪漫</span> có nghĩa là gì?`, ans: "Lãng mạn", opts: ["Lãng mạn", "Hướng nội", "Cẩu thả", "Cố chấp"] },
+            { question: `7. Cụm từ <span class="chinese-char">开玩笑</span> có nghĩa là gì?`, ans: "Nói đùa, đùa giỡn", opts: ["Nói đùa, đùa giỡn", "Chúc mừng", "Đi du học", "Đeo kính"] },
+            { question: `8. Từ <span class="chinese-char">怪不得</span> có phiên âm là gì?`, ans: "guàibude", opts: ["guàibude", "hǎojiǔ bújiàn", "shénmeyàng", "kāi wánxiào"] },
+            { question: `9. Từ <span class="chinese-char">细心</span> trái nghĩa với từ nào sau đây?`, ans: "粗心", opts: ["粗心", "内向", "外向", "随和"] },
+            { question: `10. Từ <span class="chinese-char">领带</span> có nghĩa là gì?`, ans: "Cà vạt", opts: ["Cà vạt", "Khăn quàng cổ", "Dây chuyền", "Găng tay"] },
+            { question: `11. Để nói "đeo nhẫn, đội mũ, đeo kính" dùng động từ nào?`, ans: "戴", opts: ["戴", "穿", "送", "变"] },
+            { type: "mc-fill-blank", question: `12. Điền lượng từ thích hợp vào chỗ trống:<br><span class="chinese-char">姐姐脖子上的那 ____ 项链真好看！</span>`, ans: "条", opts: ["件", "条", "双", "本"] },
+            { type: "mc-fill-blank", question: `13. Điền lượng từ thích hợp vào chỗ trống:<br><span class="chinese-char">天冷了，晚上穿一 ____ 厚袜子会更暖和。</span>`, ans: "双", opts: ["双", "条", "张", "本"] },
+            { type: "mc-fill-blank", question: `14. Điền từ thích hợp vào chỗ trống (Ngữ pháp):<br><span class="chinese-char">好久不见，你比以前 ____ 漂亮了！</span>`, ans: "更", opts: ["很", "最", "更", "太"] },
+            { type: "mc-fill-blank", question: `15. Điền bổ ngữ xu hướng thích hợp vào chỗ trống (Ngữ pháp):<br><span class="chinese-char">我们在楼上等你呢，快 ____ 吧！</span>`, ans: "上来", opts: ["上去", "下来", "出来", "上来"] },
+            { type: "mc-fill-blank", question: `16. Điền từ thích hợp vào chỗ trống (Ngữ pháp):<br>A: <span class="chinese-char">她妈妈特别漂亮。</span><br>B: <span class="chinese-char">____ 她也长得这么漂亮！</span>`, ans: "怪不得", opts: ["因为", "怪不得", "虽然", "但是"] }
         ];
 
         part1MC.forEach(item => {
             quizQuestions.push({
-                type: "mc-meaning",
+                type: item.type || "mc-meaning",
                 question: item.question,
                 correctAnswer: item.ans,
                 options: item.opts
@@ -3938,9 +3938,9 @@ function generateQuizQuestions() {
                 rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>男<rt>nán</rt></ruby><ruby>朋<rt>péng</rt></ruby><ruby>友<rt>you</rt></ruby><ruby>送<rt>sòng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>一<rt>yì</rt></ruby><ruby>盒<rt>hé</rt></ruby><ruby>巧<rt>qiǎo</rt></ruby><ruby>克<rt>kè</rt></ruby><ruby>力<rt>lì</rt></ruby>。`
             },
             {
-                q: `22. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">戴 / 妈妈 / 一条 / 项链 / 着 / 。</span>`,
-                ans: ["妈妈戴着一条项链。"],
-                rubyAns: `<ruby>妈<rt>mā</rt></ruby><ruby>妈<rt>ma</rt></ruby><ruby>戴<rt>dài</rt></ruby><ruby>着<rt>zhe</rt></ruby><ruby>一<rt>yì</rt></ruby><ruby>条<rt>tiáo</rt></ruby><ruby>项<rt>xiàng</rt></ruby><ruby>链<rt>liàn</rt></ruby>。`
+                q: `22. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">戴 / 妈妈 / 一条 / 项链 / 。</span>`,
+                ans: ["妈妈戴一条项链。"],
+                rubyAns: `<ruby>妈<rt>mā</rt></ruby><ruby>妈<rt>ma</rt></ruby><ruby>戴<rt>dài</rt></ruby><ruby>一<rt>yì</rt></ruby><ruby>条<rt>tiáo</rt></ruby><ruby>项<rt>xiàng</rt></ruby><ruby>链<rt>liàn</rt></ruby>。`
             },
             {
                 q: `23. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">平时 / 运动服 / 喜欢 / 穿 / 我 / 。</span>`,

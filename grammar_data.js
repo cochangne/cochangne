@@ -284,7 +284,7 @@ const LESSON_GRAMMAR = {
                 id: "directional-complement",
                 title: "2. 上、下、进、回、出 + 来/去",
                 subtitle: "Bổ ngữ xu hướng đơn giản (V + 来/去) chỉ hướng tiến lại gần (来) hoặc ra xa (去)",
-                formula: "Động từ (上 / 下 / 进 / 回 / 出 / 拿...) + 来 / 去   (không chèn tân ngữ ở giữa)",
+                formula: "Động từ (上 / 下 / 进 / 回 / 出 / 拿...) + 来 / 去",
                 note: "来 (lái) biểu thị hành động hướng về phía người nói; 去 (qù) biểu thị hành động hướng ra xa người nói. Kết hợp trực tiếp thành bổ ngữ xu hướng đơn giản: 上来, 上去, 下来, 下去, 进来, 进去, 回来, 回去, 出来, 出去, 拿来, 拿去...",
                 exercises: [
                     {
@@ -417,6 +417,144 @@ const LESSON_GRAMMAR = {
                         answers: ["妹妹喝完牛奶以后就已经喝饱了。"],
                         pinyin: "Mèimei hēwán niúnǎi yǐhòu jiù yǐjīng hēbǎo le.",
                         vi: "Em gái sau khi uống hết sữa thì cũng đã uống no rồi."
+                    }
+                ]
+            },
+            {
+                id: "you-zai",
+                title: "2. 又 / 再 (Phân biệt 又 và 再)",
+                subtitle: "Phó từ biểu thị động tác lặp lại (đã xảy ra vs sẽ xảy ra)",
+                formula: "S + 又 + V + (了) （Đã lặp lại） | S + 再 + V （Sẽ lặp lại trong tương lai）",
+                note: "“又” dùng cho hành động hoặc trạng thái lặp lại ĐÃ xảy ra trong quá khứ hoặc hiện tại; “再” dùng cho hành động lặp lại CHƯA xảy ra (kế hoạch, dự định, lời khuyên, đề nghị trong tương lai).",
+                exercises: [
+                    {
+                        chunks: ["昨天", "他", "来过，", "今天", "他又", "来了。"],
+                        answers: ["昨天他来过，今天他又来了。"],
+                        pinyin: "Zuótiān tā láiguo, jīntiān tā yòu lái le.",
+                        vi: "Hôm qua anh ấy đến rồi, hôm nay anh ấy lại đến nữa."
+                    },
+                    {
+                        chunks: ["哥哥", "昨天", "又", "忘记", "带家门", "钥匙了。"],
+                        answers: ["哥哥昨天又忘记带家门钥匙了。"],
+                        pinyin: "Gēge zuótiān yòu wàngjì dài jiāmén yàoshi le.",
+                        vi: "Hôm qua anh trai lại quên mang chìa khóa cửa nhà nữa rồi."
+                    },
+                    {
+                        chunks: ["因为", "今天", "堵车，", "我", "上课", "又迟到了。"],
+                        answers: ["因为今天堵车，我上课又迟到了。"],
+                        pinyin: "Yīnwèi jīntiān dǔchē, wǒ shàngkè yòu chídào le.",
+                        vi: "Vì hôm nay tắc đường nên tôi đi học lại bị muộn nữa rồi."
+                    },
+                    {
+                        chunks: ["刚才", "没听懂，", "请", "老师", "再说", "一遍吧。"],
+                        answers: ["刚才没听懂，请老师再说一遍吧。"],
+                        pinyin: "Gāngcái méi tīngdǒng, qǐng lǎoshī zài shuō yí biàn ba.",
+                        vi: "Vừa nãy chưa nghe hiểu, xin thầy nói lại một lần nữa ạ."
+                    },
+                    {
+                        chunks: ["这个", "蛋糕", "真好吃，", "我", "想", "再吃一块。"],
+                        answers: ["这个蛋糕真好吃，我想再吃一块。"],
+                        pinyin: "Zhège dàngāo zhēn hǎochī, wǒ xiǎng zài chī yí kuài.",
+                        vi: "Cái bánh kem này ngon thật, tôi muốn ăn thêm một miếng nữa."
+                    },
+                    {
+                        chunks: ["我", "今天", "又", "在图书馆", "看见", "李老师了。"],
+                        answers: ["我今天又在图书馆看见李老师了。"],
+                        pinyin: "Wǒ jīntiān yòu zài túshūguǎn kànjiàn Lǐ lǎoshī le.",
+                        vi: "Hôm nay tôi lại nhìn thấy thầy Lý ở thư viện nữa rồi."
+                    },
+                    {
+                        chunks: ["今天", "太晚了，", "我们", "明天", "再", "约会吧。"],
+                        answers: ["今天太晚了，我们明天再约会吧。"],
+                        pinyin: "Jīntiān tài wǎn le, wǒmen míngtiān zài yuēhuì ba.",
+                        vi: "Hôm nay muộn quá rồi, ngày mai chúng ta hẹn hò lại nhé."
+                    },
+                    {
+                        chunks: ["等", "天气晴了，", "我们", "再去", "公园", "散步吧。"],
+                        answers: ["等天气晴了，我们再去公园散步吧。"],
+                        pinyin: "Děng tiānqì qíng le, wǒmen zài qù gōngyuán sànbù ba.",
+                        vi: "Đợi trời nắng lên rồi chúng ta hẵng đi công viên tản bộ nhé."
+                    },
+                    {
+                        chunks: ["那部", "电影", "很有意思，", "我", "还想", "再看一次。"],
+                        answers: ["那部电影很有意思，我还想再看一次。"],
+                        pinyin: "Nà bù diànyǐng hěn yǒu yìsi, wǒ hái xiǎng zài kàn yí cì.",
+                        vi: "Bộ phim đó rất hay, tôi vẫn muốn xem lại một lần nữa."
+                    },
+                    {
+                        chunks: ["明天", "有空儿的话，", "请你", "再来", "我家", "玩吧。"],
+                        answers: ["明天有空儿的话，请你再来我家玩吧。"],
+                        pinyin: "Míngtiān yǒu kòngr de huà, qǐng nǐ zài lái wǒ jiā wán ba.",
+                        vi: "Ngày mai nếu rảnh thì mời bạn lại đến nhà mình chơi nhé."
+                    }
+                ]
+            },
+            {
+                id: "zhengzai-ne",
+                title: "3. 正在......呢",
+                subtitle: "Thể tiếp diễn — hành động đang diễn ra",
+                formula: "S + 正在 / 在 + V + (O) + 呢",
+                note: "“正在......呢” nhấn mạnh hành động đang diễn ra ở thời điểm nói (hoặc thời điểm được nhắc đến). Có thể dùng kết hợp “正在...呢”, “在...呢” hoặc “正...呢”.",
+                exercises: [
+                    {
+                        chunks: ["妈妈", "正在", "厨房", "里", "准备", "晚饭呢。"],
+                        answers: ["妈妈正在厨房里准备晚饭呢。"],
+                        pinyin: "Māma zhèngzài chúfáng lǐ zhǔnbèi wǎnfàn ne.",
+                        vi: "Mẹ đang chuẩn bị bữa tối ở trong bếp."
+                    },
+                    {
+                        chunks: ["我", "正在", "用手机", "给朋友", "发", "微信呢。"],
+                        answers: ["我正在用手机给朋友发微信呢。"],
+                        pinyin: "Wǒ zhèngzài yòng shǒujī gěi péngyou fā Wēixìn ne.",
+                        vi: "Tôi đang dùng điện thoại nhắn WeChat cho bạn."
+                    },
+                    {
+                        chunks: ["妹妹", "正在", "房间里", "做作业", "和", "听音乐呢。"],
+                        answers: ["妹妹正在房间里做作业和听音乐呢。"],
+                        pinyin: "Mèimei zhèngzài fángjiān lǐ zuò zuòyè hé tīng yīnyuè ne.",
+                        vi: "Em gái đang làm bài tập và nghe nhạc trong phòng."
+                    },
+                    {
+                        chunks: ["李老师", "正在", "教室里", "给", "同学们", "上课呢。"],
+                        answers: ["李老师正在教室里给同学们上课呢。"],
+                        pinyin: "Lǐ lǎoshī zhèngzài jiàoshì lǐ gěi tóngxuémen shàngkè ne.",
+                        vi: "Thầy Lý đang giảng bài cho các bạn học sinh trong lớp học."
+                    },
+                    {
+                        chunks: ["姐姐", "正在", "用洗衣机", "洗", "深色的", "衣服呢。"],
+                        answers: ["姐姐正在用洗衣机洗深色的衣服呢。"],
+                        pinyin: "Jiějie zhèngzài yòng xǐyījī xǐ shēnsè de yīfu ne.",
+                        vi: "Chị gái đang dùng máy giặt để giặt quần áo tối màu."
+                    },
+                    {
+                        chunks: ["爷爷", "和奶奶", "正在", "客厅里", "看", "电视呢。"],
+                        answers: ["爷爷和奶奶正在客厅里看电视呢。"],
+                        pinyin: "Yéye hé nǎinai zhèngzài kètīng lǐ kàn diànshì ne.",
+                        vi: "Ông và bà đang xem tivi ở trong phòng khách."
+                    },
+                    {
+                        chunks: ["外边", "正在", "刮大风", "下大雨", "呢，", "别出去了。"],
+                        answers: ["外边正在刮大风下大雨呢，别出去了。"],
+                        pinyin: "Wàibian zhèngzài guā dàfēng xià dàyǔ ne, bié chūqù le.",
+                        vi: "Bên ngoài đang nổi gió to mưa lớn đấy, đừng ra ngoài nữa."
+                    },
+                    {
+                        chunks: ["哥哥", "正在", "公司", "办公室", "里", "加班呢。"],
+                        answers: ["哥哥正在公司办公室里加班呢。"],
+                        pinyin: "Gēge zhèngzài gōngsī bàngōngshì lǐ jiābān ne.",
+                        vi: "Anh trai đang tăng ca ở trong văn phòng công ty."
+                    },
+                    {
+                        chunks: ["客人们", "正在", "客厅", "里", "喝茶", "聊天呢。"],
+                        answers: ["客人们正在客厅里喝茶聊天呢。"],
+                        pinyin: "Kèrenmen zhèngzài kètīng lǐ hēchá liáotiān ne.",
+                        vi: "Các vị khách đang uống trà trò chuyện trong phòng khách."
+                    },
+                    {
+                        chunks: ["我们", "正在", "新家", "打扫房间", "准备", "晚会呢。"],
+                        answers: ["我们正在新家打扫房间准备晚会呢。"],
+                        pinyin: "Wǒmen zhèngzài xīnjiā dǎsǎo fángjiān zhǔnbèi wǎnhuì ne.",
+                        vi: "Chúng tôi đang dọn dẹp phòng ở nhà mới để chuẩn bị tiệc tối."
                     }
                 ]
             }
