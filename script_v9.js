@@ -4235,7 +4235,15 @@ function generateQuizQuestions() {
             },
             {
                 q: `29. Dịch sang tiếng Trung câu sau:<br><b>"Ngày thường tôi mặc đồ thể thao, hôm nay đi phỏng vấn nên mặc vest và thắt cà vạt."</b>`,
-                ans: ["平时我穿运动服，今天面试所以穿西装打领带。", "我平时穿运动服，今天去面试所以穿西装、打领带。"],
+                ans: [
+                    "平时我穿运动服，今天面试所以穿西装打领带。",
+                    "我平时穿运动服，今天面试所以穿西装打领带。",
+                    "平时我穿运动服，今天去面试所以穿西装打领带。",
+                    "我平时穿运动服，今天去面试所以穿西装、打领带。",
+                    "平时我穿运动服，今天去面试所以穿西装、打领带。",
+                    "平时我穿运动服，我今天面试所以穿西装打领带。",
+                    "我平时穿运动服，我今天面试所以穿西装打领带。"
+                ],
                 rubyAns: `<ruby>平<rt>píng</rt></ruby><ruby>时<rt>shí</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>穿<rt>chuān</rt></ruby><ruby>运<rt>yùn</rt></ruby><ruby>动<rt>dòng</rt></ruby><ruby>服<rt>fú</rt></ruby>，<ruby>今<rt>jīn</rt></ruby><ruby>天<rt>tiān</rt></ruby><ruby>面<rt>miàn</rt></ruby><ruby>试<rt>shì</rt></ruby><ruby>所<rt>suǒ</rt></ruby><ruby>以<rt>yǐ</rt></ruby><ruby>穿<rt>chuān</rt></ruby><ruby>西<rt>xī</rt></ruby><ruby>装<rt>zhuāng</rt></ruby><ruby>打<rt>dǎ</rt></ruby><ruby>领<rt>lǐng</rt></ruby><ruby>带<rt>dài</rt></ruby>。`
             },
             {

@@ -226,7 +226,7 @@ const LESSON_GRAMMAR = {
                     },
                     {
                         chunks: ["换了", "工作", "以后", "我", "更", "轻松了。"],
-                        answers: ["换了工作以后我更轻松了。"],
+                        answers: ["换了工作以后我更轻松了。", "我换了工作以后更轻松了。"],
                         pinyin: "Huàn le gōngzuò yǐhòu wǒ gèng qīngsōng le.",
                         vi: "Sau khi đổi việc tôi cảm thấy nhẹ nhàng hơn rồi."
                     },
@@ -244,7 +244,7 @@ const LESSON_GRAMMAR = {
                     },
                     {
                         chunks: ["姐姐", "结婚", "以后", "比", "以前", "更幸福了。"],
-                        answers: ["姐姐结婚以后比以前更幸福了。"],
+                        answers: ["姐姐结婚以后比以前更幸福了。", "结婚以后姐姐比以前更幸福了。"],
                         pinyin: "Jiějie jiéhūn yǐhòu bǐ yǐqián gèng xìngfú le.",
                         vi: "Chị gái sau khi kết hôn còn hạnh phúc hơn trước đây."
                     },
@@ -255,8 +255,8 @@ const LESSON_GRAMMAR = {
                         vi: "Tập thể thao nhiều giúp cơ thể chúng ta khỏe mạnh hơn."
                     },
                     {
-                        chunks: ["她现在", "比", "去年", "更喜欢", "学汉语", "了。"],
-                        answers: ["她现在比去年更喜欢学汉语了。"],
+                        chunks: ["她", "现在", "比", "去年", "更喜欢", "学汉语了。"],
+                        answers: ["她现在比去年更喜欢学汉语了。", "现在她比去年更喜欢学汉语了。"],
                         pinyin: "Tā xiànzài bǐ qùnián gèng xǐhuan xué Hànyǔ le.",
                         vi: "Bây giờ cô ấy thích học tiếng Trung hơn năm ngoái nữa."
                     },
@@ -365,8 +365,8 @@ const LESSON_GRAMMAR = {
                         vi: "Tôi đã tìm thấy chìa khóa nhà mình ở trong phòng rồi."
                     },
                     {
-                        chunks: ["今天", "上午", "你在", "公园里", "看见", "他了吗？"],
-                        answers: ["今天上午你在公园里看见他了吗？"],
+                        chunks: ["今天上午", "你", "在", "公园里", "看见", "他了吗？"],
+                        answers: ["今天上午你在公园里看见他了吗？", "你今天上午在公园里看见他了吗？"],
                         pinyin: "Jīntiān shàngwǔ nǐ zài gōngyuán lǐ kànjiàn tā le ma?",
                         vi: "Sáng nay bạn có nhìn thấy anh ấy ở trong công viên không?"
                     },
@@ -384,7 +384,7 @@ const LESSON_GRAMMAR = {
                     },
                     {
                         chunks: ["昨天", "晚上", "外边", "打雷，", "你听见", "了没有？"],
-                        answers: ["昨天晚上外边打雷，你听见了没有？"],
+                        answers: ["昨天晚上外边打雷，你听见了没有？", "外边昨天晚上打雷，你听见了没有？"],
                         pinyin: "Zuótiān wǎnshang wàibian dǎléi, nǐ tīngjiàn le méiyǒu?",
                         vi: "Tối hôm qua bên ngoài có tiếng sấm, bạn có nghe thấy không?"
                     },
@@ -429,13 +429,13 @@ const LESSON_GRAMMAR = {
                 exercises: [
                     {
                         chunks: ["昨天", "他", "来过，", "今天", "他又", "来了。"],
-                        answers: ["昨天他来过，今天他又来了。"],
+                        answers: ["昨天他来过，今天他又来了。", "他昨天来过，今天他又来了。"],
                         pinyin: "Zuótiān tā láiguo, jīntiān tā yòu lái le.",
                         vi: "Hôm qua anh ấy đến rồi, hôm nay anh ấy lại đến nữa."
                     },
                     {
                         chunks: ["哥哥", "昨天", "又", "忘记", "带家门", "钥匙了。"],
-                        answers: ["哥哥昨天又忘记带家门钥匙了。"],
+                        answers: ["哥哥昨天又忘记带家门钥匙了。", "昨天哥哥又忘记带家门钥匙了。"],
                         pinyin: "Gēge zuótiān yòu wàngjì dài jiāmén yàoshi le.",
                         vi: "Hôm qua anh trai lại quên mang chìa khóa cửa nhà nữa rồi."
                     },
@@ -459,13 +459,13 @@ const LESSON_GRAMMAR = {
                     },
                     {
                         chunks: ["我", "今天", "又", "在图书馆", "看见", "李老师了。"],
-                        answers: ["我今天又在图书馆看见李老师了。"],
+                        answers: ["我今天又在图书馆看见李老师了。", "今天我又在图书馆看见李老师了。"],
                         pinyin: "Wǒ jīntiān yòu zài túshūguǎn kànjiàn Lǐ lǎoshī le.",
                         vi: "Hôm nay tôi lại nhìn thấy thầy Lý ở thư viện nữa rồi."
                     },
                     {
                         chunks: ["今天", "太晚了，", "我们", "明天", "再", "约会吧。"],
-                        answers: ["今天太晚了，我们明天再约会吧。"],
+                        answers: ["今天太晚了，我们明天再约会吧。", "今天太晚了，明天我们再约会吧。"],
                         pinyin: "Jīntiān tài wǎn le, wǒmen míngtiān zài yuēhuì ba.",
                         vi: "Hôm nay muộn quá rồi, ngày mai chúng ta hẹn hò lại nhé."
                     },
@@ -540,19 +540,19 @@ const LESSON_GRAMMAR = {
                     },
                     {
                         chunks: ["哥哥", "今天", "没在", "公司", "办公室里", "加班。"],
-                        answers: ["哥哥今天没在公司办公室里加班。"],
+                        answers: ["哥哥今天没在公司办公室里加班。", "今天哥哥没在公司办公室里加班。"],
                         pinyin: "Gēge jīntiān méi zài gōngsī bàngōngshì lǐ jiābān.",
                         vi: "Hôm nay anh trai không tăng ca ở văn phòng công ty."
                     },
                     {
                         chunks: ["王老师", "现在", "正在", "办公室", "里", "工作吗？"],
-                        answers: ["王老师现在正在办公室里工作吗？"],
+                        answers: ["王老师现在正在办公室里工作吗？", "现在王老师正在办公室里工作吗？"],
                         pinyin: "Wáng lǎoshī xiànzài zhèngzài bàngōngshì lǐ gōngzuò ma?",
                         vi: "Bây giờ thầy Vương đang làm việc ở trong văn phòng phải không?"
                     },
                     {
                         chunks: ["他们", "今天", "没在", "图书馆", "学习，", "都回家了。"],
-                        answers: ["他们今天没在图书馆学习，都回家了。"],
+                        answers: ["他们今天没在图书馆学习，都回家了。", "今天他们没在图书馆学习，都回家了。"],
                         pinyin: "Tāmen jīntiān méi zài túshūguǎn xuéxí, dōu huíjiā le.",
                         vi: "Hôm nay họ không đang học ở thư viện, đều về nhà cả rồi."
                     }
