@@ -283,39 +283,57 @@ const LESSON_GRAMMAR = {
             {
                 id: "directional-complement",
                 title: "2. 上、下、进、回、出 + 来/去",
-                subtitle: "Bổ ngữ xu hướng đơn chỉ phương hướng tiến lại gần (来) hoặc ra xa (去)",
-                formula: "Động từ (上 / 下 / 进 / 回 / 出) + 来 / 去   |   V + 上/下/进/回/出 + (Nơi chốn) + 来/去",
-                note: "来 (lái) biểu thị hành động hướng về phía người nói; 去 (qù) biểu thị hành động hướng ra xa người nói. Nếu có tân ngữ chỉ nơi chốn thì đặt nơi chốn trước 来/去 (ví dụ: 上楼来, 走进教室去, 回家去).",
+                subtitle: "Bổ ngữ xu hướng đơn giản (V + 来/去) chỉ hướng tiến lại gần (来) hoặc ra xa (去)",
+                formula: "Động từ (上 / 下 / 进 / 回 / 出 / 拿...) + 来 / 去   (không chèn tân ngữ ở giữa)",
+                note: "来 (lái) biểu thị hành động hướng về phía người nói; 去 (qù) biểu thị hành động hướng ra xa người nói. Kết hợp trực tiếp thành bổ ngữ xu hướng đơn giản: 上来, 上去, 下来, 下去, 进来, 进去, 回来, 回去, 出来, 出去, 拿来, 拿去...",
                 exercises: [
                     {
-                        chunks: ["朋友们", "已经", "上楼", "来", "参加", "晚会了。"],
-                        answers: ["朋友们已经上楼来参加晚会了。"],
-                        pinyin: "Péngyoumen yǐjīng shànglóu lái cānjiā wǎnhuì le.",
-                        vi: "Các bạn đã lên lầu tham dự tiệc tối rồi."
+                        chunks: ["大家", "在", "楼上", "等你，", "快", "上来吧！"],
+                        answers: ["大家在楼上等你，快上来吧！"],
+                        pinyin: "Dàjiā zài lóushàng děng nǐ, kuài shànglái ba!",
+                        vi: "Mọi người đang đợi bạn trên lầu, mau lên đây đi!"
                     },
                     {
-                        chunks: ["六点半", "我", "下楼", "去", "接大家", "上来。"],
-                        answers: ["六点半我下楼去接大家上来。"],
-                        pinyin: "Liù diǎn bàn wǒ xiàlóu qù jiē dàjiā shànglái.",
-                        vi: "Sáu giờ rưỡi tôi xuống lầu đón mọi người lên."
+                        chunks: ["老师", "在", "楼下，", "我们", "快", "下去吧。"],
+                        answers: ["老师在楼下，我们快下去吧。"],
+                        pinyin: "Lǎoshī zài lóuxià, wǒmen kuài xiàqù ba.",
+                        vi: "Cô giáo đang ở dưới lầu, chúng mình mau xuống đi."
                     },
                     {
-                        chunks: ["外边", "刮大风了，", "请快", "进来", "喝", "热茶吧。"],
-                        answers: ["外边刮大风了，请快进来喝热茶吧。"],
-                        pinyin: "Wàibian guā dàfēng le, qǐng kuài jìnlái hē rèchá ba.",
-                        vi: "Bên ngoài gió to rồi, mời nhanh vào trong uống trà nóng đi."
+                        chunks: ["外边", "正在", "刮大风，", "请", "快", "进来吧。"],
+                        answers: ["外边正在刮大风，请快进来吧。"],
+                        pinyin: "Wàibian zhèngzài guā dàfēng, qǐng kuài jìnlái ba.",
+                        vi: "Bên ngoài đang gió to, mời nhanh vào đây đi."
                     },
                     {
-                        chunks: ["老师", "刚才", "走进", "教室", "去", "开始上课了。"],
-                        answers: ["老师刚才走进教室去开始上课了。"],
-                        pinyin: "Lǎoshī gāngcái zǒujìn jiàoshì qù kāishǐ shàngkè le.",
-                        vi: "Cô giáo vừa mới bước vào lớp học để bắt đầu lên lớp rồi."
+                        chunks: ["现在", "上课了，", "同学们", "快", "进去", "吧。"],
+                        answers: ["现在上课了，同学们快进去吧。"],
+                        pinyin: "Xiànzài shàngkè le, tóngxuémen kuài jìnqù ba.",
+                        vi: "Bây giờ vào học rồi, các em học sinh mau vào trong đi."
                     },
                     {
-                        chunks: ["下课", "以后", "同学们", "都", "走出", "教室去玩了。"],
-                        answers: ["下课以后同学们都走出教室去玩了。"],
-                        pinyin: "Xiàkè yǐhòu tóngxuémen dōu zǒuchū jiàoshì qù wán le.",
-                        vi: "Sau khi tan học các bạn học sinh đều bước ra khỏi lớp chơi rồi."
+                        chunks: ["妈妈", "已经", "做好", "晚饭，", "快", "下来吃吧。"],
+                        answers: ["妈妈已经做好晚饭，快下来吃吧。"],
+                        pinyin: "Māma yǐjīng zuòhǎo wǎnfàn, kuài xiàlái chī ba.",
+                        vi: "Mẹ đã nấu xong bữa tối rồi, mau xuống đây ăn đi."
+                    },
+                    {
+                        chunks: ["爷爷", "从", "公园", "散步", "以后", "刚回来。"],
+                        answers: ["爷爷从公园散步以后刚回来。"],
+                        pinyin: "Yéye cóng gōngyuán sànbù yǐhòu gāng huílái.",
+                        vi: "Ông nội sau khi đi dạo ở công viên về vừa mới về đến đây."
+                    },
+                    {
+                        chunks: ["天", "已经", "黑了，", "我们", "快点儿", "回去吧。"],
+                        answers: ["天已经黑了，我们快点儿回去吧。"],
+                        pinyin: "Tiān yǐjīng hēi le, wǒmen kuàidiǎnr huíqù ba.",
+                        vi: "Trời đã tối rồi, chúng mình mau về đi thôi."
+                    },
+                    {
+                        chunks: ["我", "到", "门口了，", "请你", "快", "出来吧！"],
+                        answers: ["我到门口了，请你快出来吧！"],
+                        pinyin: "Wǒ dào ménkǒu le, qǐng nǐ kuài chūlái ba!",
+                        vi: "Tôi đến cổng rồi, bạn mau ra đây đi!"
                     },
                     {
                         chunks: ["外边", "太冷了，", "我", "不想", "出去", "散步。"],
@@ -324,28 +342,81 @@ const LESSON_GRAMMAR = {
                         vi: "Bên ngoài lạnh quá, tôi không muốn ra ngoài đi dạo."
                     },
                     {
-                        chunks: ["叔叔", "刚才", "从", "客厅", "里", "走出来了。"],
-                        answers: ["叔叔刚才从客厅里走出来了。"],
-                        pinyin: "Shūshu gāngcái cóng kètīng lǐ zǒu chūlái le.",
-                        vi: "Chú vừa mới từ trong phòng khách bước ra."
+                        chunks: ["姐姐", "把", "新衣服", "从", "衣柜里", "拿出来了。"],
+                        answers: ["姐姐把新衣服从衣柜里拿出来了。"],
+                        pinyin: "Jiějie bǎ xīn yīfu cóng yīguì lǐ ná chūlái le.",
+                        vi: "Chị gái đã lấy bộ quần áo mới từ trong tủ ra rồi."
+                    }
+                ]
+            }
+        ],
+        3: [
+            {
+                id: "resultative-complement",
+                title: "1. 结果补语 (Bổ ngữ chỉ kết quả)",
+                subtitle: "Diễn tả kết quả của hành động: 找到, 看见/到/懂, 听见/到/懂, 洗干净, 学会, 吃完/饱, 喝完/饱",
+                formula: "Khẳng định: Chủ ngữ + V + Bổ ngữ kết quả + (了) + (Tân ngữ)   |   Phủ định: 没(有) + V + Bổ ngữ kết quả",
+                note: "Bổ ngữ kết quả đặt ngay sau động từ để nói rõ hành động đạt được kết quả gì: 找 + 到 (tìm thấy), 看/听 + 见/到/懂 (nhìn/nghe thấy/hiểu), 洗 + 干净 (giặt/rửa sạch), 学 + 会 (học được/biết làm), 吃/喝 + 完/饱 (ăn/uống xong/no). Dạng phủ định dùng 没(有) và không dùng 了 cuối câu.",
+                exercises: [
+                    {
+                        chunks: ["我", "终于", "找到", "我的", "家门", "钥匙了。"],
+                        answers: ["我终于找到我的家门钥匙了。"],
+                        pinyin: "Wǒ zhōngyú zhǎodào wǒ de jiāmén yàoshi le.",
+                        vi: "Cuối cùng tôi cũng tìm thấy chìa khóa nhà mình rồi."
                     },
                     {
-                        chunks: ["天", "已经", "黑了，", "大家", "快点儿", "回去吧。"],
-                        answers: ["天已经黑了，大家快点儿回去吧。"],
-                        pinyin: "Tiān yǐjīng hēi le, dàjiā kuàidiǎnr huíqù ba.",
-                        vi: "Trời đã tối rồi, mọi người mau về đi thôi."
+                        chunks: ["我", "刚才", "在", "公园", "看见", "他了。"],
+                        answers: ["我刚才在公园看见他了。"],
+                        pinyin: "Wǒ gāngcái zài gōngyuán kànjiàn tā le.",
+                        vi: "Lúc nãy tôi nhìn thấy anh ấy ở công viên rồi."
                     },
                     {
-                        chunks: ["妈妈", "从", "超市", "买了", "很多水果", "回来。"],
-                        answers: ["妈妈从超市买了很多水果回来。"],
-                        pinyin: "Māma cóng chāoshì mǎi le hěn duō shuǐguǒ huílái.",
-                        vi: "Mẹ mua rất nhiều trái cây từ siêu thị mang về."
+                        chunks: ["我", "在楼上", "看到", "很多", "漂亮的", "花儿。"],
+                        answers: ["我在楼上看到很多漂亮的花儿。"],
+                        pinyin: "Wǒ zài lóushàng kàndào hěn duō piàoliang de huār.",
+                        vi: "Tôi nhìn thấy trên lầu có rất nhiều bông hoa đẹp."
                     },
                     {
-                        chunks: ["我们", "把", "桌子", "搬到", "楼上去", "放吧。"],
-                        answers: ["我们把桌子搬到楼上去放吧。"],
-                        pinyin: "Wǒmen bǎ zhuōzi bān dào lóushàng qù fàng ba.",
-                        vi: "Chúng mình khiêng cái bàn lên trên lầu đặt nhé."
+                        chunks: ["这本", "中文书", "太难，", "我", "没", "看懂。"],
+                        answers: ["这本中文书太难，我没看懂。"],
+                        pinyin: "Zhè běn Zhōngwén shū tài nán, wǒ méi kàndǒng.",
+                        vi: "Quyển sách tiếng Trung này khó quá, tôi đọc không hiểu."
+                    },
+                    {
+                        chunks: ["刚才", "外边", "打雷，", "你", "听见", "了吗？"],
+                        answers: ["刚才外边打雷，你听见了吗？"],
+                        pinyin: "Gāngcái wàibian dǎléi, nǐ tīngjiàn le ma?",
+                        vi: "Lúc nãy bên ngoài có tiếng sấm, bạn có nghe thấy không?"
+                    },
+                    {
+                        chunks: ["我听到", "刚才", "老师", "讲的话，", "可是", "没听懂。"],
+                        answers: ["我听到刚才老师讲的话，可是没听懂。"],
+                        pinyin: "Wǒ tīngdào gāngcái lǎoshī jiǎng de huà, kěshì méi tīngdǒng.",
+                        vi: "Tôi có nghe thấy lời cô giáo vừa giảng, nhưng nghe không hiểu."
+                    },
+                    {
+                        chunks: ["阿姨", "已经", "把", "这些衣服", "洗干净", "了。"],
+                        answers: ["阿姨已经把这些衣服洗干净了。"],
+                        pinyin: "Āyí yǐjīng bǎ zhèxiē yīfu xǐ gānjìng le.",
+                        vi: "Dì ấy đã giặt sạch đống quần áo này rồi."
+                    },
+                    {
+                        chunks: ["我", "已经", "学会", "用筷子", "吃", "米饭了。"],
+                        answers: ["我已经学会用筷子吃米饭了。"],
+                        pinyin: "Wǒ yǐjīng xuéhuì yòng kuàizi chī mǐfàn le.",
+                        vi: "Tôi đã học được cách dùng đũa ăn cơm rồi."
+                    },
+                    {
+                        chunks: ["我", "吃饱了，", "桌子上的", "菜", "已经", "吃完了。"],
+                        answers: ["我吃饱了，桌子上的菜已经吃完了。"],
+                        pinyin: "Wǒ chībǎo le, zhuōzi shang de cài yǐjīng chīwán le.",
+                        vi: "Tôi ăn no rồi, thức ăn trên bàn cũng đã ăn hết rồi."
+                    },
+                    {
+                        chunks: ["妹妹", "喝完", "牛奶", "以后", "就已经", "喝饱了。"],
+                        answers: ["妹妹喝完牛奶以后就已经喝饱了。"],
+                        pinyin: "Mèimei hēwán niúnǎi yǐhòu jiù yǐjīng hēbǎo le.",
+                        vi: "Em gái sau khi uống hết sữa thì cũng đã uống no rồi."
                     }
                 ]
             }

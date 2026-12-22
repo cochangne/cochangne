@@ -805,8 +805,51 @@ const GIAO_TIEP_3_B13_VOCAB = [
     { char: "侄女", pinyin: "zhínǚ", hanViet: "Điệt nữ", meaning: "Cháu gái (con của anh/em trai)", pos: "Danh từ" }
 ];
 
-// Bài 14: 你比以前更漂亮了。
-const GIAO_TIEP_3_B14_VOCAB = [];
+// Bài 14 (Giao tiếp 3 - Bài 2): 你比以前更漂亮了。
+const GIAO_TIEP_3_B14_VOCAB = [
+    { char: "头发", pinyin: "tóufa", hanViet: "Đầu phát", meaning: "Tóc", pos: "Danh từ" },
+    { char: "皮肤", pinyin: "pífū", hanViet: "Bì phu", meaning: "Da, làn da", pos: "Danh từ" },
+    { char: "个子", pinyin: "gèzi", hanViet: "Cá tử", meaning: "Vóc dáng, chiều cao", pos: "Danh từ" },
+    { char: "长得", pinyin: "zhǎngde", hanViet: "Trưởng đắc", meaning: "Trông (ngoại hình), lớn lên thế nào", pos: "Động từ / Cụm từ" },
+    { char: "什么样", pinyin: "shénmeyàng", hanViet: "Thập ma dạng", meaning: "Như thế nào, kiểu gì", pos: "Đại từ" },
+    { char: "像", pinyin: "xiàng", hanViet: "Tượng", meaning: "Giống, giống như", pos: "Động từ" },
+    { char: "身材", pinyin: "shēncái", hanViet: "Thân tài", meaning: "Vóc dáng, thân hình", pos: "Danh từ" },
+    { char: "苗条", pinyin: "miáotiao", hanViet: "Miêu điều", meaning: "Thon thả, mảnh mai", pos: "Tính từ" },
+    { char: "白嫩", pinyin: "báinèn", hanViet: "Bạch nộn", meaning: "Trắng mịn, trắng nõn nà", pos: "Tính từ" },
+    { char: "性格", pinyin: "xìnggé", hanViet: "Tính cách", meaning: "Tính cách", pos: "Danh từ" },
+    { char: "固执", pinyin: "gùzhí", hanViet: "Cố chấp", meaning: "Cố chấp, bướng bỉnh", pos: "Tính từ" },
+    { char: "随和", pinyin: "suíhé", hanViet: "Tùy hòa", meaning: "Dễ tính, hòa đồng, dễ gần", pos: "Tính từ" },
+    { char: "浪漫", pinyin: "làngmàn", hanViet: "Lãng mạn", meaning: "Lãng mạn", pos: "Tính từ" },
+    { char: "开玩笑", pinyin: "kāi wánxiào", hanViet: "Khai ngoạn tiếu", meaning: "Nói đùa, đùa giỡn", pos: "Động từ" },
+    { char: "送", pinyin: "sòng", hanViet: "Tống", meaning: "Tặng, biếu, tiễn", pos: "Động từ" },
+    { char: "巧克力", pinyin: "qiǎokèlì", hanViet: "Xảo khắc lực", meaning: "Sô-cô-la", pos: "Danh từ" },
+    { char: "真", pinyin: "zhēn", hanViet: "Chân", meaning: "Thật, thật là", pos: "Phó từ / Tính từ" },
+    { char: "特别", pinyin: "tèbié", hanViet: "Đặc biệt", meaning: "Đặc biệt, vô cùng", pos: "Phó từ / Tính từ" },
+    { char: "怪不得", pinyin: "guàibude", hanViet: "Quái bất đắc", meaning: "Thảo nào, trách gì", pos: "Phó từ / Liên từ" },
+    { char: "内向", pinyin: "nèixiàng", hanViet: "Nội hướng", meaning: "Hướng nội", pos: "Tính từ" },
+    { char: "外向", pinyin: "wàixiàng", hanViet: "Ngoại hướng", meaning: "Hướng ngoại", pos: "Tính từ" },
+    { char: "细心", pinyin: "xìxīn", hanViet: "Tế tâm", meaning: "Cẩn thận, tỉ mỉ, chu đáo", pos: "Tính từ" },
+    { char: "粗心", pinyin: "cūxīn", hanViet: "Thô tâm", meaning: "Cẩu thả, bất cẩn", pos: "Tính từ" },
+    { char: "好久不见", pinyin: "hǎojiǔ bújiàn", hanViet: "Hảo cửu bất kiến", meaning: "Lâu rồi không gặp", pos: "Cụm từ" },
+    { char: "留学", pinyin: "liúxué", hanViet: "Lưu học", meaning: "Du học", pos: "Động từ" },
+    { char: "变", pinyin: "biàn", hanViet: "Biến", meaning: "Thay đổi, biến đổi", pos: "Động từ" },
+    { char: "变化", pinyin: "biànhuà", hanViet: "Biến hóa", meaning: "Sự thay đổi, thay đổi", pos: "Danh từ / Động từ" },
+    { char: "更", pinyin: "gèng", hanViet: "Cánh", meaning: "Càng, hơn nữa", pos: "Phó từ" },
+    { char: "恭喜", pinyin: "gōngxǐ", hanViet: "Cung hỉ", meaning: "Chúc mừng", pos: "Động từ" },
+    { char: "平时", pinyin: "píngshí", hanViet: "Bình thời", meaning: "Bình thường, ngày thường", pos: "Danh từ" },
+    { char: "西装", pinyin: "xīzhuāng", hanViet: "Tây trang", meaning: "Áo vest, bộ đồ tây", pos: "Danh từ" },
+    { char: "运动服", pinyin: "yùndòngfú", hanViet: "Vận động phục", meaning: "Đồ thể thao, quần áo thể thao", pos: "Danh từ" },
+    { char: "穿", pinyin: "chuān", hanViet: "Xuyên", meaning: "Mặc (quần áo), đi (giày, tất)", pos: "Động từ" },
+    { char: "戴", pinyin: "dài", hanViet: "Đới", meaning: "Đeo, đội (mũ, kính, trang sức, khăn...)", pos: "Động từ" },
+    { char: "领带", pinyin: "lǐngdài", hanViet: "Lĩnh đới", meaning: "Cà vạt", pos: "Danh từ" },
+    { char: "帽子", pinyin: "màozi", hanViet: "Mạo tử", meaning: "Cái mũ, nón", pos: "Danh từ" },
+    { char: "项链", pinyin: "xiàngliàn", hanViet: "Hạng liên", meaning: "Dây chuyền, vòng cổ", pos: "Danh từ" },
+    { char: "眼镜", pinyin: "yǎnjìng", hanViet: "Nhãn kính", meaning: "Kính mắt, mắt kính", pos: "Danh từ" },
+    { char: "戒指", pinyin: "jièzhi", hanViet: "Giới chỉ", meaning: "Nhẫn, chiếc nhẫn", pos: "Danh từ" },
+    { char: "围巾", pinyin: "wéijīn", hanViet: "Vi cân", meaning: "Khăn quàng cổ", pos: "Danh từ" },
+    { char: "手套", pinyin: "shǒutào", hanViet: "Thủ sáo", meaning: "Găng tay, bao tay", pos: "Danh từ" },
+    { char: "袜子", pinyin: "wàzi", hanViet: "Miệt tử", meaning: "Tất, vớ", pos: "Danh từ" }
+];
 
 // Bài 15: 你是新搬来的吧？
 const GIAO_TIEP_3_B15_VOCAB = [];
@@ -978,7 +1021,18 @@ const LESSON_DIALOGUES = {
             { speaker: "Học sinh B", role: "b", zh: "我还没结婚呢，现在还是单身！我每天工作很忙，没有时间谈恋爱和约会。你呢？你为什么着急啊？", pinyin: "Wǒ hái méi jiéhūn ne, xiànzài háishì dānshēn! Wǒ měitiān gōngzuò hěn máng, méiyǒu shíjiān tán liàn'ài hé yuēhuì. Nǐ ne? Nǐ wèishénme zháojí a?", vi: "Mình vẫn chưa kết hôn đâu, giờ vẫn độc thân! Mỗi ngày mình bận rộn công việc, không có thời gian yêu đương với hẹn hò. Còn bạn? Sao bạn có vẻ sốt ruột thế?" },
             { speaker: "Học sinh A", role: "a", zh: "因为我姐姐已经结婚了，我已经有外甥女、侄子和侄女了，现在我还希望有一个外甥呢！", pinyin: "Yīnwèi wǒ jiějie yǐjīng jiéhūn le, wǒ yǐjīng yǒu wàishengnǚ, zhízi hé zhínǚ le, xiànzài wǒ hái xīwàng yǒu yí gè wàisheng ne!", vi: "Tại vì chị gái mình đã kết hôn rồi, mình đã có cháu gái ngoại, cháu trai nội và cháu gái nội rồi, giờ mình còn mong có thêm một đứa cháu trai ngoại nữa!" }
         ],
-        2: [],
+        2: [
+            { speaker: "Học sinh A", role: "a", zh: "哎呀，好久不见！你最近留学回来以后，变化真大啊！", pinyin: "Āiyā, hǎojiǔ bújiàn! Nǐ zuìjìn liúxué huílái yǐhòu, biànhuà zhēn dà a!", vi: "Ái chà, lâu rồi không gặp! Dạo này sau khi đi du học về, bạn thay đổi nhiều thật đấy!" },
+            { speaker: "Học sinh B", role: "b", zh: "真的吗？哪里变了？你别开玩笑了！", pinyin: "Zhēnde ma? Nǎlǐ biàn le? Nǐ bié kāi wánxiào le!", vi: "Thật sao? Thay đổi chỗ nào chứ? Bạn đừng trêu mình nữa!" },
+            { speaker: "Học sinh A", role: "a", zh: "我没开玩笑，你比以前更漂亮了！头发长了，皮肤白嫩，身材也特别苗条！", pinyin: "Wǒ méi kāi wánxiào, nǐ bǐ yǐqián gèng piàoliang le! Tóufa cháng le, pífū báinèn, shēncái yě tèbié miáotiao!", vi: "Mình không đùa đâu, bạn xinh hơn trước đây nhiều rồi! Tóc dài ra, da trắng mịn, vóc dáng cũng vô cùng thon thả!" },
+            { speaker: "Học sinh B", role: "b", zh: "谢谢你！你平时穿运动服，今天怎么穿西装、打领带，还戴眼镜了？", pinyin: "Xièxie nǐ! Nǐ píngshí chuān yùndòngfú, jīntiān zěnme chuān xīzhuāng, dǎ lǐngdài, hái dài yǎnjìng le?", vi: "Cảm ơn bạn nhé! Ngày thường bạn mặc đồ thể thao, sao hôm nay lại mặc vest, thắt cà vạt, còn đeo kính nữa thế?" },
+            { speaker: "Học sinh A", role: "a", zh: "我今天刚刚面试完。对了，你脖子上的项链和手上的戒指真好看！", pinyin: "Wǒ jīntiān gānggāng miànshì wán. Duìle, nǐ bózi shang de xiàngliàn hé shǒu shang de jièzhi zhēn hǎokàn!", vi: "Hôm nay mình vừa mới phỏng vấn xong. À đúng rồi, sợi dây chuyền trên cổ và chiếc nhẫn trên tay bạn đẹp thật đấy!" },
+            { speaker: "Học sinh B", role: "b", zh: "这是我男朋友送给我的礼物，他还送了我一盒巧克力和一条围巾呢！", pinyin: "Zhè shì wǒ nánpéngyou sòng gěi wǒ de lǐwù, tā hái sòng le wǒ yì hé qiǎokèlì hé yì tiáo wéijīn ne!", vi: "Đây là quà bạn trai tặng mình đấy, anh ấy còn tặng mình một hộp sô-cô-la và một chiếc khăn quàng cổ nữa!" },
+            { speaker: "Học sinh A", role: "a", zh: "怪不得你这么开心！恭喜恭喜！他长得什么样？性格怎么样？", pinyin: "Guàibude nǐ zhème kāixīn! Gōngxǐ gōngxǐ! Tā zhǎngde shénmeyàng? Xìnggé zěnmeyàng?", vi: "Thảo nào bạn vui thế! Chúc mừng nhé! Anh ấy trông như thế nào? Tính cách ra sao?" },
+            { speaker: "Học sinh B", role: "b", zh: "他个子很高，长得有点儿像电影明星。他性格很外向、很随和，一点儿也不固执，而且特别浪漫、细心！", pinyin: "Tā gèzi hěn gāo, zhǎngde yǒudiǎnr xiàng diànyǐng míngxīng. Tā xìnggé hěn wàixiàng, hěn suíhé, yìdiǎnr yě bú gùzhí, érqiě tèbié làngmàn, xìxīn!", vi: "Anh ấy dáng cao ráo, trông hơi giống minh tinh điện ảnh. Tính anh ấy rất hướng ngoại, hòa đồng, chẳng cố chấp chút nào, hơn nữa lại vô cùng lãng mạn và chu đáo!" },
+            { speaker: "Học sinh A", role: "a", zh: "太棒了！不像我性格这么内向，有时候还很粗心。外边天气冷，你出门记得戴帽子和手套、穿好袜子啊！", pinyin: "Tài bàng le! Bú xiàng wǒ xìnggé zhème nèixiàng, yǒu shíhou hái hěn cūxīn. Wàibian tiānqì lěng, nǐ chūmén jìde dài màozi hé shǒutào, chuān hǎo wàzi a!", vi: "Tuyệt vời quá! Không giống mình tính hướng nội thế này, có lúc lại còn rất bất cẩn. Bên ngoài trời lạnh, ra ngoài bạn nhớ đội mũ, đeo găng tay và đi tất cẩn thận nhé!" },
+            { speaker: "Học sinh B", role: "b", zh: "好的，谢谢你！快进来坐吧，我们好好聊聊天！", pinyin: "Hǎo de, xièxie nǐ! Kuài jìnlái zuò ba, wǒmen hǎohǎo liáoliáotiān!", vi: "Ừ, cảm ơn bạn nhé! Mau vào đây ngồi đi, chúng mình trò chuyện thật vui nào!" }
+        ],
         3: [],
         4: [],
         5: [],
@@ -1382,7 +1436,68 @@ const CHAR_DATABASE = {
     "都": { hanViet: "Đô", radical: "Ấp (阝) - vùng đất, đều, tất cả", strokes: 10 },
     "换": { hanViet: "Hoán", radical: "Thủ (扌) - bàn tay, thay đổi", strokes: 10 },
     "女": { hanViet: "Nữ", radical: "Nữ (女) - phụ nữ, con gái", strokes: 3 },
-    "侄": { hanViet: "Điệt", radical: "Nhân (亻) - con người, cháu (con anh/em trai)", strokes: 8 }
+    "侄": { hanViet: "Điệt", radical: "Nhân (亻) - con người, cháu (con anh/em trai)", strokes: 8 },
+
+    // Bài 14 (Giao tiếp 3 - Bài 2): 你比以前更漂亮了。
+    "头": { hanViet: "Đầu", radical: "Đại (大) - đầu, phía trên", strokes: 5 },
+    "发": { hanViet: "Phát", radical: "Hựu (又) - tóc, gửi đi, phát triển", strokes: 5 },
+    "皮": { hanViet: "Bì", radical: "Bì (皮) - da, vỏ ngoài", strokes: 5 },
+    "肤": { hanViet: "Phu", radical: "Nhục (月) - thịt, làn da", strokes: 8 },
+    "像": { hanViet: "Tượng", radical: "Nhân (亻) - con người, giống như", strokes: 13 },
+    "材": { hanViet: "Tài", radical: "Mộc (木) - cây gỗ, vóc dáng, tài liệu", strokes: 7 },
+    "苗": { hanViet: "Miêu", radical: "Thảo (艹) - cây non, thon thả", strokes: 8 },
+    "条": { hanViet: "Điều", radical: "Mộc (木) - cành cây, mảnh mai, lượng từ", strokes: 7 },
+    "白": { hanViet: "Bạch", radical: "Bạch (白) - màu trắng, tinh khiết", strokes: 5 },
+    "嫩": { hanViet: "Nộn", radical: "Nữ (女) - phụ nữ, mềm mại, mịn màng", strokes: 14 },
+    "性": { hanViet: "Tính", radical: "Tâm (忄) - tấm lòng, tính cách", strokes: 8 },
+    "格": { hanViet: "Cách", radical: "Mộc (木) - khuôn phép, tính cách", strokes: 10 },
+    "固": { hanViet: "Cố", radical: "Vi (囗) - vây quanh, vững chắc, cố chấp", strokes: 8 },
+    "执": { hanViet: "Chấp", radical: "Thủ (扌) - bàn tay, nắm giữ", strokes: 6 },
+    "随": { hanViet: "Tùy", radical: "Phụ (阝) - đi theo, tùy hòa", strokes: 11 },
+    "浪": { hanViet: "Lãng", radical: "Thủy (氵) - sóng nước, lãng mạn", strokes: 10 },
+    "漫": { hanViet: "Mạn", radical: "Thủy (氵) - nước tràn, lãng mạn", strokes: 14 },
+    "开": { hanViet: "Khai", radical: "Củng (廾) - mở ra, bắt đầu", strokes: 4 },
+    "笑": { hanViet: "Tiếu", radical: "Trúc (竹) - cây trúc, cười", strokes: 10 },
+    "送": { hanViet: "Tống", radical: "Sước (辶) - bước đi, tặng, tiễn", strokes: 9 },
+    "巧": { hanViet: "Xảo", radical: "Công (工) - khéo léo", strokes: 5 },
+    "克": { hanViet: "Khắc", radical: "Nhi (儿) - khắc phục, gam", strokes: 7 },
+    "力": { hanViet: "Lực", radical: "Lực (力) - sức lực", strokes: 2 },
+    "真": { hanViet: "Chân", radical: "Mục (目) - chân thật, thật sự", strokes: 10 },
+    "特": { hanViet: "Đặc", radical: "Ngưu (牜) - con trâu, đặc biệt", strokes: 10 },
+    "别": { hanViet: "Biệt", radical: "Đao (刂) - con dao, khác biệt", strokes: 7 },
+    "怪": { hanViet: "Quái", radical: "Tâm (忄) - tấm lòng, kỳ lạ", strokes: 8 },
+    "内": { hanViet: "Nội", radical: "Quynh (冂) - bên trong", strokes: 4 },
+    "向": { hanViet: "Hướng", radical: "Khẩu (口) - miệng, phương hướng", strokes: 6 },
+    "细": { hanViet: "Tế", radical: "Mịch (纟) - sợi tơ nhỏ, tỉ mỉ", strokes: 8 },
+    "心": { hanViet: "Tâm", radical: "Tâm (心) - trái tim, tấm lòng", strokes: 4 },
+    "粗": { hanViet: "Thô", radical: "Mễ (米) - hạt gạo, thô sơ, cẩu thả", strokes: 11 },
+    "好": { hanViet: "Hảo", radical: "Nữ (女) - tốt đẹp, khỏe", strokes: 6 },
+    "久": { hanViet: "Cửu", radical: "Phiệt (丿) - lâu dài", strokes: 3 },
+    "留": { hanViet: "Lưu", radical: "Điền (田) - ruộng đất, giữ lại, lưu học", strokes: 10 },
+    "变": { hanViet: "Biến", radical: "Văn (攵) - thay đổi, biến hóa", strokes: 8 },
+    "化": { hanViet: "Hóa", radical: "Nhân (亻) - con người, biến hóa", strokes: 4 },
+    "更": { hanViet: "Cánh", radical: "Viết (曰) - càng, hơn nữa", strokes: 7 },
+    "恭": { hanViet: "Cung", radical: "Tâm (心) - tấm lòng, cung kính", strokes: 10 },
+    "喜": { hanViet: "Hỉ", radical: "Khẩu (口) - miệng, vui mừng", strokes: 12 },
+    "平": { hanViet: "Bình", radical: "Can (干) - bằng phẳng, bình thường", strokes: 5 },
+    "时": { hanViet: "Thời", radical: "Nhật (日) - mặt trời, thời gian", strokes: 7 },
+    "装": { hanViet: "Trang", radical: "Y (衣) - áo quần, trang phục", strokes: 12 },
+    "服": { hanViet: "Phục", radical: "Nguyệt (月) - quần áo, phục vụ", strokes: 8 },
+    "穿": { hanViet: "Xuyên", radical: "Huyệt (穴) - mặc, xỏ qua", strokes: 9 },
+    "戴": { hanViet: "Đới", radical: "Qua (戈) - đội (mũ), đeo (kính, trang sức)", strokes: 17 },
+    "领": { hanViet: "Lĩnh", radical: "Hiệt (页) - đầu, cổ áo", strokes: 11 },
+    "带": { hanViet: "Đới", radical: "Cân (巾) - dải vải, dây lưng, cà vạt", strokes: 9 },
+    "帽": { hanViet: "Mạo", radical: "Cân (巾) - khăn vải, cái mũ", strokes: 12 },
+    "项": { hanViet: "Hạng", radical: "Hiệt (页) - cổ, gáy", strokes: 9 },
+    "链": { hanViet: "Liên", radical: "Kim (钅) - kim loại, dây xích, dây chuyền", strokes: 12 },
+    "眼": { hanViet: "Nhãn", radical: "Mục (目) - con mắt", strokes: 11 },
+    "镜": { hanViet: "Kính", radical: "Kim (钅) - kim loại, cái gương, kính", strokes: 16 },
+    "戒": { hanViet: "Giới", radical: "Qua (戈) - răn dạy, chiếc nhẫn", strokes: 7 },
+    "指": { hanViet: "Chỉ", radical: "Thủ (扌) - bàn tay, ngón tay", strokes: 9 },
+    "围": { hanViet: "Vi", radical: "Vi (囗) - vây quanh, quàng cổ", strokes: 7 },
+    "巾": { hanViet: "Cân", radical: "Cân (巾) - chiếc khăn vải", strokes: 3 },
+    "套": { hanViet: "Sáo", radical: "Đại (大) - bao bọc, bộ đồ, găng tay", strokes: 10 },
+    "袜": { hanViet: "Miệt", radical: "Y (衤) - áo quần, đôi tất", strokes: 10 }
 };
 
 // Pinyin lookup map for all characters in CHAR_DATABASE
@@ -1447,7 +1562,17 @@ const CHAR_PINYIN_MAP = {
     "思": "sī", "无": "wú", "当": "dāng", "得": "de / dé", "认": "rèn", "着": "zháo / zhe",
     "急": "jí", "紧": "jǐn", "张": "zhāng", "丢": "diū", "试": "shì", "甥": "sheng",
     "子": "zi / zǐ", "以": "yǐ", "过": "guò", "刚": "gāng", "都": "dōu", "换": "huàn",
-    "女": "nǚ", "侄": "zhí"
+    "女": "nǚ", "侄": "zhí",
+    "头": "tóu", "发": "fa / fā", "皮": "pí", "肤": "fū", "像": "xiàng", "材": "cái",
+    "苗": "miáo", "条": "tiáo", "白": "bái", "嫩": "nèn", "性": "xìng", "格": "gé",
+    "固": "gù", "执": "zhí", "随": "suí", "浪": "làng", "漫": "màn", "开": "kāi",
+    "笑": "xiào", "送": "sòng", "巧": "qiǎo", "克": "kè", "力": "lì", "真": "zhēn",
+    "特": "tè", "别": "bié", "怪": "guài", "内": "nèi", "向": "xiàng", "细": "xì",
+    "心": "xīn", "粗": "cū", "好": "hǎo", "久": "jiǔ", "留": "liú", "变": "biàn",
+    "化": "huà", "更": "gèng", "恭": "gōng", "喜": "xǐ", "平": "píng", "时": "shí",
+    "装": "zhuāng", "服": "fú", "穿": "chuān", "戴": "dài", "领": "lǐng", "带": "dài",
+    "帽": "mào", "项": "xiàng", "链": "liàn", "眼": "yǎn", "镜": "jìng", "戒": "jiè",
+    "指": "zhǐ", "围": "wéi", "巾": "jīn", "套": "tào", "袜": "wà"
 };
 
 // Application State Variables
@@ -2968,6 +3093,7 @@ function generateQuizQuestions() {
         return; // Fixed sequence 1 to 30
     }
 
+
     // Special exact 30-question format for Giao tiếp 2 - Bài 8: 你的新家在哪儿？
     if (currentCourse === "Giao tiếp 2" && currentLesson === 8) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -3097,6 +3223,7 @@ function generateQuizQuestions() {
 
         return; // Fixed sequence 1 to 30
     }
+
 
     // Special exact 30-question format for Giao tiếp 2 - Bài 9: 你怎么了？
     if (currentCourse === "Giao tiếp 2" && currentLesson === 9) {
@@ -3228,6 +3355,7 @@ function generateQuizQuestions() {
         return; // Fixed sequence 1 to 30
     }
 
+
     // Special exact 30-question format for Giao tiếp 2 - Bài 10: 你会修电脑吗？
     if (currentCourse === "Giao tiếp 2" && currentLesson === 10) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -3357,6 +3485,7 @@ function generateQuizQuestions() {
 
         return; // Fixed sequence 1 to 30
     }
+
 
     // Special exact 30-question format for Giao tiếp 2 - Bài 11: 太冷了！
     if (currentCourse === "Giao tiếp 2" && currentLesson === 11) {
@@ -3488,6 +3617,7 @@ function generateQuizQuestions() {
         return; // Fixed sequence 1 to 30
     }
 
+
     // Special exact 30-question format for Giao tiếp 2 - Bài 12: 请把桌子擦一下
     if (currentCourse === "Giao tiếp 2" && currentLesson === 12) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -3618,6 +3748,7 @@ function generateQuizQuestions() {
         return; // Fixed sequence 1 to 30
     }
 
+
     // Special exact 30-question format for Giao tiếp 3 - Bài 1: 你是在哪儿长大的？
     if (currentCourse === "Giao tiếp 3" && currentLesson === 1) {
         // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
@@ -3747,6 +3878,137 @@ function generateQuizQuestions() {
 
         return; // Fixed sequence 1 to 30
     }
+
+    // Special exact 30-question format for Giao tiếp 3 - Bài 2: 你比以前更漂亮了。
+    if (currentCourse === "Giao tiếp 3" && currentLesson === 2) {
+        // --- PART 1: 16 MC Questions (Questions 1 to 16) ---
+        const part1MC = [
+            { question: `1. Từ <span class="chinese-char">头发</span> có nghĩa là gì?`, ans: "Tóc", opts: ["Tóc", "Làn da", "Vóc dáng", "Tính cách"] },
+            { question: `2. Từ <span class="chinese-char">皮肤</span> có phiên âm là gì?`, ans: "pífū", opts: ["pífū", "tóufa", "shēncái", "xìnggé"] },
+            { question: `3. Từ <span class="chinese-char">苗条</span> có nghĩa là gì?`, ans: "Thon thả, mảnh mai", opts: ["Thon thả, mảnh mai", "Trắng mịn", "Cố chấp", "Hòa đồng"] },
+            { question: `4. Từ <span class="chinese-char">白嫩</span> có nghĩa là gì?`, ans: "Trắng mịn, trắng nõn nà", opts: ["Trắng mịn, trắng nõn nà", "Thon thả", "Lãng mạn", "Bất cẩn"] },
+            { question: `5. Từ <span class="chinese-char">性格</span> có phiên âm là gì?`, ans: "xìnggé", opts: ["xìnggé", "gèzi", "biànhuà", "xīzhuāng"] },
+            { question: `6. Từ <span class="chinese-char">固执</span> trái nghĩa với từ nào sau đây?`, ans: "随和", opts: ["随和", "浪漫", "苗条", "白嫩"] },
+            { question: `7. Từ <span class="chinese-char">浪漫</span> có nghĩa là gì?`, ans: "Lãng mạn", opts: ["Lãng mạn", "Hướng nội", "Cẩu thả", "Cố chấp"] },
+            { question: `8. Cụm từ <span class="chinese-char">开玩笑</span> có nghĩa là gì?`, ans: "Nói đùa, đùa giỡn", opts: ["Nói đùa, đùa giỡn", "Chúc mừng", "Đi du học", "Đeo kính"] },
+            { question: `9. Từ <span class="chinese-char">巧克力</span> là món gì?`, ans: "Sô-cô-la", opts: ["Sô-cô-la", "Trà sữa", "Cà phê", "Bánh kem"] },
+            { question: `10. Từ <span class="chinese-char">怪不得</span> có phiên âm là gì?`, ans: "guàibude", opts: ["guàibude", "hǎojiǔ bújiàn", "shénmeyàng", "kāi wánxiào"] },
+            { question: `11. Từ <span class="chinese-char">细心</span> trái nghĩa với từ nào sau đây?`, ans: "粗心", opts: ["粗心", "内向", "外向", "随和"] },
+            { question: `12. Từ <span class="chinese-char">内向</span> có nghĩa là gì?`, ans: "Hướng nội", opts: ["Hướng nội", "Hướng ngoại", "Cẩn thận", "Lãng mạn"] },
+            { question: `13. Từ <span class="chinese-char">领带</span> có nghĩa là gì?`, ans: "Cà vạt", opts: ["Cà vạt", "Khăn quàng cổ", "Dây chuyền", "Găng tay"] },
+            { question: `14. Để nói "đeo nhẫn, đội mũ, đeo kính" dùng động từ nào?`, ans: "戴", opts: ["戴", "穿", "送", "变"] },
+            { question: `15. Từ <span class="chinese-char">项链</span> có phiên âm là gì?`, ans: "xiàngliàn", opts: ["xiàngliàn", "jièzhi", "yǎnjìng", "wéijīn"] },
+            { question: `16. Từ <span class="chinese-char">手套</span> có nghĩa là gì?`, ans: "Găng tay, bao tay", opts: ["Găng tay, bao tay", "Tất, vớ", "Mũ nón", "Khăn quàng cổ"] }
+        ];
+
+        part1MC.forEach(item => {
+            quizQuestions.push({
+                type: "mc-meaning",
+                question: item.question,
+                correctAnswer: item.ans,
+                options: item.opts
+            });
+        });
+
+        // --- PART 2: 10 Sentence Rearrangement Questions (Questions 17 to 26) ---
+        const part2Rearrange = [
+            {
+                q: `17. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">比 / 你 / 漂亮 / 以前 / 更 / 了 / 。</span>`,
+                ans: ["你比以前更漂亮了。"],
+                rubyAns: `<ruby>你<rt>nǐ</rt></ruby><ruby>比<rt>bǐ</rt></ruby><ruby>以<rt>yǐ</rt></ruby><ruby>前<rt>qián</rt></ruby><ruby>更<rt>gèng</rt></ruby><ruby>漂<rt>piào</rt></ruby><ruby>亮<rt>liang</rt></ruby><ruby>了<rt>le</rt></ruby>。`
+            },
+            {
+                q: `18. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">留学 / 她 / 以后 / 很大 / 回来 / 变化 / 。</span>`,
+                ans: ["她留学回来以后变化很大。", "留学回来以后她变化很大。"],
+                rubyAns: `<ruby>她<rt>tā</rt></ruby><ruby>留<rt>liú</rt></ruby><ruby>学<rt>xué</rt></ruby><ruby>回<rt>huí</rt></ruby><ruby>来<rt>lái</rt></ruby><ruby>以<rt>yǐ</rt></ruby><ruby>后<rt>hòu</rt></ruby><ruby>变<rt>biàn</rt></ruby><ruby>化<rt>huà</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>大<rt>dà</rt></ruby>。`
+            },
+            {
+                q: `19. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">身材 / 特别 / 她 / 的 / 苗条 / 。</span>`,
+                ans: ["她的身材特别苗条。"],
+                rubyAns: `<ruby>她<rt>tā</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>身<rt>shēn</rt></ruby><ruby>材<rt>cái</rt></ruby><ruby>特<rt>tè</rt></ruby><ruby>别<rt>bié</rt></ruby><ruby>苗<rt>miáo</rt></ruby><ruby>条<rt>tiao</rt></ruby>。`
+            },
+            {
+                q: `20. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">性格 / 很 / 随和 / 李老师 / 的 / 。</span>`,
+                ans: ["李老师的性格很随和。"],
+                rubyAns: `<ruby>李<rt>Lǐ</rt></ruby><ruby>老<rt>lǎo</rt></ruby><ruby>师<rt>shī</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>性<rt>xìng</rt></ruby><ruby>格<rt>gé</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>随<rt>suí</rt></ruby><ruby>和<rt>hé</rt></ruby>。`
+            },
+            {
+                q: `21. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">男朋友 / 我 / 送了 / 巧克力 / 一盒 / 我 / 。</span>`,
+                ans: ["我男朋友送了我一盒巧克力。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>男<rt>nán</rt></ruby><ruby>朋<rt>péng</rt></ruby><ruby>友<rt>you</rt></ruby><ruby>送<rt>sòng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>一<rt>yì</rt></ruby><ruby>盒<rt>hé</rt></ruby><ruby>巧<rt>qiǎo</rt></ruby><ruby>克<rt>kè</rt></ruby><ruby>力<rt>lì</rt></ruby>。`
+            },
+            {
+                q: `22. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">戴 / 妈妈 / 一条 / 项链 / 着 / 。</span>`,
+                ans: ["妈妈戴着一条项链。"],
+                rubyAns: `<ruby>妈<rt>mā</rt></ruby><ruby>妈<rt>ma</rt></ruby><ruby>戴<rt>dài</rt></ruby><ruby>着<rt>zhe</rt></ruby><ruby>一<rt>yì</rt></ruby><ruby>条<rt>tiáo</rt></ruby><ruby>项<rt>xiàng</rt></ruby><ruby>链<rt>liàn</rt></ruby>。`
+            },
+            {
+                q: `23. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">平时 / 运动服 / 喜欢 / 穿 / 我 / 。</span>`,
+                ans: ["平时我喜欢穿运动服。", "我平时喜欢穿运动服。"],
+                rubyAns: `<ruby>我<rt>wǒ</rt></ruby><ruby>平<rt>píng</rt></ruby><ruby>时<rt>shí</rt></ruby><ruby>喜<rt>xǐ</rt></ruby><ruby>欢<rt>huan</rt></ruby><ruby>穿<rt>chuān</rt></ruby><ruby>运<rt>yùn</rt></ruby><ruby>动<rt>dòng</rt></ruby><ruby>服<rt>fú</rt></ruby>。`
+            },
+            {
+                q: `24. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">长得 / 他 / 像 / 很 / 爸爸 / 他 / 。</span>`,
+                ans: ["他长得很像他爸爸。"],
+                rubyAns: `<ruby>他<rt>tā</rt></ruby><ruby>长<rt>zhǎng</rt></ruby><ruby>得<rt>de</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>像<rt>xiàng</rt></ruby><ruby>他<rt>tā</rt></ruby><ruby>爸<rt>bà</rt></ruby><ruby>爸<rt>ba</rt></ruby>。`
+            },
+            {
+                q: `25. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">快 / 大家 / 在 / 上来 / 楼上 / 等你 / ， / ！</span>`,
+                ans: ["大家在楼上等你，快上来！"],
+                rubyAns: `<ruby>大<rt>dà</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>楼<rt>lóu</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>等<rt>děng</rt></ruby><ruby>你<rt>nǐ</rt></ruby>，<ruby>快<rt>kuài</rt></ruby><ruby>上<rt>shàng</rt></ruby><ruby>来<rt>lái</rt></ruby>！`
+            },
+            {
+                q: `26. Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">快 / 外边 / 进来 / 刮大风 / 了 / ， / 吧 / 。</span>`,
+                ans: ["外边刮大风了，快进来吧。"],
+                rubyAns: `<ruby>外<rt>wài</rt></ruby><ruby>边<rt>bian</rt></ruby><ruby>刮<rt>guā</rt></ruby><ruby>大<rt>dà</rt></ruby><ruby>风<rt>fēng</rt></ruby><ruby>了<rt>le</rt></ruby>，<ruby>快<rt>kuài</rt></ruby><ruby>进<rt>jìn</rt></ruby><ruby>来<rt>lái</rt></ruby><ruby>吧<rt>ba</rt></ruby>。`
+            }
+        ];
+
+        part2Rearrange.forEach(item => {
+            quizQuestions.push({
+                type: "written-rearrange",
+                question: item.q,
+                correctAnswer: item.ans,
+                rubyAnswer: item.rubyAns
+            });
+        });
+
+        // --- PART 3: 4 Translation Questions (Questions 27 to 30) ---
+        const part3Translation = [
+            {
+                q: `27. Dịch sang tiếng Trung câu sau:<br><b>"Lâu rồi không gặp, bạn xinh hơn trước đây nhiều rồi, làn da cũng trắng mịn."</b>`,
+                ans: ["好久不见，你比以前更漂亮了，皮肤也白嫩。", "好久不见，你比以前更漂亮了，皮肤也很白嫩。"],
+                rubyAns: `<ruby>好<rt>hǎo</rt></ruby><ruby>久<rt>jiǔ</rt></ruby><ruby>不<rt>bú</rt></ruby><ruby>见<rt>jiàn</rt></ruby>，<ruby>你<rt>nǐ</rt></ruby><ruby>比<rt>bǐ</rt></ruby><ruby>以<rt>yǐ</rt></ruby><ruby>前<rt>qián</rt></ruby><ruby>更<rt>gèng</rt></ruby><ruby>漂<rt>piào</rt></ruby><ruby>亮<rt>liang</rt></ruby><ruby>了<rt>le</rt></ruby>，<ruby>皮<rt>pí</rt></ruby><ruby>肤<rt>fū</rt></ruby><ruby>也<rt>yě</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>白<rt>bái</rt></ruby><ruby>嫩<rt>nèn</rt></ruby>。`
+            },
+            {
+                q: `28. Dịch sang tiếng Trung câu sau:<br><b>"Tính cách của anh ấy rất hòa đồng, lại đặc biệt lãng mạn và chu đáo."</b>`,
+                ans: ["他的性格很随和，而且特别浪漫、细心。", "他的性格很随和，特别浪漫细心。"],
+                rubyAns: `<ruby>他<rt>tā</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>性<rt>xìng</rt></ruby><ruby>格<rt>gé</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>随<rt>suí</rt></ruby><ruby>和<rt>hé</rt></ruby>，<ruby>而<rt>ér</rt></ruby><ruby>且<rt>qiě</rt></ruby><ruby>特<rt>tè</rt></ruby><ruby>别<rt>bié</rt></ruby><ruby>浪<rt>làng</rt></ruby><ruby>漫<rt>màn</rt></ruby>、<ruby>细<rt>xì</rt></ruby><ruby>心<rt>xīn</rt></ruby>。`
+            },
+            {
+                q: `29. Dịch sang tiếng Trung câu sau:<br><b>"Ngày thường tôi mặc đồ thể thao, hôm nay đi phỏng vấn nên mặc vest và thắt cà vạt."</b>`,
+                ans: ["平时我穿运动服，今天面试所以穿西装打领带。", "我平时穿运动服，今天去面试所以穿西装、打领带。"],
+                rubyAns: `<ruby>平<rt>píng</rt></ruby><ruby>时<rt>shí</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>穿<rt>chuān</rt></ruby><ruby>运<rt>yùn</rt></ruby><ruby>动<rt>dòng</rt></ruby><ruby>服<rt>fú</rt></ruby>，<ruby>今<rt>jīn</rt></ruby><ruby>天<rt>tiān</rt></ruby><ruby>面<rt>miàn</rt></ruby><ruby>试<rt>shì</rt></ruby><ruby>所<rt>suǒ</rt></ruby><ruby>以<rt>yǐ</rt></ruby><ruby>穿<rt>chuān</rt></ruby><ruby>西<rt>xī</rt></ruby><ruby>装<rt>zhuāng</rt></ruby><ruby>打<rt>dǎ</rt></ruby><ruby>领<rt>lǐng</rt></ruby><ruby>带<rt>dài</rt></ruby>。`
+            },
+            {
+                q: `30. Dịch sang tiếng Trung câu sau:<br><b>"Trời bên ngoài rất lạnh, ra ngoài nhớ đội mũ, quàng khăn và đeo găng tay nhé."</b>`,
+                ans: ["外边很冷，出门记得戴帽子、围巾和手套。", "外边太冷了，出门记得戴帽子、戴围巾和手套。"],
+                rubyAns: `<ruby>外<rt>wài</rt></ruby><ruby>边<rt>bian</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>冷<rt>lěng</rt></ruby>，<ruby>出<rt>chū</rt></ruby><ruby>门<rt>mén</rt></ruby><ruby>记<rt>jì</rt></ruby><ruby>得<rt>de</rt></ruby><ruby>戴<rt>dài</rt></ruby><ruby>帽<rt>mào</rt></ruby><ruby>子<rt>zi</rt></ruby>、<ruby>围<rt>wéi</rt></ruby><ruby>巾<rt>jīn</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>手<rt>shǒu</rt></ruby><ruby>套<rt>tào</rt></ruby>。`
+            }
+        ];
+
+        part3Translation.forEach(item => {
+            quizQuestions.push({
+                type: "written-translation",
+                question: item.q,
+                correctAnswer: item.ans,
+                rubyAnswer: item.rubyAns
+            });
+        });
+
+        return; // Fixed sequence 1 to 30
+    }
+
 
 
 
