@@ -309,7 +309,8 @@ const GIAO_TIEP_1_B5_VOCAB = [
     { char: "在", pinyin: "zài", hanViet: "Tại", meaning: "Ở, tại (chỉ nơi chốn)", pos: "Giới từ / Động từ" },
     { char: "老公", pinyin: "lǎogōng", hanViet: "Lão công", meaning: "Chồng (khẩu ngữ)", pos: "Danh từ" },
     { char: "老婆", pinyin: "lǎopo", hanViet: "Lão bà", meaning: "Vợ (khẩu ngữ)", pos: "Danh từ" },
-    { char: "孩子", pinyin: "háizi", hanViet: "Hài tử", meaning: "Con cái, trẻ em", pos: "Danh từ" },
+    { char: "孩子", pinyin: "háizi", hanViet: "Hài tử", meaning: "Con cái", pos: "Danh từ" },
+    { char: "独生子", pinyin: "dúshēngzǐ", hanViet: "Độc sinh tử", meaning: "Con một", pos: "Danh từ" },
     { char: "儿子", pinyin: "érzi", hanViet: "Nhi tử", meaning: "Con trai", pos: "Danh từ" },
     { char: "女儿", pinyin: "nǚ'ér", hanViet: "Nữ nhi", meaning: "Con gái", pos: "Danh từ" },
     { char: "公司", pinyin: "gōngsī", hanViet: "Công ty", meaning: "Công ty", pos: "Danh từ" },
@@ -1727,7 +1728,8 @@ const CHAR_DATABASE = {
     "障": { hanViet: "Chướng", radical: "Phụ (阝) - che chắn, trở ngại", strokes: 13 },
     "划": { hanViet: "Hoa", radical: "Đao (刂) - vạch, tính toán hợp lý", strokes: 6 },
     "算": { hanViet: "Toán", radical: "Trúc (竹) - tính toán", strokes: 14 },
-    "省": { hanViet: "Tỉnh", radical: "Mục (目) - tiết kiệm, tỉnh thành", strokes: 9 }
+    "省": { hanViet: "Tỉnh", radical: "Mục (目) - tiết kiệm, tỉnh thành", strokes: 9 },
+    "独": { hanViet: "Độc", radical: "Khuyển (犭) - riêng lẻ, duy nhất", strokes: 9 }
 };
 
 // Pinyin lookup map for all characters in CHAR_DATABASE
@@ -1820,7 +1822,8 @@ const CHAR_PINYIN_MAP = {
     "水": "shuǐ", "红": "hóng", "品": "pǐn", "食": "shí", "用": "yòng", "器": "qì",
     "微": "wēi", "波": "bō", "量": "liàng", "升": "shēng", "功": "gōng", "率": "lǜ",
     "瓦": "wǎ", "能": "néng", "耗": "hào", "保": "bǎo", "说": "shuō", "书": "shū",
-    "故": "gù", "障": "zhàng", "划": "huá", "算": "suàn", "省": "shěng"
+    "故": "gù", "障": "zhàng", "划": "huá", "算": "suàn", "省": "shěng",
+    "独": "dú"
 };
 
 // Application State Variables
@@ -4533,8 +4536,16 @@ function generateQuizQuestions() {
 
     // Default dynamic question generator for other lessons
     // 1. Trắc nghiệm chọn Nghĩa (8 câu)
-    const mcVocabList = shuffleArray([...VOCAB_DATA]);
-    for (let i = 0; i < 8; i++) {
+    let mcVocabList;
+    if (currentCourse === "Giao tiếp 1" && currentLesson === 5) {
+        const mcPool = VOCAB_DATA.filter(w => w.char !== "和");
+        const duShengZi = mcPool.find(w => w.char === "独生子");
+        const others = shuffleArray(mcPool.filter(w => w.char !== "独生子")).slice(0, duShengZi ? 7 : 8);
+        mcVocabList = shuffleArray(duShengZi ? [duShengZi, ...others] : others);
+    } else {
+        mcVocabList = shuffleArray([...VOCAB_DATA]).slice(0, 8);
+    }
+    for (let i = 0; i < mcVocabList.length; i++) {
         const correctWord = mcVocabList[i];
         
         // Filter out the correct meaning and shuffle wrong options
@@ -4579,12 +4590,29 @@ function generateQuizQuestions() {
     }
 
     // 3. Tự luận dịch từ Việt sang Trung (6 câu)
-    const transVocabList = shuffleArray([...VOCAB_DATA]);
-    for (let i = 0; i < 6; i++) {
-        const correctWord = transVocabList[i];
+    let transVocabPool = VOCAB_DATA;
+    let transVocabList;
+    if (currentCourse === "Giao tiếp 1" && currentLesson === 5) {
+        transVocabPool = VOCAB_DATA.filter(w => w.char !== "学校" && w.char !== "瘦");
+        const fandianWord = transVocabPool.find(w => w.char === "饭店");
+        const others = shuffleArray(transVocabPool.filter(w => w.char !== "饭店")).slice(0, fandianWord ? 4 : 5);
+        transVocabList = shuffleArray(fandianWord ? [fandianWord, ...others] : others);
         quizQuestions.push({
             type: "written-translation",
-            question: `"${correctWord.meaning.split('(')[0].trim()}" tiếng Trung là gì?`,
+            question: `Hỏi tuổi em bé nhỏ hơn 10 tuổi thì hỏi thế nào?`,
+            correctAnswer: ["你几岁？", "你几岁了？"]
+        });
+    } else {
+        transVocabList = shuffleArray([...transVocabPool]).slice(0, 6);
+    }
+    for (let i = 0; i < transVocabList.length; i++) {
+        const correctWord = transVocabList[i];
+        const promptText = (currentCourse === "Giao tiếp 1" && currentLesson === 5 && correctWord.char === "饭店")
+            ? "Khách sạn"
+            : correctWord.meaning.split('(')[0].trim();
+        quizQuestions.push({
+            type: "written-translation",
+            question: `"${promptText}" tiếng Trung là gì?`,
             correctAnswer: correctWord.char
         });
     }
@@ -4629,10 +4657,10 @@ function generateQuizQuestions() {
         } else if (currentLesson === 5) {
             dialogues = [
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你家有几_______人？</span><br>B: <span class="chinese-char">我家有五口人。</span>', ans: "口", opts: ["口", "个", "人", "家"] },
-                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你家有_______人？</span><br>B: <span class="chinese-char">我家有四口人。</span>', ans: "几口", opts: ["几口", "谁", "哪", "哪儿"] },
+                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你家有_______人？</span><br>B: <span class="chinese-char">我家有爸爸、妈妈、弟弟和我。</span>', ans: "什么", opts: ["谁", "什么", "哪儿", "怎么"] },
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你_______哥哥吗？</span><br>B: <span class="chinese-char">我没有哥哥，我有一个弟弟。</span>', ans: "有", opts: ["有", "没有", "是", "叫"] },
                 { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">你哥哥在哪儿_______？</span><br>B: <span class="chinese-char">他在北京工作。</span>', ans: "工作", opts: ["工作", "学习", "起床", "上班"] },
-                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">爸爸_______妈妈都在家吗？</span><br>B: <span class="chinese-char">是的，他们都在家。</span>', ans: "和", opts: ["和", "有", "个", "的"] }
+                { q: 'Điền từ vào ô trống:<br>A: <span class="chinese-char">爸爸_______妈妈在家吗？</span><br>B: <span class="chinese-char">他们不在家。</span>', ans: "和", opts: ["和", "有", "个", "的"] }
             ];
         }
     } else if (currentCourse === "Từ vựng theo chủ đề") {
@@ -4775,8 +4803,8 @@ function generateQuizQuestions() {
             });
             quizQuestions.push({
                 type: "written-fill-blank",
-                question: `Điền chữ Hán thích hợp vào chỗ trống để dịch câu "Bố và mẹ": <span class="chinese-char">爸爸____妈妈。</span>`,
-                correctAnswer: "和"
+                question: `Điền chữ Hán thích hợp vào chỗ trống: <span class="chinese-char">你哥哥在哪儿____？</span>`,
+                correctAnswer: "工作"
             });
             quizQuestions.push({
                 type: "written-fill-blank",
@@ -4785,8 +4813,20 @@ function generateQuizQuestions() {
             });
             quizQuestions.push({
                 type: "written-fill-blank",
-                question: `Điền chữ Hán thích hợp để dịch câu "Anh trai": <span class="chinese-char">哥____</span>`,
-                correctAnswer: "哥"
+                question: `Điền chữ Hán thích hợp để dịch câu "Tôi không có chị gái": <span class="chinese-char">我____姐姐。</span>`,
+                correctAnswer: "没有"
+            });
+            quizQuestions.push({
+                type: "written-rearrange",
+                question: `Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">今年 / 我哥哥 / 33岁 / 他 / 很帅 / ， / 。</span>`,
+                correctAnswer: ["我哥哥今年33岁，他很帅。", "今年我哥哥33岁，他很帅。", "我哥哥今年三十三岁，他很帅。", "今年我哥哥三十三岁，他很帅。"],
+                rubyAnswer: `<ruby>我<rt>wǒ</rt></ruby><ruby>哥<rt>gē</rt></ruby><ruby>哥<rt>ge</rt></ruby><ruby>今<rt>jīn</rt></ruby><ruby>年<rt>nián</rt></ruby> 33 <ruby>岁<rt>suì</rt></ruby>，<ruby>他<rt>tā</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>帅<rt>shuài</rt></ruby>。`
+            });
+            quizQuestions.push({
+                type: "written-rearrange",
+                question: `Hãy sắp xếp các từ sau thành câu hoàn chỉnh (Học sinh đánh máy đáp án):<br><span class="chinese-char">保安 / 我外公 / 在银行 / 他 / 是 / 工作 / ， / 。</span>`,
+                correctAnswer: ["我外公是保安，他在银行工作。"],
+                rubyAnswer: `<ruby>我<rt>wǒ</rt></ruby><ruby>外<rt>wài</rt></ruby><ruby>公<rt>gōng</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>保<rt>bǎo</rt></ruby><ruby>安<rt>ān</rt></ruby>，<ruby>他<rt>tā</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>银<rt>yín</rt></ruby><ruby>行<rt>háng</rt></ruby><ruby>工<rt>gōng</rt></ruby><ruby>作<rt>zuò</rt></ruby>。`
             });
         }
     } else if (currentCourse === "Từ vựng theo chủ đề") {
@@ -4827,7 +4867,18 @@ function generateQuizQuestions() {
     }
 
     // Shuffle the absolute questions so it generates a completely random dynamic test!
-    quizQuestions = shuffleArray(quizQuestions).slice(0, 30);
+    if (currentCourse === "Giao tiếp 1" && currentLesson === 5) {
+        const isPinned = (q) =>
+            q.type === 'written-rearrange' ||
+            q.question === '"Khách sạn" tiếng Trung là gì?' ||
+            q.question === 'Ý nghĩa của từ <span class="chinese-char">独生子</span> là gì?' ||
+            q.question === 'Hỏi tuổi em bé nhỏ hơn 10 tuổi thì hỏi thế nào?';
+        const pinned = quizQuestions.filter(isPinned);
+        const rest = shuffleArray(quizQuestions.filter(q => !isPinned(q))).slice(0, 30 - pinned.length);
+        quizQuestions = shuffleArray([...pinned, ...rest]);
+    } else {
+        quizQuestions = shuffleArray(quizQuestions).slice(0, 30);
+    }
 }
 
 function loadQuizQuestion(index) {

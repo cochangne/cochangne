@@ -306,6 +306,7 @@ const VOCAB_EXAMPLES = {
     "老公": { zh: "我老公每天下班后都会帮我做饭。", pinyin: "Wǒ lǎogōng měitiān xiàbān hòu dōu huì bāng wǒ zuòfàn.", vi: "Chồng tôi mỗi ngày tan làm về đều giúp tôi nấu cơm." },
     "老婆": { zh: "他常常给老婆买漂亮的花儿。", pinyin: "Tā chángcháng gěi lǎopo mǎi piàoliang de huār.", vi: "Anh ấy thường xuyên mua hoa đẹp tặng vợ." },
     "孩子": { zh: "周末他们带孩子去动物园玩。", pinyin: "Zhōumò tāmen dài háizi qù dòngwùyuán wán.", vi: "Cuối tuần họ đưa con đi sở thú chơi." },
+    "独生子": { zh: "我是家里的独生子，没有哥哥和妹妹。", pinyin: "Wǒ shì jiālǐ de dúshēngzǐ, méiyǒu gēge hé mèimei.", vi: "Tôi là con một trong nhà, không có anh trai và em gái." },
     "儿子": { zh: "他们的儿子今年十岁了。", pinyin: "Tāmen de érzi jīnnián shí suì le.", vi: "Con trai của họ năm nay 10 tuổi rồi." },
     "女儿": { zh: "她女儿长得又漂亮又聪明。", pinyin: "Tā nǚ'ér zhǎng de yòu piàoliang yòu cōngming.", vi: "Con gái cô ấy lớn lên vừa xinh đẹp vừa thông minh." },
     "公司": { zh: "我们公司离地铁站很近。", pinyin: "Wǒmen gōngsī lí dìtiězhàn hěn jìn.", vi: "Công ty chúng tôi cách ga tàu điện ngầm rất gần." },
