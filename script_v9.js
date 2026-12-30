@@ -5176,6 +5176,35 @@ window.nextQuizQuestion = function() {
     }
 };
 
+const QUIZ_FUNNY_COMMENTS = {
+    excellent: [
+        "Trời ơi, làm bài mượt như nhả tơ! Người Trung Quốc nghe bạn nói chắc cũng phải hỏi xin bí kíp! Cô Chang tự hào về bạn lắm luôn 💕",
+        "Đỉnh nóc, kịch trần, bay phấp phới! Não bạn hôm nay chạy chip tiếng Trung đời mới nhất rồi đó!",
+        "Chữ Hán gặp bạn là tự động xếp hàng ngay ngắn luôn, không trật một nét nào! Quá xịn!",
+        "Tốc độ tiếp thu này là đang chuẩn bị đi đóng phim cổ trang không cần thuyết minh đúng không?",
+        "Điểm số này xứng đáng được thưởng ngay một ly trà sữa full topping không cần suy nghĩ!",
+        "Bạn học tiếng Trung hay là có người nhắc bài bằng Wi-Fi từ Bắc Kinh vậy? Đỉnh quá trời!",
+        "Xuất sắc tới mức cô Chang xem điểm xong chỉ biết vỗ tay cái bốp và thả tim liên tục! 🐳💕",
+        "Từ vựng, ngữ pháp bay vào đầu bạn gọn gàng như bỏ đồ vào giỏ hàng Shopee lúc 0 giờ!",
+        "Bình tĩnh quá đáng! Làm bài mà cứ tưởng đang đi dạo công viên, câu nào cũng chuẩn đét.",
+        "Thần đồng tiếng Trung đang ẩn mình ở đây chứ đâu! Phiên âm, chữ Hán cân tất mọi kèo."
+    ],
+    good: [
+        "Quá ổn áp luôn! Chỉ còn vài câu nữa thôi là bạn chính thức gia nhập hội 'nói tiếng Trung như gió'.",
+        "Khá lắm chiến hữu ơi! Trí nhớ hôm nay hoạt động rất chăm chỉ, uống ngụm nước rồi quét sạch mấy câu sai nhé!",
+        "Cũng ra gì và này nọ phết đấy! Mấy chữ Hán khó tính cũng phải chịu thua sự kiên trì của bạn rồi.",
+        "Phong độ đang lên vùn vụt như diều gặp gió! Liếc qua mấy câu nhầm nữa là 10 điểm không có nhưng.",
+        "Tuyệt vời! Bạn đã đánh bại hơn nửa bàn phím tiếng Trung rồi, làm thêm lượt nữa là thành trùm cuối!"
+    ],
+    encourage: [
+        "Khen 10 điểm tinh thần bất diệt! Quan trọng là bạn không bỏ cuộc giữa chừng, lật kèo ngay ở lượt làm lại thôi!",
+        "Chữ Hán hôm nay hơi 'làm kiêu' một tí thôi, chứ bạn đã dũng cảm đi hết bài là quá xịn rồi!",
+        "Cái gì khó quá mình làm… hai lần! Bấm 'Làm lại câu sai' là tự nhiên nhớ dai hơn cả mật khẩu Wi-Fi.",
+        "Hôm nay não hơi bận nghĩ xem tối nay ăn gì đúng không? Ôn lại chút xíu rồi quay lại phục thù nha!",
+        "Hoan hô tinh thần thép! Không ai giỏi ngay từ lần đầu bấm nút, bấm 'Làm lại' phát nữa là điểm bay lên ngay!"
+    ]
+};
+
 function showQuizResults() {
     // Hide play screen, show result screen
     document.getElementById('quiz-play-screen').classList.remove('active');
@@ -5278,22 +5307,23 @@ function showQuizResults() {
         }
     }
 
-    // Personalized feedback texts
+    // Personalized funny feedback texts
     const titleEl = document.getElementById('result-score-title');
     const descEl = document.getElementById('result-score-desc');
+    const pickRandom = (arr) => arr[Math.floor(Math.random() * arr.length)];
 
     if (quizScore >= totalPossible && totalPossible > 0) {
         titleEl.innerText = "Tuyệt Đối! 🎉🐳";
-        descEl.innerText = `Đạt điểm tối đa ${displayScore}/${displayTotal} điểm! Bạn có khả năng cảm thụ ngoại ngữ thiên tài! Chữ Hán của bạn quá xuất sắc, cô Chang tự hào về bạn lắm đấy nhé! 💕`;
+        descEl.innerText = `Đạt điểm tối đa ${displayScore}/${displayTotal} điểm! ${pickRandom(QUIZ_FUNNY_COMMENTS.excellent)}`;
     } else if (accuracy >= 80) {
         titleEl.innerText = "Xuất Sắc! 🎉🌊";
-        descEl.innerText = `Đạt ${displayScore}/${displayTotal} điểm (${accuracy}%)! Bạn làm rất tốt các câu hỏi khó, phản xạ ngôn ngữ cực kỳ nhanh nhẹn. Hãy tiếp tục duy trì nhé!`;
+        descEl.innerText = `Đạt ${displayScore}/${displayTotal} điểm (${accuracy}%)! ${pickRandom(QUIZ_FUNNY_COMMENTS.excellent)}`;
     } else if (accuracy >= 50) {
         titleEl.innerText = "Khá Tốt! 👍🐳";
-        descEl.innerText = `Đạt ${displayScore}/${displayTotal} điểm (${accuracy}%)! Bạn đã nắm chắc các câu trắc nghiệm và một số câu nâng cao. Ôn luyện thêm phần sắp xếp và dịch để đạt điểm tuyệt đối nha!`;
+        descEl.innerText = `Đạt ${displayScore}/${displayTotal} điểm (${accuracy}%)! ${pickRandom(QUIZ_FUNNY_COMMENTS.good)}`;
     } else {
         titleEl.innerText = "Hãy Cố Lên Nha! 💪🌸";
-        descEl.innerText = `Đạt ${displayScore}/${displayTotal} điểm (${accuracy}%). Đừng nản lòng nhé! Các câu dịch và sắp xếp cần rèn luyện thêm một chút. Bạn hãy xem lại Flashcard và làm lại các câu sai để lấy trọn điểm nha!`;
+        descEl.innerText = `Đạt ${displayScore}/${displayTotal} điểm (${accuracy}%). ${pickRandom(QUIZ_FUNNY_COMMENTS.encourage)}`;
     }
 }
 
